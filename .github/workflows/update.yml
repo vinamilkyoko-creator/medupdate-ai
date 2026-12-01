@@ -35,7 +35,7 @@ jobs:
           git diff --cached --quiet || (git commit -m 'Update medical feed' && git push)
       - run: |
           mkdir -p _site
-          cp index.html medupdate-v1.html medupdate-v1.1.html medupdate-v1.2.html medupdate-v1.3.html OneSignalSDKWorker.js feed.json _site/
+          cp *.html OneSignalSDKWorker.js feed.json _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
