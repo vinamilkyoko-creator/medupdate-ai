@@ -33,7 +33,11 @@ def main():
             articles.append(dict(id=i,title=a.get('title',''),priority=priority,journal=a.get('source',''),date=a.get('pubdate','')))
     articles.sort(key=lambda a:({'Cao':0,'Quan trọng':1,'Thông thường':2}[a['priority']],a['id'] not in critical,-int(a['id'])))
     fresh=[a for a in articles if old is not None and a['id'] not in old]
-    if fresh:send(fresh)
+        if fresh:
+        try:
+            send(fresh)
+        except Exception as e:
+            print("WARNING: OneSignal notification failed:", e)
     now=datetime.datetime.now(datetime.timezone.utc).isoformat(); Path('feed.json').write_text(json.dumps(dict(updated=now,articles=articles),ensure_ascii=False,indent=2))
     state.write_text(json.dumps(sorted(set(old or [])|set(ids)),indent=2));print('Found',len(ids),'new',len(fresh),'baseline',old is None)
 if __name__=='__main__':main()
