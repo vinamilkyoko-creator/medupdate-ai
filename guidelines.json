@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-02T10:22:44.756291+00:00",
+  "updated": "2026-12-02T10:40:13.045224+00:00",
   "articles": [
+    {
+      "id": "43121401",
+      "title": "Correction: Japanese Clinical Practice Guideline for Diabetes 2019.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Diabetol Int",
+      "date": "2027 Jan",
+      "types": [
+        "Published Erratum"
+      ]
+    },
     {
       "id": "43119449",
       "title": "2025 AHA/ACC high blood pressure guideline update: What matters in practice.",
@@ -2206,5 +2219,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
