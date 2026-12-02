@@ -30,7 +30,7 @@ def search(term):
 def send(articles):
     key = os.environ['ONESIGNAL_API_KEY']
     ids = ','.join(sorted(a['id'] for a in articles))
-    body = dict(app_id=APP, included_segments=['Subscribed Users'], target_channel='push', headings={'en': f'MedUpdate: {len(articles)} bài mới'}, contents={'en': articles[0]['priority'] + ' — ' + articles[0]['title'][:150]}, url=URL, idempotency_key=str(uuid.uuid5(uuid.NAMESPACE_URL, APP + ids)))
+    body = dict(app_id=APP, included_segments=['Total Subscriptions'], target_channel='push', headings={'en': f'MedUpdate: {len(articles)} bài mới'}, contents={'en': articles[0]['priority'] + ' — ' + articles[0]['title'][:150]}, url=URL, idempotency_key=str(uuid.uuid5(uuid.NAMESPACE_URL, APP + ids)))
     req = urllib.request.Request('https://api.onesignal.com/notifications', data=json.dumps(body).encode(), headers={'Authorization': 'Key ' + key, 'Content-Type': 'application/json'}, method='POST')
     with urllib.request.urlopen(req, timeout=30) as r:
         result = json.load(r)
