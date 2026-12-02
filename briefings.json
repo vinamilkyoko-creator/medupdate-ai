@@ -1,1 +1,102 @@
-{"days":[]}
+{
+  "days": [
+    {
+      "date": "2026-12-02",
+      "summary": "1. **Tóm tắt**: Các nghiên cứu gần đây đã tập trung vào các chủ đề khác nhau trong lĩnh vực y khoa, bao gồm cả việc sử dụng liệu pháp nội soi để điều trị bệnh béo phì, đánh giá hiệu quả của thuốc chống vi-rút trong điều trị viêm gan siêu vi B, và phân tích hiệu quả của các phương pháp chẩn đoán và điều trị khác nhau trong các tình trạng sức khỏe khác nhau.\n\n2. **Bằng chứng có sẵn**: Các nghiên cứu được đề cập bao gồm một nghiên cứu về liệu pháp nội soi để điều trị bệnh béo phì (Endoscopic Sleeve Gastroplasty), một nghiên cứu về việc chuyển đổi từ Tenofovir Disoproxil Fumarate sang Tenofovir Alafenamide trong điều trị viêm gan siêu vi B, và các nghiên cứu khác về các chủ đề như chẩn đoán và điều trị bệnh Cryptosporidium và Giardia, hiệu quả của liệu pháp testosterone trong điều trị bệnh ung thư tinh hoàn, và so sánh các phương pháp chẩn đoán khác nhau cho bệnh phổi.\n\n3. **Ý nghĩa lâm sàng**: Các nghiên cứu này có thể có ý nghĩa lâm sàng quan trọng trong việc điều trị và quản lý các tình trạng sức khỏe khác nhau. Ví dụ, liệu pháp nội soi để điều trị bệnh béo phì có thể là một lựa chọn điều trị hiệu quả cho những bệnh nhân không đáp ứng với các phương pháp điều trị khác. Việc chuyển đổi từ Tenofovir Disoproxil Fumarate sang Tenofovir Alafenamide có thể giúp cải thiện kết quả điều trị cho bệnh nhân viêm gan siêu vi B.\n\n4. **Lưu ý về an toàn**: Các nghiên cứu cũng nhấn mạnh tầm quan trọng của việc xem xét các yếu tố an toàn khi sử dụng các phương pháp điều trị khác nhau. Ví dụ, việc sử dụng liệu pháp testosterone cần được giám sát cẩn thận để tránh các tác dụng phụ không mong muốn.\n\n5. **Giới hạn và không chắc chắn**: Các nghiên cứu này cũng có một số giới hạn và không chắc chắn. Ví dụ, một số nghiên cứu có kích thước mẫu nhỏ, và các kết quả có thể không được tổng quát hóa cho toàn bộ dân số. Ngoài ra, một số nghiên cứu có thể có thiên vị hoặc hạn chế trong thiết kế nghiên cứu.\n\n6. **Tham khảo yêu cầu xác minh**: Để có thể đưa ra kết luận chính xác, cần phải xác minh các tham khảo và thông tin được cung cấp trong các nghiên cứu này. Các PMID được đề cập bao gồm 43121074, 43119602, 43121021, 43120994, 43120858, 43116475, 43114862, và 43118392.",
+      "articles": [
+        {
+          "id": "43121074",
+          "title": "Endoscopic Sleeve Gastroplasty as a Multisystem Metabolic Intervention: A Systematic Evidence Mapping Study.",
+          "journal": "Clin Obes",
+          "types": [
+            "Journal Article",
+            "Systematic Review",
+            "Review"
+          ],
+          "abstract": "Endoscopic Sleeve Gastroplasty (ESG) is an established minimally invasive treatment for obesity, with emerging evidence suggesting benefits beyond weight loss. However, findings regarding obesity-related comorbidities remain dispersed across different clinical domains. To systematically map the available evidence on the clinical and metabolic outcomes associated with ESG and identify patterns of benefit across obesity-related comorbidities. Systematic evidence mapping study was conducted following PRISMA principles (PROSPERO CRD420251161090). Search was performed across major biomedical databases and grey literature sources. Eligible studies included adults undergoing ESG and reporting at least one obesity-related comorbidity or weight-loss outcome. Methodological quality was assessed using the Newcastle-Ottawa Scale and NIH Study Quality Assessment Tools. Evidence was synthesized through domain-based mapping and longitudinal analyses of weight-loss outcomes. Forty studies met the eligibility criteria. Most were rated as good methodological quality (70%), while the remainder were classified as fair. ESG was consistently associated with improvements in Type 2 diabetes mellitus, hypertension, dyslipidemia, insulin resistance, obstructive sleep apnea, metabolic syndrome, gastroesophageal disorders, and liver-related outcomes. Favourable findings predominated across the major clinical domains evaluated. Weight-loss analyses demonstrated progressive reductions during the first postoperative year, with maintenance of clinically meaningful total body weight loss during longer-term follow-up. Adverse events were uncommon and predominantly mild. Current evidence suggests that ESG functions as a multisystem metabolic intervention with benefits extending beyond weight loss alone. "
+        },
+        {
+          "id": "43119602",
+          "title": "A \"One Health\" perspective on Cryptosporidium and Giardia infections in Bangladesh: A systematic review and meta-analysis (1997-2024).",
+          "journal": "J Environ Sci (China)",
+          "types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis",
+            "Review"
+          ],
+          "abstract": "Beyond human and animal hosts, environmental reservoirs such as water and soil are major yet understudied sources of transmission for Cryptosporidium and Giardia, particularly in low- and middle-income countries. This review assessed the persistence and dissemination of Cryptosporidium and Giardia across humans, animals, and the environment in Bangladesh (1997-2024). The temporal and spatial distribution of relevant studies, prevalence, and heterogeneity in detection frequency across different pathogens and media, along with molecular biology data, were summarized from 62 selected studies using a random-effects meta-analysis pipeline. Most studies were conducted after 2010 (53/62), concentrated in urban Dhaka (38/62), and targeted humans (46/62), while data from rural areas and environmental/animal sources were limited. Specifically, the meta-analysis estimated the pooled prevalence as 11.52 % (95 % confidence interval (CI): 5.74 %-21.80 %) in humans, 13.60 % (7.25 %-24.04 %) in animals, and 16.84 % (5.69 %-40.46 %) in the environment for Cryptosporidium; and 19.01 % (11.03 %-30.77 %), 10.17 % (3.65 %-25.29 %), and 23.40 % (4.60 %-66.20 %) respectively for Giardia. All pooled estimates showed high heterogeneity (P < 0.0001), indicating significant variability among studies. Common loci (tpi, gp60, β-giardin, SSU rRNA) identified zoonotic Cryptosporidium parvum (IIa/IId) and Giardia duodenalis (assemblages A and B, known to infect humans) across diverse hosts, while assemblage E was limited to livestock. Phylogenetic analysis further revealed possible transmission pathways of C. parvum and Giardia intestinalis between humans and animals. Overall, this study revealed a One Health gap for Cryptosporidium and Giardia in Bangladesh. It is recommended to explore multi-source "
+        },
+        {
+          "id": "43121021",
+          "title": "Switching From Tenofovir Disoproxil Fumarate to Tenofovir Alafenamide in Multidrug-Resistant Chronic Hepatitis B.",
+          "journal": "J Viral Hepat",
+          "types": [
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "abstract": "Tenofovir disoproxil fumarate (TDF) provides long-term virologic suppression in multidrug-resistant chronic hepatitis B (MDR-CHB), though concerns persist regarding kidney and bone toxicity. The study evaluated the efficacy and safety of switching from TDF to tenofovir alafenamide (TAF) in patients with MDR-CHB. Patients with virologically suppressed MDR-CHB on TDF were enrolled in this prospective randomized study between February 2021 and December 2022. To accurately reflect actual drug exposure, an as-treated analysis (n = 43) was conducted. The TAF group (n = 30) received TAF for 96 weeks, while the TDF-TAF group (n = 13) maintained TDF for 48 weeks before switching to TAF. Virologic suppression, estimated glomerular filtration rate (eGFR), and bone mineral density (BMD) were longitudinally monitored. All patients (100%) maintained virologic suppression throughout 96 weeks, with no virologic breakthroughs. At Week 48, the TAF group exhibited an improvement in median eGFR (+2.2 mL/min/1.73 m2) compared with a decline in the TDF-TAF group (-2.4 mL/min/1.73 m2; p = 0.046). This eGFR decline was halted and stabilized after the TDF-TAF group switched to TAF. Similarly, the TAF group showed a significantly greater increase in median spine BMD at Week 48 (+3.3% vs. +0.0%; p = 0.036). Hip BMD exhibited a declining trend during TDF maintenance but recovered following the switching to TAF. Switching from TDF to TAF in virologically suppressed patients with MDR-CHB effectively preserves antiviral efficacy while providing superior kidney and bone protection. These findings justify a proactive switching strategy to enhance the long-term safety and sustainability of lifelong antiviral treatment in this high-risk population. Trial Registration: ClinicalTrials.gov identifier: NCT03"
+        },
+        {
+          "id": "43120994",
+          "title": "Short-Term Testosterone Therapy in Testicular Cancer Survivors to Lower Fat and Cardiometabolic Risk: A Double-Blind, Randomized, Placebo-Controlled Trial.",
+          "journal": "Andrology",
+          "types": [
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "abstract": "BACKGROUND: Testicular cancer survivors (TCS) treated with chemotherapy have a higher risk of developing hypogonadism and overweight, resulting in a higher risk of cardiometabolic diseases. OBJECTIVE: To determine whether a short-term intervention with 20 weeks of testosterone replacement therapy (TRT) reduces fat mass and improves cardiometabolic outcomes. METHODS: In this double-blind, randomized, placebo-controlled trial, TCS with low testosterone (<12 nmol/L), a BMI of 25-35 kg/m2 and > 1 year after chemotherapy received 20 weeks of TRT or placebo, followed by 20 weeks of open-label TRT. Primary outcome was percentual change in fat mass after 20 weeks, measured by DEXA scan. Secondary outcomes were other body composition and cardiometabolic changes. CLINICAL TRIAL REGISTRATION NUMBER: NCT03339635. RESULTS: After 20 weeks, median percentual change in fat mass did not differ between the TRT (-1.5%, n = 16) and placebo (0.3%, n = 15) groups (p = 0.653). Total testosterone was increased in the TRT group (mean 10.2-14.9 nmol/L, p = 0.004), but remained stable in the placebo group (10.6-10.2 nmol/L, p = 0.429). The TRT group showed reductions in median overall fat percentage (34.0%-32.1%, p = 0.031) and gynoid fat percentage (34.2%-31.6%, p = 0.050) compared to baseline; this decline continued after 40 weeks of suppletion. Similar reductions were found in the placebo group after 20 weeks of open-label TRT. BMI, lipoprotein levels, and components of metabolic syndrome did not change. CONCLUSION: In testicular cancer survivors with mild hypogonadism and overweight or obesity after chemotherapy, 20 weeks of TRT did not reduce fat mass or improve cardiometabolic risk markers compared with placebo. Fat percentage declined within the TRT group and continued to decline during th"
+        },
+        {
+          "id": "43120858",
+          "title": "Diagnostic Yield and Safety of Robotic Bronchoscopy, Navigational Bronchoscopy, and Radial-EBUS Versus CT-Guided Biopsy of Pulmonary Nodules: Systematic Review and Pairwise Meta-Analysis.",
+          "journal": "J Bronchology Interv Pulmonol",
+          "types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis",
+            "Comparative Study"
+          ],
+          "abstract": "BACKGROUND: Transthoracic CT-guided biopsy (TCTB) and bronchoscopic techniques, including radial-EBUS (R-EBUS), electromagnetic navigation (EMN-B), and robotic-assisted bronchoscopy (RAB), are used for the diagnosis of pulmonary nodules. However, their diagnostic yields and complication rates can vary. This systematic review and meta-analysis compare the diagnostic yield and complication rates of TCTB versus advanced bronchoscopic techniques for peripheral lung nodule biopsy. METHODS: A systematic search of Medline, PubMed, Embase, and EBM Reviews was conducted from inception to February 2026. Eligible studies included randomized controlled trials (RCTs) and comparator studies that compared TCTB with either standard R-EBUS, EMN-B, or RAB. Noncomparative single-arm studies were excluded. Two authors independently screened studies, with a third resolving disagreements. RESULTS: From 2128 screened studies and 29 full-text reviews, a total of 17 studies with 5502 patients were included in the meta-analysis. There were 10 studies comparing R-EBUS and TCTB, 5 comparing EMN-B and TCTB and 2 comparing RAB with TCTB. Eight were prospective studies or RCTs. No clinically significant difference in diagnostic yield was found between TCTB and RAB (RR: 0.98, 95% CI: 0.92-1.04) or TCTB and EMN-B (RR: 0.90, 95% CI: 0.78-1.04). R-EBUS demonstrated significantly lower diagnostic yield compared to TCTB (RR: 0.83, 95% CI: 0.75-0.92). Overall diagnostic yields were: 87.04% RAB, 72.74% EMN-B, 71.66% R-EBUS, and 83.77% for TCTB. Notably, studies involving RAB and EMN-B more likely used advanced imaging such as cone-beam CT (CBCT), while R-EBUS studies utilized 2D fluoroscopy alone. The pooled averages of procedure-related pneumothorax were: 3.46% RAB, 2.43% EMN-B, 1.27% R-EBUS, and 26.09% for"
+        },
+        {
+          "id": "43116475",
+          "title": "Brachial-Plexus-Block Versus Haematoma-Block for Distal Radius Fracture Reduction: Statistical Analysis Plan for the BLOCK Trial.",
+          "journal": "Acta Anaesthesiol Scand",
+          "types": [
+            "Journal Article",
+            "Multicenter Study",
+            "Randomized Controlled Trial",
+            "Equivalence Trial",
+            "Comparative Study"
+          ],
+          "abstract": "BACKGROUND: The BLOCK Trial aims to evaluate the beneficial and harmful effects of an ultrasound-guided brachial plexus block for patients with a distal radius fracture managed with closed reduction compared to standard care using a haematoma block. This paper outlines the detailed statistical analysis plan (SAP). METHODS: The BLOCK Trial is a multicentre, allocation concealed, outcome assessor and analyst-blinded, superiority, randomised, controlled trial with a 1:1 allocation to brachial plexus block or haematoma block. The planned sample size was 1716 participants. Recruitment stopped on 24 August 2026 after the prespecified interim analysis, following the independent Data Monitoring and Safety Committee's recommendation, with 1039 eligible participants included. The SAP was finalised after disclosure of the interim results but before treatment allocation was unblinded and before data extraction and analysis of all outcomes other than the primary outcome and serious adverse events. The primary outcome is distal radius fracture surgery within 90 days after closed reduction. Secondary outcomes are treatment-related complications within 90 days, Patient Rated Wrist Evaluation score at 90 days, maximum pain during closed reduction, and unacceptable radiographic fracture position immediately after closed reduction. Primary analyses will be on the intention-to-treat population and will be performed blinded by two independent statisticians. Dichotomous outcomes will be analysed using generalised linear models with a log link, continuous outcomes using linear regression, and pain scores and count data using the van Elteren test, all adjusted for trial site. DISCUSSION: The findings of The BLOCK Trial are expected to inform clinical practice and decision-making in closed redu"
+        },
+        {
+          "id": "43114862",
+          "title": "Efficacy and Safety of Vernakalant for Cardioversion of Atrial Fibrillation (AF): A Meta-Analysis of Randomized Controlled Trials (RCTs).",
+          "journal": "Ann Noninvasive Electrocardiol",
+          "types": [
+            "Journal Article",
+            "Meta-Analysis",
+            "Systematic Review",
+            "Review"
+          ],
+          "abstract": "BACKGROUND: Vernakalant is an atrial-selective antiarrhythmic agent used for pharmacological cardioversion of atrial fibrillation (AF). We conducted a systematic review and meta-analysis to assess its efficacy and safety compared with placebo and other antiarrhythmic agents. METHODS: We searched the Cochrane Library, PubMed, Embase, and clinicaltrials.gov from inception to February 2026 for randomized controlled trials (RCTs) evaluating vernakalant in patients with AF. The primary outcome was conversion to sinus rhythm (SR) within 90 minutes. A random-effects model was used to pool risk ratios (RR). RESULTS: Thirteen RCTs comprising 2947 patients were included. Vernakalant significantly improved reversion to SR compared with placebo (RR 7.88, 95% CI: 4.08-15.22; I2 = 62%) and active comparators (RR 1.89, 95% CI: 1.07-3.34; I2 = 89%). Subgroup analysis showed higher conversion rates compared with amiodarone (RR 10.00, 95% CI: 4.50-22.23) and procainamide (RR 1.29, 95% CI: 1.07-1.57), but not ibutilide (RR 1.29, 95% CI: 0.82-2.04). No significant differences were observed in SAEs, TEAEs, or drug discontinuation. Ventricular tachycardia was less frequent with vernakalant than active comparators (RR 0.13, 95% CI: 0.02-0.73; p < 0.02), but this finding was limited by small sample size. CONCLUSION: Vernakalant may prove to be an effective antiarrhythmic agent for rapid cardioversion of AF, with a safety profile no different than active comparator agents. However, these findings are limited by clinical heterogeneity and small sample sizes. Future trials should focus on standardized outcome reporting, relative effectiveness against newer agents, and its role in higher-risk populations."
+        },
+        {
+          "id": "43118392",
+          "title": "Rapid weight loss in boxing studies: a systematic review and multilevel meta-analysis of magnitude and evidence certainty.",
+          "journal": "J Int Soc Sports Nutr",
+          "types": [
+            "Journal Article",
+            "Systematic Review",
+            "Meta-Analysis",
+            "Review"
+          ],
+          "abstract": "BACKGROUND: Rapid weight loss is common in boxing, but its magnitude and relevance to competition remain uncertain. This review quantified short-term body-mass loss and assessed the context and certainty of the evidence. METHODS: Six databases were searched from inception to 20 July 2026 and updated through 31 July 2026. Relative loss was synthesized with three-level random-effects models, study-clustered robust inference and prediction intervals. Risk of bias and certainty were assessed. PROSPERO: CRD420261456233. RESULTS: Fifty reports representing 45 studies were retained, including one prolonged weight-making case used solely as context; overlapping samples prevented a review-wide unique participant count. The primary model included 13 studies, 19 estimates and 202 participant observations (137 male, 23 female from one study, 42 with sex unavailable). Mean relative loss was 4.46% (robust 95% CI 3.59-5.34%; prediction interval 1.79-7.14%). Ten experimental/laboratory studies supplied 70.0% of model contribution; no explicitly professional pre-bout study contributed. Excluding researcher-specified experimental/laboratory protocols left three studies conducted in actual competition-preparation settings (mean relative loss 4.25%; prediction interval -18.53-27.03%, based on one degree of freedom). No estimate was at low risk of bias; certainty was very low. CONCLUSIONS: The pooled mean short-term body-mass loss was 4.46% of baseline body mass across heterogeneous boxing samples and study protocols. With very low-certainty evidence derived predominantly from experimental/laboratory studies, this estimate does not define a typical precompetition loss or a safe individual target. Prospective studies should follow male and female boxers across official weigh-ins and subseque"
+        }
+      ]
+    }
+  ]
+}
