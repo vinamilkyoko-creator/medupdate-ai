@@ -1,3 +1,4 @@
+
 name: MedUpdate automatic feed
 
 on:
@@ -18,40 +19,52 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Update medical feed
         run: python check_updates.py
         env:
           ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+
       - name: Update guidelines
         run: python check_guidelines.py
         env:
           GUIDELINE_PUSH: 'false'
+
       - name: Save data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add feed.json seen_articles.json guidelines.json guideline_seen.json
           git diff --cached --quiet || (git commit -m 'Update medical feed and guidelines' && git push)
+
       - name: Prepare website
         run: |
           mkdir -p _site
           cp *.html OneSignalSDKWorker.js feed.json guidelines.json _site/
+          cp manifest.webmanifest medupdate-icon-192.png medupdate-icon-512.png _site/
           ls -lah _site
-      - uses: actions/upload-pages-artifact@v3
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages
           path: _site
+
   deploy:
     needs: update
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Deploy Pages
         id: deployment
