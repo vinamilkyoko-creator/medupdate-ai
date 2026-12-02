@@ -81,7 +81,7 @@ def main():
     print('Selected for push:', len(selected))
     if selected:
         try:
-            send(selected)
+            send(selected, settings)
         except Exception as e:
             print('WARNING: OneSignal notification failed:', e)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
