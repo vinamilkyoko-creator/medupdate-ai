@@ -1,0 +1,38 @@
+{
+  "enabled": false,
+  "push": false,
+  "topics": [
+    {
+      "name": "Hồi sức",
+      "query": "sepsis OR ARDS OR cardiac arrest OR mechanical ventilation OR POCUS"
+    },
+    {
+      "name": "Tim mạch",
+      "query": "acute coronary syndrome OR heart failure OR atrial fibrillation OR pulmonary embolism"
+    },
+    {
+      "name": "Cơ xương khớp",
+      "query": "rheumatoid arthritis OR gout OR spondyloarthritis OR lupus"
+    },
+    {
+      "name": "Thận học",
+      "query": "acute kidney injury OR CRRT OR chronic kidney disease"
+    },
+    {
+      "name": "Thần kinh",
+      "query": "stroke OR status epilepticus"
+    },
+    {
+      "name": "Nhiễm trùng",
+      "query": "antibiotic resistance OR bloodstream infection"
+    },
+    {
+      "name": "Dược lý",
+      "query": "drug interaction OR drug safety"
+    },
+    {
+      "name": "Y học chứng cứ",
+      "query": "guideline[pt] OR randomized controlled trial[pt] OR meta-analysis[pt]"
+    }
+  ]
+}
