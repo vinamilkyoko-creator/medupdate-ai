@@ -41,10 +41,21 @@ def get(endpoint, **params):
 
 
 def search(term):
-    result = get('esearch.fcgi', term=term, retmax=200, sort='pub date')['esearchresult']
-    if int(result['count']) > 200:
-        print('WARNING: query capped at 200')
-    return result['idlist']
+    for attempt in range(4):
+        try:
+            response = get('esearch.fcgi', term=term, retmax=200, sort='pub date')
+            result = response.get('esearchresult', {})
+            if not isinstance(result, dict) or 'count' not in result or not isinstance(result.get('idlist'), list) or result.get('ERROR') or response.get('error'):
+                raise ValueError('Invalid PubMed response: ' + str(response)[:1000])
+            count = int(result['count'])
+            if count > 200:
+                print('WARNING: query capped at 200')
+            return result['idlist']
+        except (OSError, ValueError, TypeError, AttributeError) as exc:
+            print(f'PubMed search attempt {attempt + 1}/4 failed: {exc}', flush=True)
+            if attempt == 3:
+                raise RuntimeError('PubMed search failed; existing feed and state preserved') from exc
+            time.sleep(2 ** (attempt + 1))
 
 
 def send(articles, settings):
