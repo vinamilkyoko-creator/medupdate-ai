@@ -27,6 +27,8 @@ jobs:
         run: python check_guidelines.py
         env:
           GUIDELINE_PUSH: 'false'
+      - name: Initialize briefing archive if missing
+        run: test -f briefings.json || echo '{"days":[]}' > briefings.json
       - name: Daily briefing
         continue-on-error: true
         run: python daily_briefing.py
@@ -60,3 +62,12 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages
+      - uses: actions/checkout@v4
+      - name: Notify daily briefing
+        continue-on-error: true
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          BRIEFING_PUSH: 'false'
+        run: |
+          git pull --ff-only origin main
+          python -c "import daily_briefing as b,json; day=b.dt.datetime.now(b.TZ).date().isoformat(); rows=json.loads(b.PATH.read_text())['days']; b.notify(day) if any(x['date']==day for x in rows) else None"
