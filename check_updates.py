@@ -13,6 +13,26 @@ URL = 'https://vinamilkyoko-creator.github.io/medupdate-ai/'
 TOPICS = 'sepsis OR septic shock OR ARDS OR mechanical ventilation OR cardiac arrest OR resuscitation OR cardiovascular emergencies OR neurocritical care OR acute kidney injury OR CRRT OR trauma OR toxicology OR point of care ultrasound OR antibiotics OR fluid therapy OR electrolyte disorders OR critical care OR emergency medicine'
 
 
+TOPIC_TERMS = {
+    'sepsis': ['sepsis', 'septic shock'], 'respiratory': ['ards', 'respiratory distress syndrome', 'mechanical ventilation'],
+    'resuscitation': ['cardiac arrest', 'resuscitation', 'cpr'], 'cardiovascular': ['myocardial infarction', 'cardiogenic shock', 'acute coronary', 'pulmonary embolism'],
+    'neuro': ['stroke', 'neurocritical', 'intracranial', 'status epilepticus'], 'renal': ['acute kidney injury', 'crrt', 'renal replacement'],
+    'infection': ['antibiotic', 'antimicrobial', 'infection'], 'trauma': ['trauma', 'hemorrhage'], 'toxicology': ['poisoning', 'toxicology', 'overdose'],
+    'ultrasound': ['ultrasound', 'pocus'], 'fluids': ['fluid therapy', 'fluid resuscitation', 'electrolyte', 'hyponatremia', 'hyperkalemia']}
+
+
+def select_notifications(articles, settings):
+    mode = settings['mode']
+    if mode not in ('priority', 'all', 'off'):
+        raise ValueError('Invalid notification mode')
+    if mode == 'off':
+        return []
+    if mode == 'all':
+        return articles
+    terms = [term for topic in settings['topics'] for term in TOPIC_TERMS[topic]]
+    return [a for a in articles if a['priority'] in ('Cao', 'Quan trọng') and any(term in a['title'].lower() for term in terms)]
+
+
 def get(endpoint, **params):
     time.sleep(0.4)
     query = urllib.parse.urlencode(dict(params, db='pubmed', retmode='json', tool='MedUpdatePersonal'))
@@ -27,10 +47,10 @@ def search(term):
     return result['idlist']
 
 
-def send(articles):
+def send(articles, settings):
     key = os.environ['ONESIGNAL_API_KEY']
     ids = ','.join(sorted(a['id'] for a in articles))
-    body = dict(app_id=APP, included_segments=['Total Subscriptions'], target_channel='push', headings={'en': f'MedUpdate: {len(articles)} bài mới'}, contents={'en': articles[0]['priority'] + ' — ' + articles[0]['title'][:150]}, url=URL, idempotency_key=str(uuid.uuid5(uuid.NAMESPACE_URL, APP + ids)))
+    body = dict(app_id=APP, included_segments=['Total Subscriptions'], target_channel='push', headings={'en': f'MedUpdate: {len(articles)} bài mới'}, contents={'en': ' | '.join(a['title'][:100] for a in articles[:max(1, min(3, int(settings['max_per_notification'])))])}, url=URL, idempotency_key=str(uuid.uuid5(uuid.NAMESPACE_URL, APP + ids)))
     req = urllib.request.Request('https://api.onesignal.com/notifications', data=json.dumps(body).encode(), headers={'Authorization': 'Key ' + key, 'Content-Type': 'application/json'}, method='POST')
     with urllib.request.urlopen(req, timeout=30) as r:
         result = json.load(r)
@@ -56,9 +76,12 @@ def main():
             articles.append(dict(id=i, title=a.get('title', ''), priority=priority, journal=a.get('source', ''), date=a.get('pubdate', '')))
     articles.sort(key=lambda a: ({'Cao': 0, 'Quan trọng': 1, 'Thông thường': 2}[a['priority']], a['id'] not in critical, -int(a['id'])))
     fresh = [a for a in articles if old is not None and a['id'] not in old]
-    if fresh:
+    settings = json.loads(Path('notification_settings.json').read_text(encoding='utf-8'))
+    selected = select_notifications(fresh, settings)
+    print('Selected for push:', len(selected))
+    if selected:
         try:
-            send(fresh)
+            send(selected)
         except Exception as e:
             print('WARNING: OneSignal notification failed:', e)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()

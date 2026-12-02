@@ -1,0 +1,17 @@
+{
+  "mode": "priority",
+  "topics": [
+    "sepsis",
+    "respiratory",
+    "resuscitation",
+    "cardiovascular",
+    "neuro",
+    "renal",
+    "infection",
+    "trauma",
+    "toxicology",
+    "ultrasound",
+    "fluids"
+  ],
+  "max_per_notification": 2
+}
