@@ -49,6 +49,7 @@ jobs:
           mkdir -p _site
           cp *.html OneSignalSDKWorker.js feed.json guidelines.json _site/
           cp manifest.webmanifest medupdate-icon-192.png medupdate-icon-512.png _site/
+          cp notification_settings.json _site/
           ls -lah _site
 
       - name: Upload Pages artifact
