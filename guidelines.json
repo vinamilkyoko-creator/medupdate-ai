@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-02T15:44:37.496370+00:00",
+  "updated": "2026-12-02T17:18:39.403056+00:00",
   "articles": [
+    {
+      "id": "43123036",
+      "title": "AASLD-EASL Delphi consensus statement on surrogate endpoints and real-world evidence in primary biliary cholangitis.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Hepatology",
+      "date": "2026 Sep 1",
+      "types": [
+        "Journal Article",
+        "Consensus Statement"
+      ]
+    },
+    {
+      "id": "43122549",
+      "title": "An updated medical school headache medicine curriculum: An American Headache Society education guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Headache",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43121738",
+      "title": "Individualized HbA1c target setting relative to guideline recommendations in diabetes specialty care: a cross-sectional study with assessment of severe hypoglycemia.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Diabetol Int",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43121401",
       "title": "Correction: Japanese Clinical Practice Guideline for Diabetes 2019.",
@@ -1314,6 +1354,20 @@
       ]
     },
     {
+      "id": "43068708",
+      "title": "Ocular Screening in Children With Juvenile Idiopathic Arthritis or Treated With Hydroxychloroquine: Clinical Report.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Pediatrics",
+      "date": "2026 Dec 1",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
       "id": "43068692",
       "title": "Correction to 'The Management of Ovarian Hyperstimulation Syndrome Green-Top Guideline No. 5'.",
       "topics": [
@@ -2219,5 +2273,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
