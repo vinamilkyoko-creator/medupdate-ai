@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:02:28.302981+00:00",
+  "updated": "2026-12-03T22:42:00.299179+00:00",
   "articles": [
     {
       "id": "43130529",
@@ -723,13 +723,6 @@
       "date": "2026 Nov 27"
     },
     {
-      "id": "43122506",
-      "title": "Experiences and perceived impacts of care pathways for bereaved family members following sudden and unexpected child death in high-income countries: a qualitative evidence synthesis.",
-      "priority": "Quan trọng",
-      "journal": "Cochrane Database Syst Rev",
-      "date": "2026 Dec 2"
-    },
-    {
       "id": "43122444",
       "title": "MDM2 GENOMICS AND IMMUNE DYNAMICS IN LUNG CANCER: A BRIEF COMPUTATIONAL ANALYSIS.",
       "priority": "Quan trọng",
@@ -854,13 +847,6 @@
       "priority": "Quan trọng",
       "journal": "BMC Med Inform Decis Mak",
       "date": "2026 Nov 27"
-    },
-    {
-      "id": "43120221",
-      "title": "Large Language Model-Guided Evaluation of Clinical Pharmacology in Clinical Trial Protocols: A Proof-of-Concept Study with Rifampin.",
-      "priority": "Quan trọng",
-      "journal": "AAPS J",
-      "date": "2026 Dec 1"
     },
     {
       "id": "43120204",
@@ -2779,6 +2765,20 @@
       "priority": "Thông thường",
       "journal": "Dev Neurobiol",
       "date": "2027 Jan"
+    },
+    {
+      "id": "43122506",
+      "title": "Experiences and perceived impacts of care pathways for bereaved family members following sudden and unexpected child death in high-income countries: a qualitative evidence synthesis.",
+      "priority": "Thông thường",
+      "journal": "Cochrane Database Syst Rev",
+      "date": "2026 Dec 2"
+    },
+    {
+      "id": "43120221",
+      "title": "Large Language Model-Guided Evaluation of Clinical Pharmacology in Clinical Trial Protocols: A Proof-of-Concept Study with Rifampin.",
+      "priority": "Thông thường",
+      "journal": "AAPS J",
+      "date": "2026 Dec 1"
     }
   ]
 }
