@@ -1,4 +1,4 @@
-import json, os, re, urllib.request, urllib.error
+import json, os, re, time, urllib.request, urllib.error
 from pathlib import Path
 CACHE=Path('title_translations.json')
 URL='https://medupdate-ai.vinamilkyoko.workers.dev/'
@@ -23,20 +23,43 @@ def main():
     pending={}
     for a in read(Path('feed.json'),{}).get('articles',[]):
         k=str(a.get('id','')); t=a.get('title','')
-        if k.isdigit() and isinstance(t,str) and 0<len(t)<=1500 and cache.get(k,{}).get('en')!=t: pending[k]=t
-    keys=list(pending)[:40]
-    for i in range(0,len(keys),10):
-        batch={k:pending[k] for k in keys[i:i+10]}
+        if k.isdigit() and isinstance(t,str) and 0<len(t)<=1500 and (cache.get(k,{}).get('en')!=t or not cache.get(k,{}).get('vi')): pending[k]=t
+    # Oldest pending titles first, so new arrivals do not starve the backlog.
+    keys=list(reversed(list(pending)))[:40]
+    calls=0
+    stopped=False
+    def process(batch, retry=True):
+        nonlocal calls, stopped
+        if stopped or not batch or calls>=24: return
+        calls+=1
         try:
-            for k,v in translate(batch,token).items(): cache[k]={'en':batch[k],'vi':v}
+            result=translate(batch,token)
+            for k,v in result.items(): cache[k]={'en':batch[k],'vi':v}
             save(cache)
+            remaining={k:v for k,v in batch.items() if k not in result}
+            print(f'Batch saved: {len(result)}/{len(batch)}',flush=True)
         except urllib.error.HTTPError as e:
-            detail=e.read(1200).decode('utf-8',errors='replace')
-            for name in ('MEDUPDATE_ACCESS_TOKEN','ONESIGNAL_API_KEY'):
-                secret=os.environ.get(name,'').strip()
-                if secret: detail=detail.replace(secret,'[REDACTED]')
-            print(f'Translation HTTP {e.code}: {detail!r}',flush=True)
-            if e.code in (401,403,429): break
-        except Exception as e: print('Translation batch failed:',type(e).__name__,flush=True)
+            print(f'Translation HTTP {e.code}',flush=True)
+            if e.code in (401,403,429): stopped=True; return
+            if e.code not in (408,500,502,503,504): return
+            remaining=batch
+        except (ValueError, KeyError, TypeError, urllib.error.URLError, TimeoutError) as e:
+            print('Translation batch failed:',type(e).__name__,flush=True)
+            remaining=batch
+        if not remaining: return
+        time.sleep(3)
+        if len(remaining)>1:
+            pairs=list(remaining.items()); mid=len(pairs)//2
+            process(dict(pairs[:mid])); process(dict(pairs[mid:]))
+        elif retry:
+            process(remaining,False)
+    for i in range(0,len(keys),5):
+        if stopped or calls>=24: break
+        process({k:pending[k] for k in keys[i:i+5]})
+        time.sleep(2)
+    left=sum(cache.get(k,{}).get('en')!=v or not cache.get(k,{}).get('vi') for k,v in pending.items())
     print('Cached titles:',len(cache))
+    print('New translations:',len(pending)-left)
+    print('Pending feed titles:',left)
+    print('AI calls:',calls)
 if __name__=='__main__': main()
