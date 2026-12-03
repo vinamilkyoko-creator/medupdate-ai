@@ -42,11 +42,18 @@ jobs:
           python monitor.py
         env:
           ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+      - name: Translate research titles
+        continue-on-error: true
+        run: |
+          test -f title_translations.json || echo '{}' > title_translations.json
+          python translate_feed.py
+        env:
+          MEDUPDATE_ACCESS_TOKEN: ${{ secrets.MEDUPDATE_ACCESS_TOKEN }}
       - name: Save data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add monitor_results.json monitor_seen.json
+          git add monitor_results.json monitor_seen.json title_translations.json
           git add feed.json seen_articles.json guidelines.json guideline_seen.json briefings.json
           git diff --cached --quiet || (git commit -m 'Update medical feed and guidelines' && git push)
       - name: Prepare website
@@ -54,7 +61,7 @@ jobs:
           mkdir -p _site
           cp *.html OneSignalSDKWorker.js feed.json guidelines.json _site/
           cp manifest.webmanifest medupdate-icon-192.png medupdate-icon-512.png _site/
-          cp notification_settings.json briefings.json monitor_results.json _site/
+          cp notification_settings.json briefings.json monitor_results.json title_translations.json _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages
