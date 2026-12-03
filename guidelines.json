@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-03T09:43:43.970775+00:00",
+  "updated": "2026-12-03T12:20:08.622841+00:00",
   "articles": [
+    {
+      "id": "43127966",
+      "title": "Safeguarding Common Factors in Psychotherapy: A Team-Based Approach, Illustrating Principles From the Guideline-Informed Treatment for Personality Disorders.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Clin Psychol",
+      "date": "2026 Dec 2",
+      "types": [
+        "Case Reports",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43127580",
+      "title": "Quality, readability, originality, and guideline concordance of ChatGPT 5.5 Plus and Gemini 3.1 Pro responses to parent-oriented questions in pediatric dentistry: a comparative cross-sectional study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMC Oral Health",
+      "date": "2026 Jul 28",
+      "types": [
+        "Journal Article",
+        "Comparative Study"
+      ]
+    },
     {
       "id": "43126707",
       "title": "2026 American Society of Nuclear Cardiology guideline/Society of Nuclear Medicine & Molecular Imaging procedure standard for positron emission tomography radiotracers and protocols in nuclear cardiology procedures.",
@@ -1516,9 +1544,11 @@
       ],
       "priority": "Khác",
       "journal": "J Am Heart Assoc",
-      "date": "2026 Nov 22",
+      "date": "2026 Dec",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
       ]
     },
     {
@@ -2455,5 +2485,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
