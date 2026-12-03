@@ -1,6 +1,89 @@
 {
-  "updated": "2026-12-03T04:08:08.342708+00:00",
+  "updated": "2026-12-03T06:29:36.628745+00:00",
   "articles": [
+    {
+      "id": "43126707",
+      "title": "2026 American Society of Nuclear Cardiology guideline/Society of Nuclear Medicine & Molecular Imaging procedure standard for positron emission tomography radiotracers and protocols in nuclear cardiology procedures.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Nucl Cardiol",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43126604",
+      "title": "[Guidelines for the surgical management of low rectal cancer (2026 edition)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Wei Chang Wai Ke Za Zhi",
+      "date": "2026 Nov 25",
+      "types": [
+        "Journal Article",
+        "English Abstract",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43126585",
+      "title": "[Clinical practice guideline for the diagnosis and management of Still's disease (2026)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Er Ke Za Zhi",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43126205",
+      "title": "European Paediatric Surgeons' Association Consensus Statement on the Management of Persistent Chylothorax and Persistent Chylous Ascites in Pediatric Patients.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Pediatr Surg",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43125917",
+      "title": "2026 guideline updates for acute pulmonary embolism.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Am J Emerg Med",
+      "date": "2026 Nov 25",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43125847",
+      "title": "Impact of national antibiotic guideline implementation on pediatric pleural empyema: a 10-year retrospective single-center study.",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Arch Pediatr",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43125575",
       "title": "Sleep-related male sexual dysfunction: a clinical consensus and guideline from the Asia Pacific Society for Sexual Medicine (2026).",
@@ -2372,5 +2455,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 6
 }
