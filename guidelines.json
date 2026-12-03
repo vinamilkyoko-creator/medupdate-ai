@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-03T14:57:41.765579+00:00",
+  "updated": "2026-12-03T16:58:33.730980+00:00",
   "articles": [
+    {
+      "id": "43130529",
+      "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ann Thorac Surg",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43130507",
+      "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) expert consensus document: Surgical management of the small aortic root and annulus.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Thorac Cardiovasc Surg",
+      "date": "2026 Nov 20",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43130150",
+      "title": "Proposed updates to the histopathologic evaluation of Xenopus laevis thyroid glands in guideline testing for potential endocrine activity.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Crit Rev Toxicol",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43128616",
+      "title": "Artificial intelligence-enabled updating and application of guideline-based algorithms for symptom management in adults with cancer: a concordance evaluation of cancer-related fatigue, depression, and pain.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Front Med (Lausanne)",
+      "date": "2026",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43127966",
       "title": "Safeguarding Common Factors in Psychotherapy: A Team-Based Approach, Illustrating Principles From the Guideline-Informed Treatment for Personality Disorders.",
@@ -122,9 +177,9 @@
       "journal": "Sex Med Rev",
       "date": "2026 Sep 30",
       "types": [
+        "Consensus Statement",
         "Journal Article",
-        "Review",
-        "Consensus Statement"
+        "Practice Guideline"
       ]
     },
     {
@@ -472,9 +527,8 @@
       "journal": "J Orthop Sports Phys Ther",
       "date": "2026 Dec",
       "types": [
-        "Scoping Review",
         "Journal Article",
-        "Review"
+        "Scoping Review"
       ]
     },
     {
@@ -1229,6 +1283,20 @@
       "types": [
         "Journal Article",
         "Review"
+      ]
+    },
+    {
+      "id": "43082200",
+      "title": "Drug-Influenced Gingival Enlargement: A Practical Guide for Dental Professionals.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Prim Dent J",
+      "date": "2026 Sep",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -2081,7 +2149,7 @@
       ],
       "priority": "Khác",
       "journal": "J Heart Lung Transplant",
-      "date": "2026 Nov 5",
+      "date": "2026 Nov 19",
       "types": [
         "Journal Article",
         "Practice Guideline"
@@ -2485,5 +2553,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
