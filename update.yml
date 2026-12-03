@@ -1,0 +1,89 @@
+name: MedUpdate automatic feed
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: medupdate-feed
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Update medical feed
+        run: python check_updates.py
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+      - name: Update guidelines
+        run: python check_guidelines.py
+        env:
+          GUIDELINE_PUSH: 'false'
+      - name: Initialize briefing archive if missing
+        run: test -f briefings.json || echo '{"days":[]}' > briefings.json
+      - name: Daily briefing
+        continue-on-error: true
+        run: python daily_briefing.py
+        env:
+          MEDUPDATE_ACCESS_TOKEN: ${{ secrets.MEDUPDATE_ACCESS_TOKEN }}
+      - name: Personalized monitor
+        continue-on-error: true
+        run: |
+          test -f monitor_results.json || echo '{"enabled":false,"updated":null,"groups":[]}' > monitor_results.json
+          test -f monitor_seen.json || echo '[]' > monitor_seen.json
+          python monitor.py
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+      - name: Translate research titles
+        continue-on-error: true
+        run: |
+          test -f title_translations.json || echo '{}' > title_translations.json
+          python translate_feed.py
+        env:
+          MEDUPDATE_ACCESS_TOKEN: ${{ secrets.MEDUPDATE_ACCESS_TOKEN }}
+      - name: Save data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add monitor_results.json monitor_seen.json title_translations.json
+          git add feed.json seen_articles.json guidelines.json guideline_seen.json briefings.json
+          git diff --cached --quiet || (git commit -m 'Update medical feed and guidelines' && git push)
+      - name: Prepare website
+        run: |
+          mkdir -p _site
+          cp *.html OneSignalSDKWorker.js feed.json guidelines.json _site/
+          cp manifest.webmanifest medupdate-icon-192.png medupdate-icon-512.png _site/
+          cp notification_settings.json briefings.json monitor_results.json title_translations.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages
+          path: _site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
+      - uses: actions/checkout@v4
+      - name: Notify daily briefing
+        continue-on-error: true
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          BRIEFING_PUSH: 'false'
+        run: |
+          git pull --ff-only origin main
+          python -c "import daily_briefing as b,json; day=b.dt.datetime.now(b.TZ).date().isoformat(); rows=json.loads(b.PATH.read_text())['days']; b.notify(day) if any(x['date']==day for x in rows) else None"
