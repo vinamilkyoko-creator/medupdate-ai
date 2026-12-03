@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-02T23:23:52.546579+00:00",
+  "updated": "2026-12-03T01:29:47.295686+00:00",
   "articles": [
+    {
+      "id": "43125575",
+      "title": "Sleep-related male sexual dysfunction: a clinical consensus and guideline from the Asia Pacific Society for Sexual Medicine (2026).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Sex Med Rev",
+      "date": "2026 Sep 30",
+      "types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement"
+      ]
+    },
+    {
+      "id": "43125488",
+      "title": "[Clinical Communication Training: Recommendations of the Portuguese Society for Clinical Communication in Healthcare].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Acta Med Port",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
+      ]
+    },
+    {
+      "id": "43125482",
+      "title": "Blinded comparison of generative artificial intelligence and a guideline-derived patient FAQ for patient education in benign paroxysmal positional vertigo.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Vestib Res",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43123757",
+      "title": "Updated 2026 Comprehensive Evidence-Based ASIPP Guidelines for Sedation and Fasting Status of Patients Undergoing Interventional Pain Management Procedures.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Pain Physician",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article",
+        "Review",
+        "Guideline"
+      ]
+    },
+    {
+      "id": "43123533",
+      "title": "BMI Thresholds and PREVENT Equation for Asians: Appraisal of the 2026 AHA CKM Guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "JACC Asia",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43123527",
+      "title": "Secondary Stroke Prevention in China: From Guideline Targets to Sustained Control.",
+      "topics": [
+        "Neurocritical"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "JACC Asia",
+      "date": "2026 Dec",
+      "types": [
+        "Editorial"
+      ]
+    },
     {
       "id": "43123036",
       "title": "AASLD-EASL Delphi consensus statement on surrogate endpoints and real-world evidence in primary biliary cholangitis.",
@@ -471,6 +555,21 @@
       ]
     },
     {
+      "id": "43108009",
+      "title": "Myalgic encephalomyelitis/chronic fatigue syndrome and overlapping post-acute infection syndromes: international expert consensus framework for diagnostic standardization.",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "BMC Med",
+      "date": "2026 Sep 7",
+      "types": [
+        "Consensus Statement",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
       "id": "43107791",
       "title": "Hypoglossal Nerve Stimulation for Obstructive Sleep Apnoea: A UK Expert Consensus Statement on Standards of Care in the NHS.",
       "topics": [
@@ -678,8 +777,8 @@
       "journal": "Arq Bras Cir Dig",
       "date": "2026",
       "types": [
-        "Journal Article",
         "Consensus Statement",
+        "Journal Article",
         "Practice Guideline"
       ]
     },
@@ -2273,5 +2372,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 7
 }
