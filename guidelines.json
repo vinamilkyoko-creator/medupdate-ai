@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-03T22:42:03.963414+00:00",
+  "updated": "2026-12-04T01:14:43.750650+00:00",
   "articles": [
+    {
+      "id": "43131499",
+      "title": "Enhancing Regional COPD Care Through Guideline Implementation and Audit of a Postexacerbation Transition Bundle in China's County-Level Hospitals: Protocol for a Multicenter, Prospective, Cluster-Randomized Interventional Study (BRIDGE-COPD).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "JMIR Res Protoc",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43130631",
+      "title": "Real-world usage and guideline adherence of next-generation imaging in advanced prostate cancer.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Nucl Med Mol Imaging",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43130529",
       "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
@@ -2553,5 +2579,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
