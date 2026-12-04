@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-04T03:18:59.358765+00:00",
+  "updated": "2026-12-04T04:50:38.880110+00:00",
   "articles": [
+    {
+      "id": "43132521",
+      "title": "(18)F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Nucl Med",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43132478",
+      "title": "Guidelines for the Multimodality Cardiovascular Imaging of Adult Patients with Genetic Cardiomyopathies: Recommendations from the American Society of Echocardiography in Collaboration with the Cardiovascular Imaging Society of the Inter-American Society of Cardiology and the Department of Cardiovascular Imaging of the Brazilian Society of Cardiology.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Am Soc Echocardiogr",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43132455",
+      "title": "Maintaining Guideline Currency: A 12-Month Update of the 2025 iCARDIO Alliance Global Implementation Guidelines on Heart Failure.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Heart Lung Circ",
+      "date": "2026 Dec",
+      "types": [
+        "Editorial"
+      ]
+    },
     {
       "id": "43131499",
       "title": "Enhancing Regional COPD Care Through Guideline Implementation and Audit of a Postexacerbation Transition Bundle in China's County-Level Hospitals: Protocol for a Multicenter, Prospective, Cluster-Randomized Interventional Study (BRIDGE-COPD).",
@@ -953,7 +993,7 @@
       ],
       "priority": "Khác",
       "journal": "Int J Med Inform",
-      "date": "2026 Nov 21",
+      "date": "2027 Feb",
       "types": [
         "Journal Article"
       ]
@@ -2579,5 +2619,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
