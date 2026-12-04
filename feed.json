@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:24:55.300398+00:00",
+  "updated": "2026-12-04T22:27:45.377574+00:00",
   "articles": [
     {
       "id": "43132478",
@@ -440,13 +440,6 @@
       "title": "Contemporary evidence on pain in migrant children: a rapid scoping review.",
       "priority": "Quan trọng",
       "journal": "Front Pain Res (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43129087",
-      "title": "Global approaches to identifying pediatric hearing loss: a systematic scoping review of screening programs for preschool- and school-aged children.",
-      "priority": "Quan trọng",
-      "journal": "Front Public Health",
       "date": "2026"
     },
     {
@@ -2793,6 +2786,13 @@
       "priority": "Thông thường",
       "journal": "Clin Obes",
       "date": "2027 Feb"
+    },
+    {
+      "id": "43129087",
+      "title": "Global approaches to identifying pediatric hearing loss: a systematic scoping review of screening programs for preschool- and school-aged children.",
+      "priority": "Thông thường",
+      "journal": "Front Public Health",
+      "date": "2026"
     }
   ]
 }
