@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-04T16:05:09.574564+00:00",
+  "updated": "2026-12-04T17:04:48.964591+00:00",
   "articles": [
+    {
+      "id": "43137542",
+      "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Neuro Oncol",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43137539",
+      "title": "Corrigendum to \"Cystic Fibrosis Related Diabetes: a first Canadian Clinical Practice guideline\": [Canadian Journal of Diabetes (2025)49(1):19-28.e16].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Can J Diabetes",
+      "date": "2026 Nov 15",
+      "types": [
+        "Published Erratum"
+      ]
+    },
+    {
+      "id": "43136144",
+      "title": "Enhanced Recovery After Surgery Society Guideline Recommendations for Pediatric Appendectomy.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "World J Surg",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43135808",
+      "title": "Key updates and clinical implications of the 2026 American Heart Association/American Stroke Association acute ischemic stroke guideline.",
+      "topics": [
+        "Neurocritical"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Brain Circ",
+      "date": "2026 Oct-Dec",
+      "types": [
+        "Letter"
+      ]
+    },
     {
       "id": "43133573",
       "title": "Immunotherapy and targeted therapy for gastric cancer: insights from the 2026 ASCO guideline updates and perioperative advances.",
@@ -2659,5 +2711,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
