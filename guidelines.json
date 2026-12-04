@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-04T10:10:03.738060+00:00",
+  "updated": "2026-12-04T11:30:50.169867+00:00",
   "articles": [
+    {
+      "id": "43133573",
+      "title": "Immunotherapy and targeted therapy for gastric cancer: insights from the 2026 ASCO guideline updates and perioperative advances.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Exp Hematol Oncol",
+      "date": "2026 Dec 3",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43133469",
+      "title": "Treatment of immune-mediated neuropathies : S2e guideline of the German neurological society, the Austrian society of neurology, and the Swiss neurological society.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Neurol Res Pract",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43133449",
+      "title": "Guideline awareness and knowledge in the emergency management of traumatic dental injuries: a multicenter cross-sectional study.",
+      "topics": [
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "BMC Oral Health",
+      "date": "2026 Sep 15",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43132521",
       "title": "(18)F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM.",
@@ -2619,5 +2659,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
