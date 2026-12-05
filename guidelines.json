@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-05T10:28:56.315395+00:00",
+  "updated": "2026-12-05T11:26:23.728540+00:00",
   "articles": [
+    {
+      "id": "43140328",
+      "title": "Reduced effectiveness of permethrin in scabies across Europe: A call for urgent guideline revision.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Eur Acad Dermatol Venereol",
+      "date": "2026 Dec 5",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43140257",
+      "title": "Definition of minimally invasive approach in cardiac surgery: an Italian consensus statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Cardiovasc Med (Hagerstown)",
+      "date": "2026 Dec 1",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43140091",
+      "title": "Impact of contemporary guideline-directed medical therapy on partial myocardial recovery in HeartMate 3 left ventricular assist device patients.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Int J Artif Organs",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43139684",
       "title": "Consensus statement of the Standards Committee of the Spanish Society of Neonatology on the diagnosis and management of neonatal polycythemia.",
@@ -2820,5 +2859,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
