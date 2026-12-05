@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-05T03:59:10.379868+00:00",
+  "updated": "2026-12-05T04:59:35.384218+00:00",
   "articles": [
+    {
+      "id": "43139684",
+      "title": "Consensus statement of the Standards Committee of the Spanish Society of Neonatology on the diagnosis and management of neonatal polycythemia.",
+      "topics": [
+        "ARDS / Ventilation"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "An Pediatr (Engl Ed)",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43139524",
+      "title": "Protocol for the development of the BSG/BSPGHAN 2026 clinical practice guideline for transition in the setting of developmentally appropriate healthcare for adolescents and young persons with inflammatory bowel disease and other chronic gastrointestinal disorders.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMJ Open Gastroenterol",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43139492",
+      "title": "Economic implications of achieving the guideline benchmark for timely hip-fracture surgery: a Canadian population-based modelling study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Can J Surg",
+      "date": "2026 Nov-Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43139343",
+      "title": "Lot verification for point-of-care tests: a practical protocol for small studies.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Clin Biochem",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43139164",
+      "title": "[Methods for cervical ripening in the context of labor induction. Guidelines of the French College of Obstetricians and Gynecologist. Expert consensus from a Delphi method.].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Gynecol Obstet Fertil Senol",
+      "date": "2026 Dec 4",
+      "types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43138737",
+      "title": "Re: Falls and Fall Prevention Writing Group: Kazdan C, Lathia A, Salazar A, et al. Falls and Fall Prevention in the Post-Acute and Long-Term Care Setting Clinical Practice Guideline. J Am Med Dir Assoc. 2026 Apr;27(4):106033. doi: 10.1016/j.jamda.2025.106033. Epub 2026 Mar 9. PMID: 41644101.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Am Med Dir Assoc",
+      "date": "2026 Dec 4",
+      "types": [
+        "Letter"
+      ]
+    },
     {
       "id": "43138031",
       "title": "Implementation of the CONSORT 2025 guideline for reporting randomized trials: surveys of awareness, barriers, and the way forward in the medical writing industry with exploratory insights from the publishing industry.",
@@ -2739,5 +2820,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 6
 }
