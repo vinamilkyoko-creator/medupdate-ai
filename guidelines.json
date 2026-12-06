@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:47:18.289418+00:00",
+  "updated": "2026-12-06T22:46:31.270098+00:00",
   "articles": [
     {
       "id": "43142893",
@@ -398,7 +398,8 @@
       "journal": "JMIR Res Protoc",
       "date": "2026 Dec 3",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial"
       ]
     },
     {
@@ -411,7 +412,8 @@
       "journal": "Eur J Nucl Med Mol Imaging",
       "date": "2026 Dec 3",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study"
       ]
     },
     {
