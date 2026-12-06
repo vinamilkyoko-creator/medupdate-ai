@@ -1,6 +1,113 @@
 {
-  "updated": "2026-12-06T04:36:17.303526+00:00",
+  "updated": "2026-12-06T05:33:37.402288+00:00",
   "articles": [
+    {
+      "id": "43142893",
+      "title": "Comorbidities, medications, and outcomes in heart failure by cardiovascular-kidney-metabolic disease pattern: A retrospective real-world analysis under the 2026 AHA/ACC/ADA/ASN guideline.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Heart Lung",
+      "date": "2026 Dec 5",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43142641",
+      "title": "Association Between Statewide Medicaid Expansion, Receipt of Guideline-concordant Therapy, and Mortality in Esophageal Cancer.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ann Surg",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43142325",
+      "title": "ACR Appropriateness Criteria® Delayed Fracture Healing.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Am Coll Radiol",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43142314",
+      "title": "Sore throat management and guideline adherence: a comparison of locum physicians and permanently employed clinicians in primary care.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Scand J Prim Health Care",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43141988",
+      "title": "A guideline for case reports in psychiatry from India (CRIMP) - Now in the equator network!",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Indian J Psychiatry",
+      "date": "2026 Nov",
+      "types": [
+        "Editorial"
+      ]
+    },
+    {
+      "id": "43141372",
+      "title": "Characterization of Guideline-Discordant Nodal Staging Among Patients With Non-Small Cell Lung Cancer.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "CHEST Pulm",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43141267",
+      "title": "Sustained Remission of New-onset Heart Failure in Genetic Cardiomyopathy Without Contemporary Four-pillar Therapy: Implications for 'Personalized Guideline-directed Medical Therapy'.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "US Cardiol",
+      "date": "2026",
+      "types": [
+        "Case Reports",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43141203",
+      "title": "Guideline adherence in intra-arrest mechanical ventilation during out-of-hospital cardiac arrest: respiratory frequency and its association with minute ventilation in a retrospective device-registry study.",
+      "topics": [
+        "ARDS / Ventilation",
+        "CPR"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Resusc Plus",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43140328",
       "title": "Reduced effectiveness of permethrin in scabies across Europe: A call for urgent guideline revision.",
@@ -2859,5 +2966,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 8
 }
