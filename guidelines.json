@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-07T05:19:41.181400+00:00",
+  "updated": "2026-12-07T06:52:30.694676+00:00",
   "articles": [
+    {
+      "id": "43144861",
+      "title": "[Chinese national guideline on diagnosis and management of cough (2026 edition)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Jie He He Hu Xi Za Zhi",
+      "date": "2026 Dec 12",
+      "types": [
+        "Journal Article",
+        "English Abstract",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43144860",
+      "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Jie He He Hu Xi Za Zhi",
+      "date": "2026 Dec 12",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
+      ]
+    },
+    {
+      "id": "43144859",
+      "title": "[Key updates to the Chinese national guideline on diagnosis and management of cough (2026 edition)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Jie He He Hu Xi Za Zhi",
+      "date": "2026 Dec 12",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
     {
       "id": "43142893",
       "title": "Comorbidities, medications, and outcomes in heart failure by cardiovascular-kidney-metabolic disease pattern: A retrospective real-world analysis under the 2026 AHA/ACC/ADA/ASN guideline.",
@@ -345,7 +389,8 @@
       "journal": "BMC Oral Health",
       "date": "2026 Sep 15",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study"
       ]
     },
     {
@@ -400,6 +445,21 @@
       "types": [
         "Journal Article",
         "Randomized Controlled Trial"
+      ]
+    },
+    {
+      "id": "43130826",
+      "title": "A Multinational Association of Supportive Care in Cancer Clinical Practice Statement: management of nutrition impact symptoms in advanced cancer.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Support Care Cancer",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article",
+        "Review",
+        "Practice Guideline"
       ]
     },
     {
@@ -2969,5 +3029,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
