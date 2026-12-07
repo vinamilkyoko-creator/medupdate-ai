@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-07T10:17:39.580860+00:00",
+  "updated": "2026-12-07T11:37:28.651567+00:00",
   "articles": [
+    {
+      "id": "43145725",
+      "title": "New Guideline on SFN Testing Has Shortcomings Regarding Proximal Biopsies and Novel Antibodies, Including Plexin D1.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Muscle Nerve",
+      "date": "2026 Dec 6",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43145426",
+      "title": "Executive summary of the joint consensus statement from the European association of neurosurgical societies (EANS) and the world society of emergency surgery (WSES) on the management of the pregnant women with severe isolated traumatic brain injury.",
+      "topics": [
+        "Neurocritical",
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "World J Emerg Surg",
+      "date": "2026 Sep 11",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43144861",
       "title": "[Chinese national guideline on diagnosis and management of cough (2026 edition)].",
@@ -3029,5 +3056,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
