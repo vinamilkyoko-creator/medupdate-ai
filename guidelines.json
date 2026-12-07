@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-07T23:00:08.152491+00:00",
+  "updated": "2026-12-07T23:56:30.202301+00:00",
   "articles": [
+    {
+      "id": "43148114",
+      "title": "Guideline-Based Retrieval-Augmented Generation for Large Language Model Cancer Treatment Recommendations: A Multicancer, Case Based Evaluation in Artificial Intelligence Information Retrieval.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "JCO Clin Cancer Inform",
+      "date": "2026 Oct-Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43147590",
+      "title": "2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Antiviral Treatment for Mild to Moderate COVID-19 in Infants, Children, and Adolescents.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Clin Infect Dis",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43147393",
+      "title": "Recommendations for the measurement of plasma and urinary clearance of [(99m)Tc]TcDTPA: a consensus statement from the French Society of Radiopharmacy (SOFRA).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "EJNMMI Radiopharm Chem",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43145725",
       "title": "New Guideline on SFN Testing Has Shortcomings Regarding Proximal Biopsies and Novel Antibodies, Including Plexin D1.",
@@ -25,7 +64,8 @@
       "journal": "World J Emerg Surg",
       "date": "2026 Sep 11",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Consensus Statement"
       ]
     },
     {
@@ -70,6 +110,36 @@
       "types": [
         "English Abstract",
         "Journal Article"
+      ]
+    },
+    {
+      "id": "43144858",
+      "title": "[Key updates to the management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Jie He He Hu Xi Za Zhi",
+      "date": "2026 Dec 12",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
+      ]
+    },
+    {
+      "id": "43144584",
+      "title": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Age Ageing",
+      "date": "2026 Nov 30",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
       ]
     },
     {
@@ -203,7 +273,9 @@
       "journal": "J Cardiovasc Med (Hagerstown)",
       "date": "2026 Dec 1",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Consensus Statement",
+        "Systematic Review"
       ]
     },
     {
@@ -3057,5 +3129,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
