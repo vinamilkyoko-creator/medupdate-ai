@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-08T10:10:05.301645+00:00",
+  "updated": "2026-12-08T11:30:39.928571+00:00",
   "articles": [
+    {
+      "id": "43149805",
+      "title": "Operationalizing patient engagement in surgical guideline development: early implementation experience.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Surg Endosc",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43149408",
       "title": "Clinical practice guideline for the management of systemic lupus erythematosus in adults in Costa Rica: Costa Rican Association of Rheumatology Consensus.",
@@ -3199,5 +3212,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
