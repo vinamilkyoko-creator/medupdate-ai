@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-08T16:02:23.164761+00:00",
+  "updated": "2026-12-08T17:09:18.075450+00:00",
   "articles": [
+    {
+      "id": "43152210",
+      "title": "Bridging the guideline-to-practice gap: experiences from two Italian cardiovascular societies recognized by the ACNAP National Societies Award.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Eur J Cardiovasc Nurs",
+      "date": "2026 Dec 8",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43149805",
       "title": "Operationalizing patient engagement in surgical guideline development: early implementation experience.",
@@ -626,8 +639,8 @@
       "journal": "JMIR Res Protoc",
       "date": "2026 Dec 3",
       "types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
+        "Clinical Trial Protocol",
+        "Journal Article"
       ]
     },
     {
@@ -3212,5 +3225,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
