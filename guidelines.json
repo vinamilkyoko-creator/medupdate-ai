@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-08T04:00:43.528887+00:00",
+  "updated": "2026-12-08T05:05:49.178421+00:00",
   "articles": [
+    {
+      "id": "43149408",
+      "title": "Clinical practice guideline for the management of systemic lupus erythematosus in adults in Costa Rica: Costa Rican Association of Rheumatology Consensus.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Reumatol Clin (Engl Ed)",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43149290",
+      "title": "Implementation of a guideline-based geriatric trauma admission order set: a multicentre exploratory before-after study evaluating fall-related injuries in Dallas, Texas, USA.",
+      "topics": [
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Inj Prev",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43148805",
+      "title": "Implementation of the American Physical Therapy Association Clinical Practice Guideline Related to the Physical Therapist Management of Parkinson's Disease in Inpatient Rehab.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arch Phys Med Rehabil",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43148692",
+      "title": "[Gestational Diabetes: Guidelines from the College of French Gynecologists and Obstetricians and from the French Society of Diabetology].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Gynecol Obstet Fertil Senol",
+      "date": "2026 Dec 7",
+      "types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43148691",
+      "title": "[Update of the 2011 Clinical Practice Guidelines on prolonged pregnancy: should induction of labour be routinely offered from 41+0 weeks of gestation?].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Gynecol Obstet Fertil Senol",
+      "date": "2026 Dec 7",
+      "types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43148114",
       "title": "Guideline-Based Retrieval-Augmented Generation for Large Language Model Cancer Treatment Recommendations: A Multicancer, Case Based Evaluation in Artificial Intelligence Information Retrieval.",
@@ -1256,7 +1326,7 @@
     },
     {
       "id": "43109973",
-      "title": "Impact of the 2021 Resuscitation Council UK Anaphylaxis Guideline on hospital admissions for anaphylaxis in England.",
+      "title": "Impact of the 2021 Resuscitation Council UK anaphylaxis guideline on hospital admissions for anaphylaxis in England.",
       "topics": [
         "CPR"
       ],
@@ -3129,5 +3199,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
