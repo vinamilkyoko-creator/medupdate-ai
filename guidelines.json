@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-08T21:56:06.701861+00:00",
+  "updated": "2026-12-08T22:57:35.597117+00:00",
   "articles": [
+    {
+      "id": "43153401",
+      "title": "[Lipoprotein(a) in Spain: From guideline recommendation to clinical implementation].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "An Sist Sanit Navar",
+      "date": "2026 Dec 8",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43153258",
+      "title": "Comparative evaluation of derived concentration guideline levels for residual radioactivity in the planned decommissioning of a pressurized water reactor and a pressurized heavy water reactor in Korea.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Radiat Prot Dosimetry",
+      "date": "2026 Dec 8",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43152210",
       "title": "Bridging the guideline-to-practice gap: experiences from two Italian cardiovascular societies recognized by the ACNAP National Societies Award.",
@@ -12,6 +38,21 @@
       "date": "2026 Dec 8",
       "types": [
         "Journal Article"
+      ]
+    },
+    {
+      "id": "43150151",
+      "title": "Diagnosis and management of bone fragility fractures in children and adolescents: Good Clinical Practice Recommendations of the Italian Society of Pediatric Endocrinology and Diabetology (ISPED).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ital J Pediatr",
+      "date": "2026 Sep 11",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
       ]
     },
     {
@@ -3225,5 +3266,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
