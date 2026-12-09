@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T06:10:26.749992+00:00",
+  "updated": "2026-12-09T08:36:05.349250+00:00",
   "articles": [
+    {
+      "id": "43154475",
+      "title": "Key Actions of the October 20, 2026 Meeting of the AACP Board of Directors.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Am J Pharm Educ",
+      "date": "2026 Dec 8",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43153401",
       "title": "[Lipoprotein(a) in Spain: From guideline recommendation to clinical implementation].",
@@ -3266,5 +3280,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
