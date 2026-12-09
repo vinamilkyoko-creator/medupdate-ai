@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-09T16:11:45.869821+00:00",
+  "updated": "2026-12-09T17:58:21.021265+00:00",
   "articles": [
+    {
+      "id": "43158652",
+      "title": "ACR Appropriateness Criteria® Gastrointestinal Fistulas.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Am Coll Radiol",
+      "date": "2026 Dec 8",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43158648",
+      "title": "International Society for Heart and Lung Transplantation Consensus Statement on Recommendations for Processing Explanted Native and Allograft Hearts.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Heart Lung Transplant",
+      "date": "2026 Nov 4",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43156254",
       "title": "SIOI Policy on Minimal intervention dentistry (MID) for the Management of Carious Lesions in Primary and Young Permanent Teeth.",
@@ -344,8 +372,7 @@
       "date": "2026 Nov 30",
       "types": [
         "Journal Article",
-        "Practice Guideline",
-        "Review"
+        "Practice Guideline"
       ]
     },
     {
@@ -479,9 +506,8 @@
       "journal": "J Cardiovasc Med (Hagerstown)",
       "date": "2026 Dec 1",
       "types": [
-        "Journal Article",
         "Consensus Statement",
-        "Systematic Review"
+        "Journal Article"
       ]
     },
     {
@@ -576,6 +602,21 @@
       "date": "2026 Dec 4",
       "types": [
         "Letter"
+      ]
+    },
+    {
+      "id": "43138618",
+      "title": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Anaesthesiol",
+      "date": "2027 Jan 1",
+      "types": [
+        "Consensus Statement",
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -3335,5 +3376,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
