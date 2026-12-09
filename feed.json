@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-09T21:40:51.953878+00:00",
+  "updated": "2026-12-09T23:10:58.332307+00:00",
   "articles": [
-    {
-      "id": "43158652",
-      "title": "ACR Appropriateness Criteria® Gastrointestinal Fistulas.",
-      "priority": "Cao",
-      "journal": "J Am Coll Radiol",
-      "date": "2026 Dec 8"
-    },
     {
       "id": "43144860",
       "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
@@ -23,18 +16,18 @@
       "date": "2026 Dec 12"
     },
     {
+      "id": "43158652",
+      "title": "ACR Appropriateness Criteria® Gastrointestinal Fistulas.",
+      "priority": "Cao",
+      "journal": "J Am Coll Radiol",
+      "date": "2026 Dec 8"
+    },
+    {
       "id": "43156254",
       "title": "SIOI Policy on Minimal intervention dentistry (MID) for the Management of Carious Lesions in Primary and Young Permanent Teeth.",
       "priority": "Cao",
       "journal": "Eur J Paediatr Dent",
       "date": "2026 Dec 1"
-    },
-    {
-      "id": "43154475",
-      "title": "Key Actions of the October 20, 2026 Meeting of the AACP Board of Directors.",
-      "priority": "Cao",
-      "journal": "Am J Pharm Educ",
-      "date": "2026 Dec 8"
     },
     {
       "id": "43149408",
@@ -65,6 +58,13 @@
       "date": "2026 Dec 12"
     },
     {
+      "id": "43158726",
+      "title": "Fluorescence imaging of gastrointestinal tumors using an EpCAM-targeting agent: a translational patient study.",
+      "priority": "Quan trọng",
+      "journal": "Eur J Nucl Med Mol Imaging",
+      "date": "2026 Dec 9"
+    },
+    {
       "id": "43155034",
       "title": "Efficacy and Safety of Oral PCSK9 Inhibitors in Adults With Hypercholesterolemia: A GRADE-Assessed Meta-Analysis and Meta-Regression of Randomized Controlled Trials With Trial Sequential Analysis.",
       "priority": "Quan trọng",
@@ -91,6 +91,188 @@
       "priority": "Quan trọng",
       "journal": "Nurs Crit Care",
       "date": "2027 Jan"
+    },
+    {
+      "id": "43159642",
+      "title": "Phase III Randomized Study of Physician's Choice Therapy Versus Best Supportive Care in Second-Line or Later Head and Neck Cancer With Poor Performance Status.",
+      "priority": "Quan trọng",
+      "journal": "JCO Glob Oncol",
+      "date": "2026 Dec"
+    },
+    {
+      "id": "43159640",
+      "title": "Low- Versus Standard-Dose Anti-PD-1 Immunotherapy for Non-Small Cell Lung Cancer: A Systematic Review and Reconstructed Pseudo-Individual Patient Data Meta-Analysis.",
+      "priority": "Quan trọng",
+      "journal": "JCO Glob Oncol",
+      "date": "2026 Dec"
+    },
+    {
+      "id": "43159439",
+      "title": "Videolaryngoscopes and video stylets versus direct laryngoscopy for anatomical and physiological difficult airway management: A systematic review and network meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159419",
+      "title": "Effect of photobiomodulation on the healing of venous ulcers in the lower limbs: Protocol for a randomized, double-blind, controlled clinical trial.",
+      "priority": "Quan trọng",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159409",
+      "title": "Measurement Properties of Appraisal Tools for Systematic Reviews Including Mixed Methods Study Designs: A Systematic Review.",
+      "priority": "Quan trọng",
+      "journal": "J Eval Clin Pract",
+      "date": "2026 Dec"
+    },
+    {
+      "id": "43159344",
+      "title": "The Effectiveness of Digital Technology Interventions for Depressive and Anxiety Symptoms: Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "priority": "Quan trọng",
+      "journal": "J Med Internet Res",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159331",
+      "title": "Fitness and Wellness Inclusive Tele-Health User System (FitWithUs) Using Adaptive Telehealth to Increase Physical Activity in Adults With Mobility Impairments: Protocol for a Sequential Multiple Assignment Randomized Trial (SMART).",
+      "priority": "Quan trọng",
+      "journal": "JMIR Res Protoc",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159325",
+      "title": "Parents' Experiences of Providing Home Care for Children With Epilepsy: A Qualitative Systematic Review and Meta-Aggregation.",
+      "priority": "Quan trọng",
+      "journal": "Nurs Open",
+      "date": "2026 Dec"
+    },
+    {
+      "id": "43159213",
+      "title": "Addressing Measurement Error in Repeated Biomarker Assessments Through Bayesian Latent Growth Curve Modeling.",
+      "priority": "Quan trọng",
+      "journal": "Nurs Res",
+      "date": "2027 Jan-Feb 01"
+    },
+    {
+      "id": "43159135",
+      "title": "Does It Matter When a Kidney Is Transplanted? In-Hours Versus out-of-Hours Outcomes in 169 429 Recipients: A Systematic Review, Meta-Analysis, and Meta-Regression.",
+      "priority": "Quan trọng",
+      "journal": "Clin Transplant",
+      "date": "2026 Dec"
+    },
+    {
+      "id": "43159114",
+      "title": "Lung Utilization and Recipient Outcomes After Thoracoabdominal Normothermic Regional Perfusion: A Systematic Review and Meta-Analysis.",
+      "priority": "Quan trọng",
+      "journal": "Clin Transplant",
+      "date": "2026 Dec"
+    },
+    {
+      "id": "43159040",
+      "title": "Preferences of Healthcare Providers and At-Risk Patients for Hepatocellular Carcinoma Surveillance: A Systematic Scoping Review.",
+      "priority": "Quan trọng",
+      "journal": "Patient",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158996",
+      "title": "Erythrocyte-Encapsulated Dexamethasone for Ataxia-Telangiectasia: A Systematic Review and Meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Cerebellum",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158942",
+      "title": "Impact of Combined Immune Checkpoint Inhibitors on the Incidence and Severity of Capecitabine-Induced Hand-Foot Syndrome: A Systematic Review and Meta-Analysis.",
+      "priority": "Quan trọng",
+      "journal": "Curr Oncol Rep",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158934",
+      "title": "Efficacy of topical cyclosporine a in managing post-SMILE dry eye: a prospective randomized comparative study.",
+      "priority": "Quan trọng",
+      "journal": "Int Ophthalmol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158928",
+      "title": "Clinical efficacy and safety of fractional CO(2) laser therapy in vulvar lichen sclerosus: a systematic review and single-arm meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Lasers Med Sci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158918",
+      "title": "Pharmacokinetics of the steroidogenesis inhibitor opevesostat (ODM-208/MK-5684): interaction potential with CYP3A4 substrates and effect of food.",
+      "priority": "Quan trọng",
+      "journal": "Cancer Chemother Pharmacol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158917",
+      "title": "Is the \"entourage effect\" supported by evidence? A systematic review of pharmacological interactions in cannabis studies.",
+      "priority": "Quan trọng",
+      "journal": "Eur Arch Psychiatry Clin Neurosci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158914",
+      "title": "Flowable gelatin hemostatic matrices with or without thrombin in spinal surgery: a GRADE-assessed systematic review and meta-analysis of randomized trials.",
+      "priority": "Quan trọng",
+      "journal": "Neurosurg Rev",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158912",
+      "title": "e-TEP vs. IPOM + for ventral hernias: systematic review and meta-analysis of randomized controlled trials.",
+      "priority": "Quan trọng",
+      "journal": "Hernia",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158897",
+      "title": "Early outpatient palliative care for patients with multiple myeloma: a randomized pilot study.",
+      "priority": "Quan trọng",
+      "journal": "Support Care Cancer",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158895",
+      "title": "Risdiplam for spinal muscular atrophy across the lifespan: A systematic review and meta-analysis of clinical trials and real-world evidence.",
+      "priority": "Quan trọng",
+      "journal": "Neurol Sci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158882",
+      "title": "Melatonin may alleviate pain and improve symptoms in fibromyalgia: a systematic review.",
+      "priority": "Quan trọng",
+      "journal": "Rheumatol Int",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158818",
+      "title": "Milk thistle silymarin supplementation reduces exercise-induced muscle damage and oxidative stress: a randomized controlled trial.",
+      "priority": "Quan trọng",
+      "journal": "J Int Soc Sports Nutr",
+      "date": "2026 Dec 30"
+    },
+    {
+      "id": "43158784",
+      "title": "Diagnostic performance of machine learning for nasopharyngeal carcinoma: a systematic review and meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Cancer Causes Control",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158749",
+      "title": "Efficacy of ctDNA-guided adaptive treatment for solid tumours: a systematic review and meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Cancer Metastasis Rev",
+      "date": "2026 Dec 9"
     },
     {
       "id": "43158697",
@@ -139,104 +321,6 @@
       "title": "Tegileridine-Based Patient-Controlled Analgesia Compared with Sufentanil and Oxycodone After Metabolic and Bariatric Surgery: A Four-Arm Randomized Clinical Trial with Exploratory Dose Evaluation.",
       "priority": "Quan trọng",
       "journal": "Drug Des Devel Ther",
-      "date": "2026"
-    },
-    {
-      "id": "43157291",
-      "title": "Effects of beetroot-derived nitrate on resistance exercise performance: a three-level meta-analysis and exploratory load-response analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Nutr",
-      "date": "2026"
-    },
-    {
-      "id": "43157274",
-      "title": "Global epidemiology and risk factors of constipation and its subtypes: an umbrella review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Med (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43157257",
-      "title": "Mapping the evidence on the impact of exercise on sleep-related outcomes in neurologic disorders: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "Front Neurol",
-      "date": "2026"
-    },
-    {
-      "id": "43157119",
-      "title": "TAAR1 activation and peripheral metabolic outcomes in non-human models with translational context (body weight, food intake, and oral glucose tolerance): a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Pharmacol",
-      "date": "2026"
-    },
-    {
-      "id": "43157113",
-      "title": "Behavioral and psychiatric safety crises and their management in general and forensic inpatient psychiatric settings: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "Front Psychiatry",
-      "date": "2026"
-    },
-    {
-      "id": "43157077",
-      "title": "The association between dietary intake and urinary metabolites among children: a systematic review.",
-      "priority": "Quan trọng",
-      "journal": "Front Nutr",
-      "date": "2026"
-    },
-    {
-      "id": "43157069",
-      "title": "Comparative efficacy of traditional Chinese medicine injections combined with conventional antihypertensive therapy for hypertensive nephropathy: a systematic review and Bayesian network meta-analysis of RCTs.",
-      "priority": "Quan trọng",
-      "journal": "Front Pharmacol",
-      "date": "2026"
-    },
-    {
-      "id": "43157039",
-      "title": "Effects of mind-body exercise on depressive symptoms and heart rate variability in individuals with depression: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Psychiatry",
-      "date": "2026"
-    },
-    {
-      "id": "43156844",
-      "title": "Comparative effects of exercise types on cognitive function in patients with Parkinson's disease: a systematic review and network meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Psychol",
-      "date": "2026"
-    },
-    {
-      "id": "43156814",
-      "title": "Stellate ganglion block may reduce postoperative pain and attenuate early declines in cognitive function after laparoscopic surgery: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Med (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43156813",
-      "title": "The application of virtual reality in the adaptation of balance and strength abilities in healthy students at Taif University: a feasibility randomized controlled trial.",
-      "priority": "Quan trọng",
-      "journal": "Front Public Health",
-      "date": "2026"
-    },
-    {
-      "id": "43156795",
-      "title": "Evidence traceability and adaptive judgment regulation in medical education.",
-      "priority": "Quan trọng",
-      "journal": "Front Public Health",
-      "date": "2026"
-    },
-    {
-      "id": "43156783",
-      "title": "Efficacy of various surfactants in the treatment of neonatal respiratory distress syndrome: a network meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Pharmacol",
-      "date": "2026"
-    },
-    {
-      "id": "43156776",
-      "title": "Comparative efficacy of non-invasive rehabilitation therapies for obstructive sleep apnea: a systematic review and network meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Med (Lausanne)",
       "date": "2026"
     },
     {
@@ -408,20 +492,6 @@
       "date": "2026 Dec"
     },
     {
-      "id": "43154789",
-      "title": "AI-Driven Cephalometric Landmark Detection Shows Clinically Acceptable Accuracy on 2D Lateral Cephalograms, but Should Be Used as an Adjunct, not A Replacement for Clinician-Verified Tracing.",
-      "priority": "Quan trọng",
-      "journal": "J Evid Based Dent Pract",
-      "date": "2026 Dec"
-    },
-    {
-      "id": "43154788",
-      "title": "Osseodensification May not Reliably Improve Primary Implant Stability in Low-Density Bone.",
-      "priority": "Quan trọng",
-      "journal": "J Evid Based Dent Pract",
-      "date": "2026 Dec"
-    },
-    {
       "id": "43154787",
       "title": "Oral Health Impact Among Children: A Systematic Review Update in 2025.",
       "priority": "Quan trọng",
@@ -443,13 +513,6 @@
       "date": "2026 Dec"
     },
     {
-      "id": "43154784",
-      "title": "Presence of Keratinized Mucosa and Width of ≥2 mm May Be Associated With a Lower Peri‑Implantitis Incidence.",
-      "priority": "Quan trọng",
-      "journal": "J Evid Based Dent Pract",
-      "date": "2026 Dec"
-    },
-    {
       "id": "43154783",
       "title": "Effectiveness of Resin Infiltration in the Management of Non-Cavitated Occlusal, Proximal, and Smooth Surface Caries: A Systematic Review and Meta-Analysis.",
       "priority": "Quan trọng",
@@ -457,22 +520,8 @@
       "date": "2026 Dec"
     },
     {
-      "id": "43154782",
-      "title": "Clinical Photographs May Aid Caries Detection but Should not Replace Clinical Examination.",
-      "priority": "Quan trọng",
-      "journal": "J Evid Based Dent Pract",
-      "date": "2026 Dec"
-    },
-    {
       "id": "43154781",
       "title": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis.",
-      "priority": "Quan trọng",
-      "journal": "J Evid Based Dent Pract",
-      "date": "2026 Dec"
-    },
-    {
-      "id": "43154780",
-      "title": "Osseodensification May Improve Primary Implant Stability in Low-Density Bone, But Clinical Benefit Remains Unproven.",
       "priority": "Quan trọng",
       "journal": "J Evid Based Dent Pract",
       "date": "2026 Dec"
@@ -567,13 +616,6 @@
       "priority": "Quan trọng",
       "journal": "PLoS Biol",
       "date": "2026 Dec"
-    },
-    {
-      "id": "43153379",
-      "title": "Effects of multisensory training and creative experience on subjective cognitive complaints and frailty among older adults in nursing homes and community-based care: a four-arm randomised controlled trial.",
-      "priority": "Quan trọng",
-      "journal": "Age Ageing",
-      "date": "2026 Nov 30"
     },
     {
       "id": "43153336",
@@ -1255,20 +1297,6 @@
       "date": "2026 Dec 7"
     },
     {
-      "id": "43145911",
-      "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
-      "priority": "Quan trọng",
-      "journal": "Curr Alzheimer Res",
-      "date": "2026 Nov 30"
-    },
-    {
-      "id": "43145870",
-      "title": "[Modern pharmacotherapy of obesity in women of reproductive age: fertility restoration opportunities and prospects for personalized strategies (a systematic review)].",
-      "priority": "Quan trọng",
-      "journal": "Probl Endokrinol (Mosk)",
-      "date": "2026 Nov 27"
-    },
-    {
       "id": "43145852",
       "title": "Effects of Remote Health Monitoring on Quality of Life and Hospitalization Outcomes in Patients With Chronic Obstructive Pulmonary Disease: A Systematic Review and Meta-Analysis.",
       "priority": "Quan trọng",
@@ -1288,13 +1316,6 @@
       "priority": "Quan trọng",
       "journal": "Physiol Rep",
       "date": "2026 Dec"
-    },
-    {
-      "id": "43145746",
-      "title": "Regulatory guidelines for telehealth in rehabilitation.",
-      "priority": "Quan trọng",
-      "journal": "S Afr J Commun Disord",
-      "date": "2026 Nov 30"
     },
     {
       "id": "43145724",
@@ -1374,27 +1395,6 @@
       "date": "2026 Dec"
     },
     {
-      "id": "43145004",
-      "title": "A Systematic Review of Hepatitis E Virus Infections in Solid Organ Transplant Recipients.",
-      "priority": "Quan trọng",
-      "journal": "Clin Transplant",
-      "date": "2026 Dec"
-    },
-    {
-      "id": "43144846",
-      "title": "Effects of Virtual Reality and Breathing Exercises on Symptoms and Quality of Life in Patients Receiving Hemodialysis: A Randomized Controlled Trial.",
-      "priority": "Quan trọng",
-      "journal": "Nurs Health Sci",
-      "date": "2026 Dec"
-    },
-    {
-      "id": "43144705",
-      "title": "Intraoperative Bladder Filling Reduces Bladder Injury During Placenta Accreta Spectrum Surgery: A Meta-Analysis.",
-      "priority": "Quan trọng",
-      "journal": "J Obstet Gynaecol Res",
-      "date": "2026 Dec"
-    },
-    {
       "id": "43144688",
       "title": "Sexual and reproductive health screening in an Australian child and youth mental health service: a cluster randomised controlled trial.",
       "priority": "Quan trọng",
@@ -1402,102 +1402,711 @@
       "date": "2026 Dec 17"
     },
     {
-      "id": "43158703",
-      "title": "Digital research tools are not neutral: equity and validity in ecological momentary assessment among people who inject drugs.",
+      "id": "43159707",
+      "title": "EXERT-BCH: Randomized Study of EXErcise Regimens to Improve Body Composition after Treatment for Breast Cancer.",
       "priority": "Thông thường",
-      "journal": "Am J Drug Alcohol Abuse",
+      "journal": "Appl Physiol Nutr Metab",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158685",
-      "title": "Metabolites on the frontlines of the biofilm-immune battlefield.",
+      "id": "43159686",
+      "title": "Supporting Public Health Professionals Through Bereavement, Loss, and Trauma.",
       "priority": "Thông thường",
-      "journal": "Infect Immun",
+      "journal": "Am J Public Health",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43159684",
+      "title": "Bereavement: From Private Loss to Public Health.",
+      "priority": "Thông thường",
+      "journal": "Am J Public Health",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43159676",
+      "title": "Systematic reporting of Coronary Artery Calcium (CAC) scoring on non-gated chest CT in cancer patients: a current missing opportunity for improved atherosclerotic cardiovascular risk assessment.",
+      "priority": "Thông thường",
+      "journal": "Radiol Oncol",
+      "date": "2026 Dec 1"
+    },
+    {
+      "id": "43159651",
+      "title": "Coronary-Artery Bypass Grafting.",
+      "priority": "Thông thường",
+      "journal": "N Engl J Med",
+      "date": "2026 Dec 10"
+    },
+    {
+      "id": "43159638",
+      "title": "School-Based Interventions for Supporting Learners Experiencing Mental Health Challenges in Africa: Protocol for a Scoping Review.",
+      "priority": "Thông thường",
+      "journal": "JMIR Res Protoc",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158682",
-      "title": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
+      "id": "43159612",
+      "title": "Streptococcal Endophthalmitis at a Tertiary Referral Center: 25-Year Trends in Clinical Settings, Antimicrobial Susceptibilities, and Visual Outcomes.",
       "priority": "Thông thường",
-      "journal": "JAMA",
+      "journal": "Retina",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158672",
-      "title": "Cutibacterium acnes Endoventricular Patch Infection After Dor Ventriculoplasty: Multimodality Imaging Diagnosis.",
+      "id": "43159597",
+      "title": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion.",
       "priority": "Thông thường",
-      "journal": "JACC Case Rep",
-      "date": "2026 Dec 8"
-    },
-    {
-      "id": "43158657",
-      "title": "Ventricular Arrhythmia Recurrence After Severe Arrhythmic Presentation in Acute Myocarditis: Implications for Defibrillator Strategy.",
-      "priority": "Thông thường",
-      "journal": "JACC Clin Electrophysiol",
-      "date": "2026 Dec 8"
-    },
-    {
-      "id": "43158645",
-      "title": "Training-load changes are more strongly associated with running-related injury burden than common prevention practices among recreational runners: a cross-sectional study.",
-      "priority": "Thông thường",
-      "journal": "Res Sports Med",
+      "journal": "J Trauma Acute Care Surg",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158644",
-      "title": "Unravelling the impact of calibration strategies on quantification and recovery assessments for egg, milk, and peanut as allergens within different food commodities.",
+      "id": "43159586",
+      "title": "Highly Selective Bisimidazolium-Conjugated Polycaprolactone Derivatives Function as Direct Antimicrobials or Adjuvants against Drug-Resistant Bacteria.",
       "priority": "Thông thường",
-      "journal": "Food Addit Contam Part A Chem Anal Control Expo Risk Assess",
+      "journal": "Biomacromolecules",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158639",
-      "title": "Occurrence and assessment of exposure to toxic thallium in cooked Boletus edulis mushrooms at different stages of maturity.",
+      "id": "43159551",
+      "title": "Risk Factors for Infective Endocarditis Following Transcatheter Pulmonary Valve Implantation: Insights From the ENDOCPULM International Registry.",
       "priority": "Thông thường",
-      "journal": "Food Addit Contam Part A Chem Anal Control Expo Risk Assess",
+      "journal": "Circ Cardiovasc Interv",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158633",
-      "title": "Extracorporeal Membrane Oxygenation-Impella (ECpella) in Pediatric Patients.",
+      "id": "43159540",
+      "title": "Association between helmet use and intracranial hemorrhage in geriatric bicycle accident patients.",
       "priority": "Thông thường",
-      "journal": "World J Pediatr Congenit Heart Surg",
+      "journal": "Traffic Inj Prev",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158632",
-      "title": "Hypomelanosis of Ito and Lennox-Gastaut syndrome in a patient with a novel de novo AGO1 variant and a balanced t(X;17) translocation.",
+      "id": "43159493",
+      "title": "In vitro dormancy models improve ability to predict treatment response in severe marmoset tuberculosis lesions.",
       "priority": "Thông thường",
-      "journal": "Epileptic Disord",
+      "journal": "Sci Adv",
+      "date": "2026 Dec 11"
+    },
+    {
+      "id": "43159471",
+      "title": "The association between changes in blood pressure variability and outcomes in acute ischemic stroke.",
+      "priority": "Thông thường",
+      "journal": "Blood Press",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158628",
-      "title": "Unveiling the Incidence and Predictors of ARDS in Isolated Severe Traumatic Brain Injury: Insights from a National Trauma Consortium Analysis.",
+      "id": "43159461",
+      "title": "Shape engineered gold nanoparticle platforms for specific and sensitive detection of bacterial infections.",
       "priority": "Thông thường",
-      "journal": "J Intensive Care Med",
+      "journal": "Nanomedicine (Lond)",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158622",
-      "title": "Duration of Continuous Neuromuscular Blocking Agent Administration and Long-Term Outcomes in COVID-19-Associated Severe Respiratory Failure: A Post Hoc Analysis of a Multicenter Cohort Study.",
+      "id": "43159451",
+      "title": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis.",
       "priority": "Thông thường",
-      "journal": "J Intensive Care Med",
+      "journal": "Sci Transl Med",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158621",
-      "title": "Effect of BTS Quality Improvement Model in the Management of Emergency Patients with Sepsis and Its Influence on Organ Function and Prognosis.",
+      "id": "43159450",
+      "title": "Lipid mobilization establishes metabolic tolerance and prevents physiologic collapse in infection.",
       "priority": "Thông thường",
-      "journal": "J Intensive Care Med",
+      "journal": "Sci Transl Med",
       "date": "2026 Dec 9"
     },
     {
-      "id": "43158614",
-      "title": "Concentration-response relationships in analytically confirmed gamma-hydroxybutyrate poisoning: a multicentre emergency department cohort.",
+      "id": "43159429",
+      "title": "Global projections of drug-resistant tuberculosis regimen adoption through 2031: An expanded country analysis.",
       "priority": "Thông thường",
-      "journal": "Clin Toxicol (Phila)",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159423",
+      "title": "Birth prevalence, perinatal determinants, and associated anomalies of congenital clubfoot: A population-based Iranian registry study.",
+      "priority": "Thông thường",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159411",
+      "title": "Risk mapping and analysis of women's health disparities: A spatial Bayesian approach.",
+      "priority": "Thông thường",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159407",
+      "title": "Pyogenic liver abscess in a prospective observational cohort study in Southern Vietnam: Clinical features, microbiology, and predictors of treatment outcomes.",
+      "priority": "Thông thường",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159404",
+      "title": "Injuries and their outcomes among members of Christian religious-based organisations in Kumasi, Ghana: exploring a novel community-based supplementary platform for injury data collection.",
+      "priority": "Thông thường",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159357",
+      "title": "Authenticated Facebook data for understanding the dynamics of snake assemblage and socio-ecological awareness in Bangladesh.",
+      "priority": "Thông thường",
+      "journal": "PLoS One",
+      "date": "2026"
+    },
+    {
+      "id": "43159343",
+      "title": "Structuring Paper-Based Japanese Emergency Medical Services Verification Records With Multimodal Large Language Models: Retrospective Evaluation Study.",
+      "priority": "Thông thường",
+      "journal": "JMIR Med Inform",
       "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159335",
+      "title": "Before you build: Seven misconceptions health AI developers must confront in Global Public Health.",
+      "priority": "Thông thường",
+      "journal": "PLOS Glob Public Health",
+      "date": "2026"
+    },
+    {
+      "id": "43159334",
+      "title": "Two Cases of Refractory Torsades de Pointes: Short-Coupled Variant and Acquired Long QT Syndrome After Myocardial Infarction.",
+      "priority": "Thông thường",
+      "journal": "Am J Case Rep",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159311",
+      "title": "Depth of lymphodepletion, measured by IL-15, as a modifiable risk factor for neurotoxicity and nonrelapse mortality.",
+      "priority": "Thông thường",
+      "journal": "Blood",
+      "date": "2026 Dec 13"
+    },
+    {
+      "id": "43159301",
+      "title": "Antibiotics Targeting Membrane Lateral Organization and Fluidity to Overcome Resistance in Gram-Positive Bacteria.",
+      "priority": "Thông thường",
+      "journal": "Chembiochem",
+      "date": "2026 Dec 28"
+    },
+    {
+      "id": "43159299",
+      "title": "Long-term Scar Outcomes with NexoBrid versus Standard of Care: Pooled Analysis of Phase III Studies in Adult and Pediatric Burn Patients.",
+      "priority": "Thông thường",
+      "journal": "J Burn Care Res",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159291",
+      "title": "Targeting Macrophage BRD4/STAT3 Axis Reverses Small Cell Lung Cancer Radioresistance.",
+      "priority": "Thông thường",
+      "journal": "Cancer Sci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159263",
+      "title": "Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor.",
+      "priority": "Thông thường",
+      "journal": "Proc Natl Acad Sci U S A",
+      "date": "2026 Dec 15"
+    },
+    {
+      "id": "43159254",
+      "title": "Tox2 is required for ILC2 persistence and function via control of GATA-3 expression.",
+      "priority": "Thông thường",
+      "journal": "Cell Rep",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159251",
+      "title": "2-Arachidonoylglycerol promotes CB2-dependent de novo lipogenesis and group 2 innate lymphoid cell activation in type 2 airway inflammation.",
+      "priority": "Thông thường",
+      "journal": "Cell Rep",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159225",
+      "title": "Pediatric Maxillofacial Injury: Diagnostic Accuracy of Clinical Parameters and Decision Aids-A Prospective Cohort Study.",
+      "priority": "Thông thường",
+      "journal": "Pediatr Emerg Care",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159220",
+      "title": "An adapted American College of Cardiology and American Heart Association guideline for preoperative echocardiogram identifies trauma patients at highest risk of perioperative cardiac events after urgent orthopedic and spine surgery.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159219",
+      "title": "Acute Cardiorespiratory Responses and Gait Transition Speeds During Locomotion in Simulated Lunar Gravity using Head-Up Tilt.",
+      "priority": "Thông thường",
+      "journal": "J Appl Physiol (1985)",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159199",
+      "title": "Response to letter to the editor: Advancing precision in acute spinal trauma: A multidimensional approach to prehospital care, coagulation, outcomes and imaging.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159198",
+      "title": "Multiple organ dysfunction trajectory phenotypes after severe trauma are associated with distinct immune profiles and outcomes.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159171",
+      "title": "Recognizing Medical Trauma.",
+      "priority": "Thông thường",
+      "journal": "J Christ Nurs",
+      "date": "2027 Jan-Mar 01"
+    },
+    {
+      "id": "43159143",
+      "title": "Biofilm and NET-like Structures on Removed Peritoneal Dialysis Catheter Infected with Mycobacterium abscessus subsp. Abscessus: A Case Report.",
+      "priority": "Thông thường",
+      "journal": "Kidney360",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159120",
+      "title": "Empiric versus goal-directed calcium repletion in trauma resuscitation: A response to \"Calcium in trauma resuscitation: Transfusion volume or measurement-guided replacement?\".",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159113",
+      "title": "A potential optimized blood component for posthemorrhagic shock resuscitation transfusion.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159112",
+      "title": "Removal of Arthroplasty From Medicare's Inpatient-Only List.",
+      "priority": "Thông thường",
+      "journal": "JAMA Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159095",
+      "title": "Gender Differences in Surgical Research Collaborative Networks.",
+      "priority": "Thông thường",
+      "journal": "JAMA Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159061",
+      "title": "Trauma-Focused Psychodynamic Therapy vs STAIR Narrative Therapy in Adults With Posttraumatic Stress Disorder Related to Childhood Maltreatment: The ENHANCE Randomized Clinical Trial.",
+      "priority": "Thông thường",
+      "journal": "JAMA Psychiatry",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159046",
+      "title": "Early but not late tranexamic acid protects the microcirculation in shock: a microfluidic study.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159036",
+      "title": "Problematic Pornography Use Among Individuals Seeking Treatment for Opioid Use Disorder: Associations with Substance Use, Suicidal Ideation, Trauma and Pain Interference.",
+      "priority": "Thông thường",
+      "journal": "Psychiatr Q",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159035",
+      "title": "Dual-consultant coronary and pulmonary angiography during mechanical cardiopulmonary resuscitation for high-risk pulmonary embolism.",
+      "priority": "Thông thường",
+      "journal": "CVIR Endovasc",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159033",
+      "title": "Granulocyte-monocyte apheresis and sequential vedolizumab for the successful management of infliximab-refractory immune checkpoint inhibitor-induced colitis complicated by empyema.",
+      "priority": "Thông thường",
+      "journal": "Clin J Gastroenterol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159031",
+      "title": "Mid-Infrared Modulation Accelerates Associative Learning via Improved Cortical Network Communication.",
+      "priority": "Thông thường",
+      "journal": "Neurosci Bull",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159029",
+      "title": "Single-Cell Morpho-Electric Dataset of Mouse PVN Oxytocin Neurons Across Sex, Anatomical Axis, and Feeding States.",
+      "priority": "Thông thường",
+      "journal": "Neurosci Bull",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159026",
+      "title": "Comment on \"Examining Trends in Early Childhood Lead Exposure Using the National Poison Data System: 2007-2024\".",
+      "priority": "Thông thường",
+      "journal": "J Med Toxicol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159022",
+      "title": "Efficacy and safety of vonoprazan-amoxicillin dual therapy versus bismuth-containing quadruple therapy or a PPI-based regimen (dual or quadruple) for patients with Helicobacter pylori infection: A systematic review and meta-analysis.",
+      "priority": "Thông thường",
+      "journal": "Indian J Gastroenterol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159017",
+      "title": "NT-proBNP as an additional potential mediator of cardiorenal crosstalk: association with urinary calcium excretion in chronic kidney disease.",
+      "priority": "Thông thường",
+      "journal": "Int Urol Nephrol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159012",
+      "title": "Current prehospital STEMI practices in Canada: a survey of paramedic services and partners.",
+      "priority": "Thông thường",
+      "journal": "CJEM",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159009",
+      "title": "Development and validation of an LC-MS/MS method for simultaneous quantification of ADB-BUTINACA, MAB-CHMINACA, and their metabolites in postmortem blood and urine: application to a fatal intoxication case.",
+      "priority": "Thông thường",
+      "journal": "Forensic Toxicol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159007",
+      "title": "Fertility Preservation in Women with Non-Malignant Hematologic Disorders: Current Strategies and Clinical Considerations.",
+      "priority": "Thông thường",
+      "journal": "Reprod Sci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43159000",
+      "title": "Delayed Ceftazidime/Avibactam versus Earlier Meropenem-Based Therapy for Carbapenem-Resistant Klebsiella pneumoniae Bloodstream Infection Under Reimbursement-Mandated Susceptibility Confirmation: A Retrospective Landmark Cohort Study.",
+      "priority": "Thông thường",
+      "journal": "Infect Dis Ther",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158990",
+      "title": "Endovascular management of peripheral arterial hemorrhage using the low-profile braided occluder (LOBO): a single-center experience.",
+      "priority": "Thông thường",
+      "journal": "CVIR Endovasc",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158989",
+      "title": "Beyond exposure burden: an exposure-kinetic frameworks for secondhand smoke endocrine toxicity.",
+      "priority": "Thông thường",
+      "journal": "Rev Endocr Metab Disord",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158963",
+      "title": "Publisher Correction: Concomitant fractures in older patients with proximal femoral fractures: rib fractures are associated with increased complications and mortality.",
+      "priority": "Thông thường",
+      "journal": "Eur Geriatr Med",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158950",
+      "title": "Neurovascular dysfunction and blood-brain barrier breakdown in Alzheimer's disease: mechanisms, clinical evidence, and therapeutic perspectives.",
+      "priority": "Thông thường",
+      "journal": "Metab Brain Dis",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158943",
+      "title": "17β-estradiol attenuates early brain injury after subarachnoid hemorrhage in association with reduced microglial TLR4/NF-κB signaling.",
+      "priority": "Thông thường",
+      "journal": "Metab Brain Dis",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158935",
+      "title": "Factors associated with cancer incidence in radiation-exposed workers in the city of Sao Paulo, Brazil.",
+      "priority": "Thông thường",
+      "journal": "Cancer Causes Control",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158931",
+      "title": "Glutaredoxin 1 attenuates osteoarthritis progression by activating the Nrf2/Keap1 pathway to suppress chondrocyte pyroptosis.",
+      "priority": "Thông thường",
+      "journal": "J Mol Histol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158910",
+      "title": "Tracheotomy and tracheal suctioning experiences of patients with laryngeal cancer: a phenomenological study.",
+      "priority": "Thông thường",
+      "journal": "Support Care Cancer",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158908",
+      "title": "Photobiomodulation therapy for burning mouth syndrome, trigeminal neuralgia, myofascial pain, Bell's palsy, and trigeminal nerve injuries: a critical narrative review.",
+      "priority": "Thông thường",
+      "journal": "Lasers Med Sci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158906",
+      "title": "Recorded osteoporosis pharmacotherapy and pseudarthrosis after lumbar fusion: a propensity score-matched association study.",
+      "priority": "Thông thường",
+      "journal": "Neurosurg Rev",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158903",
+      "title": "Perceived neighborhood environments and self-reported history of diagnosed depression in U.S. adults with and without atherosclerotic cardiovascular disease.",
+      "priority": "Thông thường",
+      "journal": "Eur Arch Psychiatry Clin Neurosci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158902",
+      "title": "Clinical outcomes after arthroscopic revision surgery compared with primary arthroscopic surgery for osteochondral lesions of the talus (OLT): a prospective multicenter registry study (KnorpelRegister DGOU).",
+      "priority": "Thông thường",
+      "journal": "Arch Orthop Trauma Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158896",
+      "title": "Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism.",
+      "priority": "Thông thường",
+      "journal": "Int J Biometeorol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158891",
+      "title": "Relationship between agitation symptoms and childhood maltreatment in adolescents with major depressive disorders: the chain mediating roles of internet addiction and depression severity.",
+      "priority": "Thông thường",
+      "journal": "Eur Arch Psychiatry Clin Neurosci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158880",
+      "title": "Enzyme-mediated green synthesis of silver nanoparticles using extracellular lignin peroxidase from Fusarium redolens.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158872",
+      "title": "Microbiome perturbation by antibiotics promotes P. aeruginosa expansion and pathogenicity.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158870",
+      "title": "Determinants of ICU admission in pediatric pelvic ring fractures: the role of associated injuries and injury severity.",
+      "priority": "Thông thường",
+      "journal": "Eur J Trauma Emerg Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158869",
+      "title": "Phytochemical profile and antibacterial potential of Salvia Rosmarinus Spenn. from Morocco: an integrated in vitro and in silico study.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158839",
+      "title": "The path towards precision transfusion medicine in critical care: focus on patient physiology, not only on study populations. Authors' reply.",
+      "priority": "Thông thường",
+      "journal": "Intensive Care Med",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158838",
+      "title": "Thick secretions and suboptimal airway humidification in mechanically ventilated patients: treating the symptom or the source?",
+      "priority": "Thông thường",
+      "journal": "Intensive Care Med",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158837",
+      "title": "Pharmacotherapy expertise in the intensive care unit: a European Society of Intensive Care Medicine position paper.",
+      "priority": "Thông thường",
+      "journal": "Intensive Care Med",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158836",
+      "title": "Co-occurrence of optrA, poxtA, and cfr(D) in Enterococcus plasmids: structured clustering and assembly-predicted multi-copy configurations of poxtA.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158831",
+      "title": "Primary care follow-up and 30-day readmission after trauma and acute care surgery hospitalizations: a nationwide study of Medicaid beneficiaries.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158830",
+      "title": "LUHMES neurons as an electrophysiological model system for toxicological and biomedical studies.",
+      "priority": "Thông thường",
+      "journal": "Arch Toxicol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158829",
+      "title": "Assessment of the oximes MMB-4 and HI-6 against A-series nerve agents: from organ toxicity and mechanisms modeling to murine validation.",
+      "priority": "Thông thường",
+      "journal": "Arch Toxicol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158822",
+      "title": "Synergistic antibacterial activity of individual volatile organic compounds in combination with silver nanoparticles.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158820",
+      "title": "The value of enhanced three-dimensional brain volume magnetic resonance imaging in Tolosa-Hunt syndrome: a comparative retrospective study.",
+      "priority": "Thông thường",
+      "journal": "Neuroradiology",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158819",
+      "title": "Streptomyces co-culture: a strategy to mine novel antibiotics from silent secondary metabolite gene clusters.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158817",
+      "title": "Comment on \"Effect of combination therapy with recombinant thrombomodulin and antithrombin on outcomes in patients with sepsis-induced disseminated intravascular coagulation in a surgical intensive care unit: a retrospective observational study.\" by Takakura M, et al.",
+      "priority": "Thông thường",
+      "journal": "J Anesth",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158803",
+      "title": "Efanesoctocog Alfa Versus Other Factor VIII Replacement Therapies in Children with Haemophilia A Without Inhibitors: A Matching-Adjusted Indirect Comparison.",
+      "priority": "Thông thường",
+      "journal": "Adv Ther",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158800",
+      "title": "Complementary Synbiotics in Aquaculture: A Critical Review of Evidence and Implications for Antibiotic Reduction.",
+      "priority": "Thông thường",
+      "journal": "Probiotics Antimicrob Proteins",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158789",
+      "title": "Dysregulated Bioenergetic Health in Childhood Obesity and Chronic Disease Later in Life: A Life-Course Mitochondrial Perspective.",
+      "priority": "Thông thường",
+      "journal": "Curr Obes Rep",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158774",
+      "title": "Diagnostic value of provocative tests in carpal tunnel syndrome: Correlation with electrophysiological severity.",
+      "priority": "Thông thường",
+      "journal": "Neurol Sci",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158770",
+      "title": "Early baseline activity recovery is associated with improved functional outcomes following full-endoscopic lumbar decompression for lumbar spinal stenosis in older adults.",
+      "priority": "Thông thường",
+      "journal": "Neurosurg Rev",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158765",
+      "title": "[Looking into the future: Lung 2030: ex vivo lung perfusion, ECMO, and the new donor concept].",
+      "priority": "Thông thường",
+      "journal": "Chirurgie (Heidelb)",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158758",
+      "title": "Post-discharge healthcare utilisation in infants with severe bronchopulmonary dysplasia enrolled in a long-term ventilation programme: a single-centre retrospective cohort study.",
+      "priority": "Thông thường",
+      "journal": "Eur J Pediatr",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158746",
+      "title": "The Role of FDG PET/CT in Cardiac Infections: Diagnosis, Management, and Emerging Radiotracers.",
+      "priority": "Thông thường",
+      "journal": "Curr Cardiol Rep",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158738",
+      "title": "Frequency and factors associated with cerebrovascular complications in pediatric continuous kidney replacement therapy.",
+      "priority": "Thông thường",
+      "journal": "Pediatr Nephrol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158733",
+      "title": "Integrated metagenomic and culture-based genomic analysis reveals antimicrobial resistance determinants and virulence-associated features in blood clams.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158731",
+      "title": "An economic analysis of WALANT anaesthesia for soft tissue hand surgery.",
+      "priority": "Thông thường",
+      "journal": "Arch Orthop Trauma Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158724",
+      "title": "Where we come from and what we carry forward: Reflections on a surgical life.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158723",
+      "title": "Urinary tract infections: from clinical challenges to future treatment strategies.",
+      "priority": "Thông thường",
+      "journal": "Arch Microbiol",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158718",
+      "title": "Accuracy of noninvasive systolic blood pressure measurements: implications for damage-control resuscitation.",
+      "priority": "Thông thường",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9"
+    },
+    {
+      "id": "43158710",
+      "title": "Dual drug co-delivery within a pH-responsive injectable alginate hydrogel accelerates diabetic infected wound healing through combined antibacterial and immunomodulatory effects.",
+      "priority": "Thông thường",
+      "journal": "Drug Deliv",
+      "date": "2026 Dec 31"
     },
     {
       "id": "43158589",
@@ -1507,109 +2116,11 @@
       "date": "2027 Jan"
     },
     {
-      "id": "43158566",
-      "title": "Cross-ancestry genomic analysis of nephrolithiasis in east asian and european populations.",
-      "priority": "Thông thường",
-      "journal": "Nephrol Dial Transplant",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158561",
-      "title": "Translational Biotechnology of Siderophores: Industrial Applications, Deployment Barriers, and Future Perspectives.",
-      "priority": "Thông thường",
-      "journal": "J Ind Microbiol Biotechnol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158556",
-      "title": "Pseudomonas aeruginosa-specific quorum sensing inhibitor alters interactions with other microbial species and prevents autolysis.",
-      "priority": "Thông thường",
-      "journal": "ISME J",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158501",
-      "title": "Comparison of bacterial and antibiotic resistance gene profiles among bioaerosols found in pig confinement buildings and their surrounding environment.",
-      "priority": "Thông thường",
-      "journal": "Appl Environ Microbiol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158495",
-      "title": "mGem: Infection-conditioned bacterial metabolic states-linking the infectious microenvironment to antibiotic response.",
-      "priority": "Thông thường",
-      "journal": "mBio",
-      "date": "2026 Dec 9"
-    },
-    {
       "id": "43158485",
       "title": "A Critical Benchmark in Postpartum Care: Evaluating Persistent Pain after Vaginal Birth.",
       "priority": "Thông thường",
       "journal": "Anesthesiology",
       "date": "2027 Jan 1"
-    },
-    {
-      "id": "43158477",
-      "title": "Tolerance to nitrofurans in Escherichia coli is impacted by single-cell chromosome copy number.",
-      "priority": "Thông thường",
-      "journal": "mSphere",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158468",
-      "title": "Course-based research experience (CURE) in microbiology shifted community college and university students' identities toward seeing themselves as contributors to science and as STEM professionals.",
-      "priority": "Thông thường",
-      "journal": "J Microbiol Biol Educ",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158452",
-      "title": "Neutron Crystallography Maps the Interaction Landscape of Pseudomonas aeruginosa LecA with Deuterated Aromatic β-Galactoside.",
-      "priority": "Thông thường",
-      "journal": "ACS Chem Biol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158450",
-      "title": "Incidence of injuries in professional cycling: A systematic review and meta-analysis.",
-      "priority": "Thông thường",
-      "journal": "J Sports Sci",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158444",
-      "title": "Season of strain: finite element-estimated brain strain from head acceleration events in male youth soccer.",
-      "priority": "Thông thường",
-      "journal": "Sports Biomech",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158435",
-      "title": "Perioperative and postoperative outcomes of interlaminar and transforaminal uniportal endoscopic lumbar facet cyst removal: a systematic review and meta-analysis.",
-      "priority": "Thông thường",
-      "journal": "Br J Neurosurg",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158419",
-      "title": "When Severe Sepsis Is Not Just Sepsis: Unmasking Leucyl-tRNA Synthetase 1-Related Infantile Liver Failure Syndrome in an Infant.",
-      "priority": "Thông thường",
-      "journal": "Turk Arch Pediatr",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158414",
-      "title": "Temporal Changes in Serum Osmolarity and Blood Urea Nitrogen and Their Association with Retinopathy of Prematurity in Preterm Infants.",
-      "priority": "Thông thường",
-      "journal": "Turk Arch Pediatr",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158413",
-      "title": "Predicting High-Flow Nasal Cannula Failure in Pediatric Patients with Respiratory Distress: The Role of SpO2/FiO2 Ratio and Pediatric Respiratory Rate-Oxygenation Index.",
-      "priority": "Thông thường",
-      "journal": "Turk Arch Pediatr",
-      "date": "2026 Dec 9"
     },
     {
       "id": "43158384",
@@ -1619,340 +2130,11 @@
       "date": "2027 Jan"
     },
     {
-      "id": "43158368",
-      "title": "Pharmacists as diagnostic stewardship partners: clinician preferences for collaborative, workflow-integrated interventions.",
-      "priority": "Thông thường",
-      "journal": "Infect Control Hosp Epidemiol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158340",
-      "title": "Hypervirulent Clostridoides difficile infection: CDT as a door opener potentiates TcdB-induced barrier dysfunction in human colonoids.",
-      "priority": "Thông thường",
-      "journal": "J Infect Dis",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158311",
-      "title": "A Dual-Function Needle Integrating In Vivo IL-1β Sensing and Local Drug Delivery for Osteoarthritis.",
-      "priority": "Thông thường",
-      "journal": "Adv Healthc Mater",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158278",
-      "title": "Bioinspired High-Osmotic-Pressure Powders for Ultrafast Blood Absorption and Hemostasis.",
-      "priority": "Thông thường",
-      "journal": "Adv Healthc Mater",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158269",
-      "title": "Depression and Cardiovascular Comorbidities in Individuals With Complicated Mild-to-Severe Traumatic Brain Injury (TBI): A TBI Model System Study.",
-      "priority": "Thông thường",
-      "journal": "J Head Trauma Rehabil",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158256",
-      "title": "Target Congruence Factors and Exposure to Potential Perpetrators as Risks for In-Person and Technology-Facilitated Stalking Victimization Among College Women.",
-      "priority": "Thông thường",
-      "journal": "J Interpers Violence",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158251",
-      "title": "Continuity in the study of diastrophic dysplasia: from the clinical description of A. K. Schenk to modern genetic concepts.",
-      "priority": "Thông thường",
-      "journal": "J Pediatr Orthop B",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158196",
-      "title": "Hypertrophic pachymeningitis after ophthalmic herpes zoster in a patient with systemic lupus erythematosus: a diagnostic challenge.",
-      "priority": "Thông thường",
-      "journal": "Mod Rheumatol Case Rep",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158194",
-      "title": "Carnitine deficiency during critical illness.",
-      "priority": "Thông thường",
-      "journal": "Curr Opin Clin Nutr Metab Care",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158193",
-      "title": "Is hypophosphataemia important and does it need to be treated?",
-      "priority": "Thông thường",
-      "journal": "Curr Opin Clin Nutr Metab Care",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158192",
-      "title": "Bone health after critical illness: from bone loss to fracture prevention.",
-      "priority": "Thông thường",
-      "journal": "Curr Opin Clin Nutr Metab Care",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158187",
-      "title": "Perioperative decision-making and consent: shared, supported, substituted or doctor knows best?",
-      "priority": "Thông thường",
-      "journal": "Curr Opin Anaesthesiol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158185",
-      "title": "Experiences of Intimate Partner Violence Victimization by Sexual Orientation: Findings From the Nurses' Health Study II.",
-      "priority": "Thông thường",
-      "journal": "J Interpers Violence",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158184",
-      "title": "Scoping Review of Screening Tools for Post-Traumatic Stress Disorder, Depression, and Anxiety Among Adult Burn Survivors.",
-      "priority": "Thông thường",
-      "journal": "J Burn Care Res",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158175",
-      "title": "Conceptualizing Sexual Violence Stigma: A Scoping Review.",
-      "priority": "Thông thường",
-      "journal": "Trauma Violence Abuse",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158171",
-      "title": "A Rapid Review of Online Interventions for Domestic and Family Violence Male Perpetrators.",
-      "priority": "Thông thường",
-      "journal": "Trauma Violence Abuse",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158159",
-      "title": "Media Coverage of Intimate Partner Femicide: A Scoping Review of News Sourcing and Narrative Patterns.",
-      "priority": "Thông thường",
-      "journal": "Trauma Violence Abuse",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158151",
-      "title": "It Takes a Village: A Systematic Review of Protective Factors Impacting the Experience of Adolescent Dating Violence Across Ecological Domains.",
-      "priority": "Thông thường",
-      "journal": "Trauma Violence Abuse",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158148",
-      "title": "What About Me? Children's Experiences of Children's Advocacy Centers and Barnahus: A Systematic Scoping Review.",
-      "priority": "Thông thường",
-      "journal": "Trauma Violence Abuse",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158144",
-      "title": "Implementation of a Rural Emergency Medical Services Severity-Based Stroke Triage Protocol and Its Association With Destination Selection and Early Care Processes.",
-      "priority": "Thông thường",
-      "journal": "J Am Heart Assoc",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158140",
-      "title": "Does robotic assistance increase the risk of cardiac, respiratory, or venous thromboembolism complications after elective laparoscopic general surgery? A retrospective study.",
-      "priority": "Thông thường",
-      "journal": "Anaesth Intensive Care",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158139",
-      "title": "Cardiothoracic Surgery STAT Response Team: A Novel Paradigm in Resuscitative Care.",
-      "priority": "Thông thường",
-      "journal": "J Am Heart Assoc",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158137",
-      "title": "Muscle Mass and Muscle Quality in COVID-19 Critical Illness and Associations with Neuromuscular Blocking Agents and Glucocorticoids.",
-      "priority": "Thông thường",
-      "journal": "J Intensive Care Med",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158135",
-      "title": "Lactic Acidosis in the Intensive Care Unit.",
-      "priority": "Thông thường",
-      "journal": "J Intensive Care Med",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158131",
-      "title": "Work injury compensation in China: Development, structure, and contemporary challenges.",
-      "priority": "Thông thường",
-      "journal": "Work",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158130",
-      "title": "Prioritizing ergonomic design targets for agricultural workwear: A hypothesis-generating network analysis of a public muscle-symptom knowledge base.",
-      "priority": "Thông thường",
-      "journal": "Work",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158127",
-      "title": "Lung changes in humans with Alzheimer's disease and the App(NL-G-F) mouse model.",
-      "priority": "Thông thường",
-      "journal": "J Alzheimers Dis",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158124",
-      "title": "Injection therapy for De Quervain's tenosynovitis: A systematic review of randomized controlled trials.",
-      "priority": "Thông thường",
-      "journal": "J Back Musculoskelet Rehabil",
-      "date": "2026 Dec 9"
-    },
-    {
       "id": "43158112",
       "title": "Adverse childhood experiences and family planning: the impact of ACEs on contraceptive use and pregnancy intention.",
       "priority": "Thông thường",
       "journal": "J Osteopath Med",
       "date": "2026 Dec 10"
-    },
-    {
-      "id": "43158111",
-      "title": "Examining the Role of the Physical Environment in Reducing Surgical Disruptions, Delays, and Cancellations: A Before-After Mixed Methods Study.",
-      "priority": "Thông thường",
-      "journal": "HERD",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158109",
-      "title": "The isometric handgrip test to detect postoperative sympathetic autonomic dysfunction: A single-centre feasibility study.",
-      "priority": "Thông thường",
-      "journal": "Anaesth Intensive Care",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158105",
-      "title": "Orofacial Injuries and Preventive Measures in Austrian Ice Hockey: A Cross-Sectional Study.",
-      "priority": "Thông thường",
-      "journal": "Oral Health Prev Dent",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158099",
-      "title": "Understanding the use of guiding information sources for emesis, Pneumocystis pneumonia prophylaxis, and tumour lysis syndrome in paediatric oncology: A qualitative study on the experiences of prescribers in Scotland.",
-      "priority": "Thông thường",
-      "journal": "J Oncol Pharm Pract",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158083",
-      "title": "Letter: When Patients Living at 3,200 Meters Refuse Oxygen: A Field Observation from the Pamir Plateau.",
-      "priority": "Thông thường",
-      "journal": "High Alt Med Biol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158074",
-      "title": "Living, not adapting: Metaphors of confinement, embodied distress and contested sumud among Palestinians during the war on Gaza.",
-      "priority": "Thông thường",
-      "journal": "Health (London)",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158068",
-      "title": "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report.",
-      "priority": "Thông thường",
-      "journal": "Eur Heart J",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158061",
-      "title": "Research Progress of Menstrual Blood-Derived Mesenchymal Stromal Cells in Multiple System Diseases.",
-      "priority": "Thông thường",
-      "journal": "Cell Reprogram",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158058",
-      "title": "Biomarkers in Traumatic Brain Injury from 1994 to 2024: A Bibliometric, Descriptive Profiling, and Topic-Modeling Analysis.",
-      "priority": "Thông thường",
-      "journal": "J Neurotrauma",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158052",
-      "title": "Chromium Excess with Prolonged Continuous KRT: A Case Report Highlighting the Unforeseen Consequences of Chronic Critical Care.",
-      "priority": "Thông thường",
-      "journal": "Kidney360",
-      "date": "2026 Dec 8"
-    },
-    {
-      "id": "43158044",
-      "title": "Setting-Dependent Performance of Early Warning Scores for Sepsis in Patients with Suspected Infection: A Comparative Analysis from Prehospital to Critical Care.",
-      "priority": "Thông thường",
-      "journal": "Prehosp Disaster Med",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158025",
-      "title": "Individual clinical examination tests for anterior hip and groin pain are sensitive but poorly specific. A scoping review of reliability and diagnostic accuracy studies.",
-      "priority": "Thông thường",
-      "journal": "Knee Surg Sports Traumatol Arthrosc",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158012",
-      "title": "Microcombination Injury: A Research Hypothesis on Interactions Between Distinct Tissue Insults After Dental Trauma.",
-      "priority": "Thông thường",
-      "journal": "Dent Traumatol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158009",
-      "title": "Complications Following Dental Trauma: A Time-To-Event Analysis. A Retrospective Cohort Study.",
-      "priority": "Thông thường",
-      "journal": "Dent Traumatol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43158005",
-      "title": "A Dual-Mode Hydrogel Aptasensor with Primer Exchange Reaction-Activated CRISPR-Cas12a for Metal-Enhanced Fluorescence and Colorimetric Detection of Ampicillin in Water.",
-      "priority": "Thông thường",
-      "journal": "Anal Chem",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43157987",
-      "title": "Can preseason functional tests identify in-season injury risk in collegiate volleyball players? A prospective cohort study.",
-      "priority": "Thông thường",
-      "journal": "J Sports Med Phys Fitness",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43157971",
-      "title": "Forensic Medical Evaluations in Obstetrics and Gynecology.",
-      "priority": "Thông thường",
-      "journal": "Obstet Gynecol",
-      "date": "2026 Dec 8"
-    },
-    {
-      "id": "43157969",
-      "title": "Moxifloxacin Coadministration Significantly Increases Linezolid Exposure During Treatment of a Prosthetic Joint Infection: A Grand Round Case Study.",
-      "priority": "Thông thường",
-      "journal": "Ther Drug Monit",
-      "date": "2026 Dec 8"
-    },
-    {
-      "id": "43157950",
-      "title": "Impact of refeeding syndrome on adult patients' outcomes: A systematic review and meta-analysis.",
-      "priority": "Thông thường",
-      "journal": "Nutr Clin Pract",
-      "date": "2026 Dec 9"
     },
     {
       "id": "43157914",
@@ -1962,67 +2144,11 @@
       "date": "2027 Jan"
     },
     {
-      "id": "43157890",
-      "title": "Loss of Macrophage Piezo1 Promotes Progressive Cardiac Dysfunction With Age.",
-      "priority": "Thông thường",
-      "journal": "Circ Res",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43157881",
-      "title": "Neuroprotection in obese mice following intracerebral hemorrhage: a potential role for the gut microbiota.",
-      "priority": "Thông thường",
-      "journal": "Open Life Sci",
-      "date": "2026 Jan"
-    },
-    {
-      "id": "43157695",
-      "title": "Experiences Collaborating with Pharmacists in Team-Based Primary Care in British Columbia: A Survey of Interprofessional Team Members.",
-      "priority": "Thông thường",
-      "journal": "Can J Hosp Pharm",
-      "date": "2026"
-    },
-    {
-      "id": "43157666",
-      "title": "Open Repair of an Intramuscular Midsubstance Biceps Brachii Transection.",
-      "priority": "Thông thường",
-      "journal": "Arthrosc Tech",
-      "date": "2026 Dec 8"
-    },
-    {
-      "id": "43157657",
-      "title": "Urgent separation of 7-day-old omphalopagus conjoined twins and management of extra-uterine twin-to-twin transfusion syndrome.",
-      "priority": "Thông thường",
-      "journal": "Anaesth Rep",
-      "date": "2026 Jul-Dec"
-    },
-    {
-      "id": "43157490",
-      "title": "Machine-learning-guided carbon quantum dots for next-generation sunscreens: from structure-property engineering to safe and sustainable photoprotection.",
-      "priority": "Thông thường",
-      "journal": "RSC Adv",
-      "date": "2026 Dec 8"
-    },
-    {
-      "id": "43157484",
-      "title": "Respiratory and Airway Readiness for Pediatric Tracheostomy Decannulation: A Focused Narrative Review.",
-      "priority": "Thông thường",
-      "journal": "Pediatr Discov",
-      "date": "2026 Dec 8"
-    },
-    {
       "id": "43157155",
       "title": "Geographical Analysis of Trauma Center Access From Amtrak Stations and Routes Across the United States.",
       "priority": "Thông thường",
       "journal": "J Am Coll Emerg Physicians Open",
       "date": "2027 Feb"
-    },
-    {
-      "id": "43156950",
-      "title": "Clinical Indices of Visceral Adipose Tissue: A Narrative Review.",
-      "priority": "Thông thường",
-      "journal": "Obes Rev",
-      "date": "2026 Dec 9"
     },
     {
       "id": "43156840",
@@ -2067,67 +2193,11 @@
       "date": "2027 Jun"
     },
     {
-      "id": "43156272",
-      "title": "Attachment Styles, Childhood Trauma, and Perpetrating Intimate Partner Violence: Mediation of Romantic Perfectionism.",
-      "priority": "Thông thường",
-      "journal": "J Psychol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43156227",
-      "title": "Mixture Complexity Drives Species- and Tissue-Specific Toxicity of Psychiatric Pharmaceuticals in Earthworms.",
-      "priority": "Thông thường",
-      "journal": "Environ Sci Technol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43156195",
-      "title": "Exploring the potential effects of benzo[a]pyrene and its metabolites on gastric cancer development through network toxicology, machine learning, and experimental validation.",
-      "priority": "Thông thường",
-      "journal": "Drug Chem Toxicol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43156188",
-      "title": "Medical Assistance in Dying (MAiD) on primary psychiatric grounds: Legislation, clinical practice, and lessons learned across European Psychiatric Association (EPA) member states.",
-      "priority": "Thông thường",
-      "journal": "Eur Psychiatry",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43156184",
-      "title": "Climate Preparedness and Environmental Sustainability in Urban Public Hospitals: A Near-Census Institutional Assessment in Central Ankara, Türkiye.",
-      "priority": "Thông thường",
-      "journal": "Disaster Med Public Health Prep",
-      "date": "2026 Dec 9"
-    },
-    {
       "id": "43156176",
       "title": "The Spiked Helmet Sign in a Patient With Presumed Traumatic Hemorrhagic Shock: A Case Report.",
       "priority": "Thông thường",
       "journal": "Ann Noninvasive Electrocardiol",
       "date": "2027 Jan"
-    },
-    {
-      "id": "43156174",
-      "title": "Developing a Playbook for International Collaboration in Radiological or Nuclear Incident Response.",
-      "priority": "Thông thường",
-      "journal": "Disaster Med Public Health Prep",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43156163",
-      "title": "Association between intravenous iron and all-cause mortality in hospitalized patients with acute bacterial infections: A population-based retrospective cohort study.",
-      "priority": "Thông thường",
-      "journal": "Br J Clin Pharmacol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43156160",
-      "title": "In vitro caspofungin removal during continuous renal replacement therapy.",
-      "priority": "Thông thường",
-      "journal": "Expert Opin Drug Metab Toxicol",
-      "date": "2026 Dec 9"
     },
     {
       "id": "43156085",
@@ -2137,60 +2207,11 @@
       "date": "2026 Dec 15"
     },
     {
-      "id": "43155972",
-      "title": "Beyond comparison: rethinking the use of dalys in radiation-related cancer risk assessment.",
-      "priority": "Thông thường",
-      "journal": "J Radiol Prot",
-      "date": "2026 Dec 9"
-    },
-    {
       "id": "43155881",
       "title": "Exploring Social Determinants Within Aboriginal and Torres Strait Islander Studies on Cardiovascular Disease (CVD): A Scoping Review.",
       "priority": "Thông thường",
       "journal": "Health Promot J Austr",
       "date": "2027 Jan"
-    },
-    {
-      "id": "43155493",
-      "title": "Difficult airway management systems: a national survey of healthcare professionals' reports of organisational airway safety structures in German hospitals.",
-      "priority": "Thông thường",
-      "journal": "BMC Anesthesiol",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43155374",
-      "title": "A biomimetic porous structure promotes osteogenic differentiation of bone marrow mesenchymal stem cells.",
-      "priority": "Thông thường",
-      "journal": "Mol Biomed",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43155364",
-      "title": "Targeting CaMKII in the cardiovascular system: biology, mechanisms, and emerging therapies.",
-      "priority": "Thông thường",
-      "journal": "MedScience",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43155336",
-      "title": "Antepartum symptoms of posttraumatic stress disorder are associated with both fear of childbirth and negative childbirth experience: findings from the prospective cohort study UPSET (Understanding Peripartum mental health and the role of Sleep and Early Trauma).",
-      "priority": "Thông thường",
-      "journal": "Arch Womens Ment Health",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43155296",
-      "title": "Multivariate analysis of serum SERS spectroscopy for discriminating colitis types and stages.",
-      "priority": "Thông thường",
-      "journal": "Anal Bioanal Chem",
-      "date": "2026 Dec 9"
-    },
-    {
-      "id": "43155271",
-      "title": "Biofilm, Motility, and Putative Quorum Sensing Targeting by Withania somnifera Against Pseudomonas syringae: In Silico Screening and In Vitro Validation.",
-      "priority": "Thông thường",
-      "journal": "Curr Microbiol",
-      "date": "2026 Dec 9"
     },
     {
       "id": "43155045",
@@ -2249,13 +2270,6 @@
       "date": "2028 Jul 17"
     },
     {
-      "id": "43154299",
-      "title": "High-Risk Infant Follow-Up After Neonatal Intensive Care in the US: Need for National Standards.",
-      "priority": "Thông thường",
-      "journal": "Pediatrics",
-      "date": "2026 Dec 9"
-    },
-    {
       "id": "43154173",
       "title": "From guidance to adoption: standardising the reporting of life cycle assessments in health care.",
       "priority": "Thông thường",
@@ -2277,13 +2291,6 @@
       "date": "2027 Oct 28"
     },
     {
-      "id": "43153610",
-      "title": "Not just pain relief, but a life-changer. A qualitative study of mirror treatment for post-amputation pain where poverty is endemic.",
-      "priority": "Thông thường",
-      "journal": "Scand J Pain",
-      "date": "2026 Jan 1"
-    },
-    {
       "id": "43153505",
       "title": "Controlled delivery of a neurotrophic factor in the adult mouse brain using engineered microglia.",
       "priority": "Thông thường",
@@ -2296,13 +2303,6 @@
       "priority": "Thông thường",
       "journal": "MMWR Surveill Summ",
       "date": "2026 Dec 10"
-    },
-    {
-      "id": "43152739",
-      "title": "Circulating trace elements and HEAL-BDLC mood symptom burden in the PREVES-STOP 2026 community cohort.",
-      "priority": "Thông thường",
-      "journal": "J Basic Clin Physiol Pharmacol",
-      "date": "2026 Dec 9"
     },
     {
       "id": "43152736",

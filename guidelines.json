@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-09T21:40:56.058764+00:00",
+  "updated": "2026-12-09T23:11:01.707573+00:00",
   "articles": [
+    {
+      "id": "43159639",
+      "title": "Erratum: Systemic Treatment of Ovarian Cancer Recurrence: ASCO Living Guideline, Version 2026.1.0.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Clin Oncol",
+      "date": "2026 Dec 9",
+      "types": [
+        "Journal Article",
+        "Published Erratum"
+      ]
+    },
+    {
+      "id": "43159220",
+      "title": "An adapted American College of Cardiology and American Heart Association guideline for preoperative echocardiogram identifies trauma patients at highest risk of perioperative cardiac events after urgent orthopedic and spine surgery.",
+      "topics": [
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Trauma Acute Care Surg",
+      "date": "2026 Dec 9",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43158652",
       "title": "ACR Appropriateness Criteria® Gastrointestinal Fistulas.",
@@ -3376,5 +3403,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
