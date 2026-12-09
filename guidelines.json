@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-09T10:23:40.764660+00:00",
+  "updated": "2026-12-09T12:07:35.228641+00:00",
   "articles": [
+    {
+      "id": "43156254",
+      "title": "SIOI Policy on Minimal intervention dentistry (MID) for the Management of Carious Lesions in Primary and Young Permanent Teeth.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Paediatr Dent",
+      "date": "2026 Dec 1",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43155658",
+      "title": "Systemic antibiotic use in paediatric odontogenic infections: a systematic review of clinical outcomes, prescribing practices, and guideline adherence.",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "BMC Oral Health",
+      "date": "2026 Sep 19",
+      "types": [
+        "Journal Article",
+        "Systematic Review"
+      ]
+    },
+    {
+      "id": "43155651",
+      "title": "Discordance between concern and guideline-defined gestational weight gain status: a multicentre cross-sectional study of pregnant women.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMC Public Health",
+      "date": "2026 Sep 18",
+      "types": [
+        "Journal Article",
+        "Multicenter Study"
+      ]
+    },
+    {
+      "id": "43155042",
+      "title": "Clinical practice guideline for early detection of cerebral palsy: GRADE-based recommendations for Latin American health systems.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Dev Med Child Neurol",
+      "date": "2026 Dec 8",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43154475",
       "title": "Key Actions of the October 20, 2026 Meeting of the AACP Board of Directors.",
@@ -3280,5 +3335,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
