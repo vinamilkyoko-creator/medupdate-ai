@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-10T09:11:11.821121+00:00",
+  "updated": "2026-12-10T11:11:16.316453+00:00",
   "articles": [
+    {
+      "id": "43162234",
+      "title": "[Prolongation of working the older employees - the role of occupational medicine].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Med Pr",
+      "date": "2026 Dec 10",
+      "types": [
+        "English Abstract",
+        "Guideline",
+        "Journal Article"
+      ]
+    },
     {
       "id": "43161063",
       "title": "Natural history of chronic hepatitis B needs redefining: lessons from the KASL-EALA 2026 guideline.",
@@ -12,6 +27,51 @@
       "date": "2026 Dec 9",
       "types": [
         "Journal Article"
+      ]
+    },
+    {
+      "id": "43160942",
+      "title": "[Preventive healthcare for women. PAPPS update 2026].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Aten Primaria",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
+      ]
+    },
+    {
+      "id": "43160940",
+      "title": "[PAPPS Summary Childhood and Adolescence 2026].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Aten Primaria",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
+      ]
+    },
+    {
+      "id": "43160939",
+      "title": "[Cancer prevention recommendations. 2026 update].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Aten Primaria",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
       ]
     },
     {
@@ -1434,7 +1494,7 @@
     },
     {
       "id": "43113780",
-      "title": "Author Correction: Trial design and end points in hepatocellular carcinoma: an EASL-AASLD-ILCA consensus statement.",
+      "title": "Publisher Correction: Trial design and end points in hepatocellular carcinoma: an EASL-AASLD-ILCA consensus statement.",
       "topics": [
         "Other / Khác"
       ],
@@ -3442,5 +3502,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
