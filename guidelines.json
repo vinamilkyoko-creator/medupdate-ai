@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-10T15:22:17.784731+00:00",
+  "updated": "2026-12-10T17:07:33.965212+00:00",
   "articles": [
+    {
+      "id": "43164591",
+      "title": "Chinese Guideline on the Diagnosis and Treatment of Cryptococcosis in Adults (2026).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Biomed Environ Sci",
+      "date": "2026 Nov 20",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Guideline"
+      ]
+    },
+    {
+      "id": "43164132",
+      "title": "[Management of chronic limb-threatening ischemia in nonagenarian patients].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Rev Med Liege",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Case Reports",
+        "English Abstract",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43163141",
+      "title": "Reply to \"A Clinical Guideline and Large Language Models: Toward Individualized Clinical Questions\".",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "JMA J",
+      "date": "2026 Nov 16",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43163013",
+      "title": "A Clinical Guideline and Large Language Models: Toward Individualized Clinical Questions.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "JMA J",
+      "date": "2026 Nov 16",
+      "types": [
+        "Letter"
+      ]
+    },
     {
       "id": "43162234",
       "title": "[Prolongation of working the older employees - the role of occupational medicine].",
@@ -424,8 +481,7 @@
       "journal": "World J Emerg Surg",
       "date": "2026 Sep 11",
       "types": [
-        "Journal Article",
-        "Consensus Statement"
+        "Journal Article"
       ]
     },
     {
@@ -3502,5 +3558,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
