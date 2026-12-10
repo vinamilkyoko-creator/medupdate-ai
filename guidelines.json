@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-10T02:54:28.370547+00:00",
+  "updated": "2026-12-10T04:48:06.554999+00:00",
   "articles": [
+    {
+      "id": "43161063",
+      "title": "Natural history of chronic hepatitis B needs redefining: lessons from the KASL-EALA 2026 guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Gut",
+      "date": "2026 Dec 9",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43160541",
+      "title": "Trends, Determinants, and the Treatment Gap in Guideline-Concordant Cardiovascular Triple-Class Pharmacotherapy Among US Adults With Atherosclerotic Cardiovascular Disease.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Am J Cardiol",
+      "date": "2026 Dec 9",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43159759",
+      "title": "Interdisciplinary Implementation of the International Evidence-Based Guideline for the Assessment and Management of Polycystic Ovary Syndrome: Care Gaps and Knowledge Deficits in Key High-Burden Domains.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Gynecol Obstet Invest",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43159639",
       "title": "Erratum: Systemic Treatment of Ovarian Cancer Recurrence: ASCO Living Guideline, Version 2026.1.0.",
@@ -1731,13 +1770,13 @@
     },
     {
       "id": "43103451",
-      "title": "Can We Measure Guideline Adherence for Rare Diseases in Pediatric Surgery? A review of Data Coverage from the European Pediatric Surgical Audit (EPSA).",
+      "title": "Can We Measure Guideline Adherence for Rare Diseases in Pediatric Surgery? A Review of Data Coverage from the European Pediatric Surgical Audit.",
       "topics": [
         "Other / Khác"
       ],
       "priority": "Khác",
       "journal": "Eur J Pediatr Surg",
-      "date": "2026 Nov 27",
+      "date": "2026 Dec 9",
       "types": [
         "Journal Article"
       ]
@@ -3403,5 +3442,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
