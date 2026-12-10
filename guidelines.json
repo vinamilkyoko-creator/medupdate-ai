@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-10T21:52:09.055976+00:00",
+  "updated": "2026-12-10T23:18:29.734505+00:00",
   "articles": [
+    {
+      "id": "43165700",
+      "title": "A Unifying Approach: Why the Primary Prevention of Cardiovascular Disease Guideline Is Relevant to Brain Health.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Circulation",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43165698",
+      "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Circulation",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43165648",
+      "title": "Primary Prevention of Cardiovascular Disease: A User's Guide to the 2026 Guideline.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Circulation",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43165645",
+      "title": "The 2026 ACC/AHA Primary Prevention Guideline: Progress, Promise, and Practical Challenges.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Circulation",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43165184",
+      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "JAMA Netw Open",
+      "date": "2026 Dec 1",
+      "types": [
+        "Journal Article",
+        "Consensus Statement"
+      ]
+    },
     {
       "id": "43164591",
       "title": "Chinese Guideline on the Diagnosis and Treatment of Cryptococcosis in Adults (2026).",
@@ -3558,5 +3625,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
