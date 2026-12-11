@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-11T08:56:55.713176+00:00",
+  "updated": "2026-12-11T10:42:26.448110+00:00",
   "articles": [
+    {
+      "id": "43168296",
+      "title": "Adapting existing guidelines to develop an evidence-based just culture decision-making guideline: a methodological study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Korean Acad Nurs",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43168193",
+      "title": "ANZSREI Consensus Statement-AMH in Assisted Reproduction.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Aust N Z J Obstet Gynaecol",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43167894",
+      "title": "Brittle Bone Society best practice management recommendations for adults with severe Osteogenesis Imperfecta (OI), including type III OI: a consensus statement from a multi-disciplinary severe OI working group.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Orphanet J Rare Dis",
+      "date": "2026 Sep 8",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43166930",
       "title": "Systematic endosonography defines the population to which recommendation 4 of the ERS/ESGE/ESTS clinical practice guideline applies.",
@@ -3722,5 +3762,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
