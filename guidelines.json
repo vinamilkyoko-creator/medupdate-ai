@@ -1,6 +1,114 @@
 {
-  "updated": "2026-12-11T16:00:43.749706+00:00",
+  "updated": "2026-12-11T17:25:47.343587+00:00",
   "articles": [
+    {
+      "id": "43170776",
+      "title": "Breast Cancer Screening Position Statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Nurs Womens Health",
+      "date": "2026 Dec 11",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43170760",
+      "title": "Does This Guideline Travel?: Primary Prevention Beyond the United States.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Am Coll Cardiol",
+      "date": "2026 Oct 21",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43170759",
+      "title": "2026 ACC Primary Prevention Guideline-at-a-Glance.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Am Coll Cardiol",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43170753",
+      "title": "Breast Cancer Screening Position Statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Obstet Gynecol Neonatal Nurs",
+      "date": "2026 Dec 11",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43170459",
+      "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Am Coll Cardiol",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43170296",
+      "title": "International Consensus Statement on the Design of Fecal Microbiota Transplantation Trials in Pouchitis.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "United European Gastroenterol J",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43170117",
+      "title": "ESTRO guideline on radiotherapy in Merkel cell carcinoma.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Clin Transl Radiat Oncol",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43170091",
+      "title": "Achievement of Guideline Targets for Blood Pressure, Lipid, and Glycemic Control Among Individuals With Type 2 Diabetes: A Retrospective Study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Cureus",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43168296",
       "title": "Adapting existing guidelines to develop an evidence-based just culture decision-making guideline: a methodological study.",
@@ -3762,5 +3870,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 8
 }
