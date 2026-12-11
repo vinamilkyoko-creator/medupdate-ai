@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-11T02:51:10.696745+00:00",
+  "updated": "2026-12-11T04:41:19.314367+00:00",
   "articles": [
+    {
+      "id": "43166930",
+      "title": "Systematic endosonography defines the population to which recommendation 4 of the ERS/ESGE/ESTS clinical practice guideline applies.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur Respir J",
+      "date": "2026 Dec",
+      "types": [
+        "Letter",
+        "Comment"
+      ]
+    },
+    {
+      "id": "43166929",
+      "title": "Reply to: Systematic endosonography defines the population to which recommendation 4 of the ERS/ESGE/ESTS clinical practice guideline applies.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur Respir J",
+      "date": "2026 Dec",
+      "types": [
+        "Letter",
+        "Comment"
+      ]
+    },
+    {
+      "id": "43166782",
+      "title": "Guideline-Directed Medical Therapy Implementation and Outcomes in Very Elderly Patients Hospitalized for Worsening Heart Failure: Insights from the QHEART-R Study.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Am J Cardiol",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43166434",
+      "title": "Ethical charter governing simulation training for healthcare professionals on situations involving minors at risk or in danger and their reporting.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arch Pediatr",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43165989",
+      "title": "NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Natl Compr Canc Netw",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43165961",
+      "title": "Central Nervous System Cancers, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Natl Compr Canc Netw",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43165941",
+      "title": "Thymic epithelial tumours: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "ESMO Open",
+      "date": "2026 Dec 10",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43165700",
       "title": "A Unifying Approach: Why the Primary Prevention of Cardiovascular Disease Guideline Is Relevant to Brain Health.",
@@ -3625,5 +3722,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 7
 }
