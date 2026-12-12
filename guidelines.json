@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-12T04:00:39.270953+00:00",
+  "updated": "2026-12-12T05:22:15.423494+00:00",
   "articles": [
+    {
+      "id": "43172686",
+      "title": "\"Therapy of Inherited Platelet Disorders\" Update of the interdisciplinary S2k-Guideline of the Permanent Commission Pediatrics of the Society of Thrombosis and Haemostasis Research (GTH e.V.).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Hamostaseologie",
+      "date": "2026 Dec 11",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43172533",
+      "title": "Use of Guideline-Directed Medical Therapy Among Patients With Heart Failure in Peru: A Nationwide Study, 2019-2025.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Curr Probl Cardiol",
+      "date": "2026 Dec 11",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43171593",
+      "title": "Brazilian Guideline for Heart Failure - 2026.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Arq Bras Cardiol",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43171592",
+      "title": "Brazilian Guideline for Valvular Heart Disease - 2026.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arq Bras Cardiol",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43171591",
+      "title": "Brazilian Guideline on Geriatric Cardiology - 2026.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arq Bras Cardiol",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43171320",
       "title": "Development of a Guideline for Reporting Systematic Mobile Health (mHealth) App Reviews: Consensus for APP Review Reporting Items (CAPPRRI) 2026.",
@@ -729,7 +795,7 @@
     },
     {
       "id": "43148692",
-      "title": "[Gestational Diabetes: Guidelines from the College of French Gynecologists and Obstetricians and from the French Society of Diabetology].",
+      "title": "[Gestational diabetes: Guidelines from the College of French Gynecologists and Obstetricians and from the French Society of Diabetology].",
       "topics": [
         "Other / Khác"
       ],
@@ -744,7 +810,7 @@
     },
     {
       "id": "43148691",
-      "title": "[Update of the 2011 Clinical Practice Guidelines on prolonged pregnancy: should induction of labour be routinely offered from 41+0 weeks of gestation?].",
+      "title": "[Update of the 2011 Clinical Practice Guidelines on prolonged pregnancy: Should induction of labour be routinely offered from 41(+0) weeks of gestation?].",
       "topics": [
         "Other / Khác"
       ],
@@ -3897,5 +3963,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
