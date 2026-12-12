@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-12T10:20:24.296008+00:00",
+  "updated": "2026-12-12T11:40:20.118118+00:00",
   "articles": [
+    {
+      "id": "43177713",
+      "title": "IADT Guideline Awareness and Knowledge of Traumatic Dental Injury Management Among Senior Dental Students.",
+      "topics": [
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Dent Traumatol",
+      "date": "2026 Dec 11",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43175412",
+      "title": "Diagnosis and Management of Trichophyton indotineae Infections in Canada: A Proposed Clinical Practice Guideline.",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Clin Med",
+      "date": "2026 Dec 2",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43174381",
+      "title": "CARDIA-TR: Faithful, Guideline-Grounded Explanation of Machine Learning Decisions for Coronary Heart Disease Using Retrieval-Augmented Large Language Models in Turkish.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Diagnostics (Basel)",
+      "date": "2026 Nov 26",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43173244",
+      "title": "Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Pediatr Res",
+      "date": "2026 Dec 11",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
     {
       "id": "43172686",
       "title": "\"Therapy of Inherited Platelet Disorders\" Update of the interdisciplinary S2k-Guideline of the Permanent Commission Pediatrics of the Society of Thrombosis and Haemostasis Research (GTH e.V.).",
@@ -3963,5 +4017,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
