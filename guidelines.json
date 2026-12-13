@@ -1,6 +1,85 @@
 {
-  "updated": "2026-12-13T08:57:41.823396+00:00",
+  "updated": "2026-12-13T10:27:02.838191+00:00",
   "articles": [
+    {
+      "id": "43180028",
+      "title": "The ICH S7A(R1) strategic blueprint: A vision for the modernization, development and implementation of the future ICH safety pharmacology guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Pharmacol Toxicol Methods",
+      "date": "2026 Dec 12",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43179266",
+      "title": "Guideline-Directed Medical Therapy Implementation and Titration Gaps in Heart Failure in Vietnam: The MCR-HF Registry.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "JACC Asia",
+      "date": "2026 Dec 4",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43179076",
+      "title": "Assessment, Initiation, Customization, Adjustment, and Reassessment (AICAR) Consensus Statement on Personalized Loop Diuretic Therapy and Decongestion in Heart Failure: A Modified Delphi Consensus Study.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Cureus",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43179075",
+      "title": "Reduction of Newborn Antibiotic Exposure in Newborns ≥35 Weeks' Gestation Through Implementation of a Standardized Early-onset Sepsis Guideline: A Quality Improvement Initiative.",
+      "topics": [
+        "Sepsis",
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Pediatr Qual Saf",
+      "date": "2026 Nov-Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43178904",
+      "title": "Establishing a Digitalised Interoperable Guideline Registry: Expectations of Different User Groups.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Clin Public Health Guidel",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43178572",
+      "title": "Management of twin pregnancies: Clinical practice guideline and recommendations of the World Association of Perinatal Medicine and the Perinatal Medicine Foundation.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Pregnancy (Hoboken)",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43177713",
       "title": "IADT Guideline Awareness and Knowledge of Traumatic Dental Injury Management Among Senior Dental Students.",
@@ -213,6 +292,7 @@
       "date": "2026 Dec 10",
       "types": [
         "Journal Article",
+        "Practice Guideline",
         "Review"
       ]
     },
@@ -226,7 +306,9 @@
       "journal": "United European Gastroenterol J",
       "date": "2026 Dec",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Consensus Statement",
+        "Review"
       ]
     },
     {
@@ -279,6 +361,7 @@
       "date": "2026 Dec",
       "types": [
         "Journal Article",
+        "Consensus Statement",
         "Review"
       ]
     },
@@ -1219,7 +1302,7 @@
     },
     {
       "id": "43139164",
-      "title": "[Methods for cervical ripening in the context of labor induction. Guidelines of the French College of Obstetricians and Gynecologist. Expert consensus from a Delphi method.].",
+      "title": "[Methods for cervical ripening in the context of labor induction. Guidelines of the French College of Obstetricians and Gynecologist. Expert consensus from a Delphi method].",
       "topics": [
         "Other / Khác"
       ],
@@ -4017,5 +4100,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 6
 }
