@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T03:15:40.916408+00:00",
+  "updated": "2026-12-14T05:24:29.186426+00:00",
   "articles": [
+    {
+      "id": "43181361",
+      "title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Radiother Oncol",
+      "date": "2026 Dec 13",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43180028",
       "title": "The ICH S7A(R1) strategic blueprint: A vision for the modernization, development and implementation of the future ICH safety pharmacology guideline.",
@@ -149,7 +163,7 @@
     },
     {
       "id": "43172533",
-      "title": "Use of Guideline-Directed Medical Therapy Among Patients With Heart Failure in Peru: A Nationwide Study, 2019-2025.",
+      "title": "Use of guideline-directed medical therapy among patients with heart failure in Peru: a nationwide study, 2019-2025.",
       "topics": [
         "Cardiovascular"
       ],
@@ -4114,5 +4128,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
