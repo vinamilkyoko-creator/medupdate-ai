@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-14T09:59:33.095623+00:00",
+  "updated": "2026-12-14T11:54:35.240522+00:00",
   "articles": [
+    {
+      "id": "43182741",
+      "title": "Guideline Adherence of Artificial Intelligence-Generated Responses in Central Venous Catheter Care: A Descriptive Comparative Study of ChatGPT Plus 5.2 and Gemini 1.5 Flash.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Nurs Crit Care",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43182710",
+      "title": "Recommendation-specific implementation of the 2023 ESE/ENSAT adrenal incidentaloma guideline in the initial diagnostic and therapeutic pathway: a multicentre study across seven Italian referral centres.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Endocrinol",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43181799",
+      "title": "Management of high-risk multiple myeloma: an evidence-based clinical practice guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Hematol Oncol",
+      "date": "2026 Dec 13",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43181596",
+      "title": "Quality, guideline concordance, and readability of large language model responses to patient questions on robotic surgery in gynecology and gynecologic oncology: a bilingual Turkish-English cross-sectional study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Robot Surg",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43181361",
       "title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.",
@@ -4128,5 +4180,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
