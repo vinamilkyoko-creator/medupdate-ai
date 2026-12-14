@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:39:22.336571+00:00",
+  "updated": "2026-12-13T23:58:07.160595+00:00",
   "articles": [
     {
       "id": "43180028",
@@ -159,6 +159,20 @@
       "types": [
         "Journal Article",
         "Review"
+      ]
+    },
+    {
+      "id": "43171626",
+      "title": "AMIB Guidelines on circulatory shock: evaluation, monitoring, and hemodynamic assessment.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Crit Care Sci",
+      "date": "2026",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -4100,5 +4114,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
