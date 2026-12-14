@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-14T21:38:24.169438+00:00",
+  "updated": "2026-12-14T23:19:26.341033+00:00",
   "articles": [
+    {
+      "id": "43186068",
+      "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Circulation",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43184874",
+      "title": "Toward practical standardization of bone SPECT imaging: a guideline-based framework for practical image quality assessment.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ann Nucl Med",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43184814",
+      "title": "Guideline-directed medical therapy use in elderly patients with heart failure: A population-based study from Saudi Arabia.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Saudi Pharm J",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43184726",
+      "title": "Dyslipidemia management in children with chronic kidney disease stages 3-5: practice patterns, guideline gaps, and goal conflicts among specialist nutrition professionals in the DACH region.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Pediatr Nephrol",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43182741",
       "title": "Guideline Adherence of Artificial Intelligence-Generated Responses in Central Venous Catheter Care: A Descriptive Comparative Study of ChatGPT Plus 5.2 and Gemini 1.5 Flash.",
@@ -456,7 +510,8 @@
       "date": "2026 Sep 8",
       "types": [
         "Journal Article",
-        "Consensus Statement"
+        "Consensus Statement",
+        "Research Support, Non-U.S. Gov't"
       ]
     },
     {
@@ -4180,5 +4235,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
