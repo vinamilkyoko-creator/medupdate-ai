@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:19:22.514100+00:00",
+  "updated": "2026-12-15T00:45:39.958683+00:00",
   "articles": [
     {
       "id": "43181361",
@@ -392,104 +392,6 @@
       "priority": "Quan trọng",
       "journal": "Front Oncol",
       "date": "2026"
-    },
-    {
-      "id": "43173510",
-      "title": "Utilization of digital mobility outcomes (DMOs) for frailty prevention and management: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "Arch Public Health",
-      "date": "2026 Nov 6"
-    },
-    {
-      "id": "43173499",
-      "title": "What is the impact of depression and socioeconomic status on socioeconomic decision-making: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Psychol",
-      "date": "2026 Sep 23"
-    },
-    {
-      "id": "43173462",
-      "title": "The influence of different types of intraocular lenses on the development of posterior capsular opacification: a systematic review.",
-      "priority": "Quan trọng",
-      "journal": "BMC Ophthalmol",
-      "date": "2026 Sep 22"
-    },
-    {
-      "id": "43173425",
-      "title": "Association of sodium-glucose cotransporter 2 inhibitors with glaucoma risk in patients with type 2 diabetes: a systematic review and meta-analysis of observational studies.",
-      "priority": "Quan trọng",
-      "journal": "BMC Ophthalmol",
-      "date": "2026 Sep 22"
-    },
-    {
-      "id": "43173407",
-      "title": "Applications of the multi-process action control framework in physical activity promotion: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Sep 23"
-    },
-    {
-      "id": "43173396",
-      "title": "Epidemiology and clinical patterns of human bocavirus coinfections: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Infect Dis",
-      "date": "2026 Sep 22"
-    },
-    {
-      "id": "43173391",
-      "title": "Effect of SGLT2 inhibitors on arrhythmic and device-therapy outcomes in heart failure patients with ICD/CRT-D: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Cardiovasc Disord",
-      "date": "2026 Sep 23"
-    },
-    {
-      "id": "43173383",
-      "title": "Association between chiropractic spinal manipulation and adverse vascular events of the head and neck: systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Neurol",
-      "date": "2026 Sep 23"
-    },
-    {
-      "id": "43173365",
-      "title": "AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial.",
-      "priority": "Quan trọng",
-      "journal": "BMC Anesthesiol",
-      "date": "2026 Sep 23"
-    },
-    {
-      "id": "43173364",
-      "title": "SGLT2 inhibitors and post-ablation atrial fibrillation recurrence and cardiac remodeling in patients with atrial fibrillation and type 2 diabetes mellitus: a cohort study and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Cardiovasc Disord",
-      "date": "2026 Sep 23"
-    },
-    {
-      "id": "43173308",
-      "title": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence.",
-      "priority": "Quan trọng",
-      "journal": "Eur Arch Psychiatry Clin Neurosci",
-      "date": "2026 Dec 12"
-    },
-    {
-      "id": "43173246",
-      "title": "Timing and age limits of pubertal onset in girls: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Pediatr Res",
-      "date": "2026 Dec 11"
-    },
-    {
-      "id": "43173234",
-      "title": "Comparative efficacy and safety of CD19 chimeric antigen receptor T-cell therapy versus CD3/CD20 bispecific antibodies in relapsed/refractory mantle cell lymphoma: a meta-analysis of clinical trials and real-world studies.",
-      "priority": "Quan trọng",
-      "journal": "Blood Cancer J",
-      "date": "2026 Sep 23"
-    },
-    {
-      "id": "43173202",
-      "title": "Does it matter when you exercise? Exercise timing for body composition and cardiometabolic health in people with overweight and obesity: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Int J Obes (Lond)",
-      "date": "2026 Dec 11"
     },
     {
       "id": "43186228",
@@ -1570,6 +1472,13 @@
       "date": "2027 Jan"
     },
     {
+      "id": "43182710",
+      "title": "Recommendation-specific implementation of the 2023 ESE/ENSAT adrenal incidentaloma guideline in the initial diagnostic and therapeutic pathway: a multicentre study across seven Italian referral centres.",
+      "priority": "Thông thường",
+      "journal": "Eur J Endocrinol",
+      "date": "2026 Dec 14"
+    },
+    {
       "id": "43182701",
       "title": "Beyond Participation: Rethinking Empowerment in Critical Care Nursing Research.",
       "priority": "Thông thường",
@@ -1589,6 +1498,13 @@
       "priority": "Thông thường",
       "journal": "Nurs Crit Care",
       "date": "2027 Jan"
+    },
+    {
+      "id": "43182668",
+      "title": "Integrons and the hidden bacterial immunity.",
+      "priority": "Thông thường",
+      "journal": "C R Biol",
+      "date": "2026 Dec 14"
     },
     {
       "id": "43182659",
@@ -1708,6 +1624,20 @@
       "priority": "Thông thường",
       "journal": "Genes Dis",
       "date": "2027 Apr"
+    },
+    {
+      "id": "43182227",
+      "title": "Trauma Symptoms and Perceived Social Support Among Faculty of Health Sciences Students Two Years After the 2023 Kahramanmaraş Earthquakes: Post-Earthquake Trauma in Students.",
+      "priority": "Thông thường",
+      "journal": "Disaster Med Public Health Prep",
+      "date": "2026 Dec 14"
+    },
+    {
+      "id": "43182179",
+      "title": "Caring for a vulnerable child with enuresis and sleep disorder in homeless accommodation: a case study.",
+      "priority": "Thông thường",
+      "journal": "Nurs Child Young People",
+      "date": "2026 Dec 14"
     },
     {
       "id": "43182070",
@@ -1862,34 +1792,6 @@
       "priority": "Thông thường",
       "journal": "JCEM Case Rep",
       "date": "2027 Jan"
-    },
-    {
-      "id": "43177763",
-      "title": "Acute Kidney Injury and 60-Day Mortality Outcomes in Patients Treated With Vancomycin for Methicillin-Resistant Staphylococcus aureus Bloodstream Infections.",
-      "priority": "Thông thường",
-      "journal": "Pharmacotherapy",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43177737",
-      "title": "Characterization and Bioactivity Profiling of a Madurastatin-Producing Actinomadura coerulea Strain Isolated From Meerkat (Suricata suricatta) Feces.",
-      "priority": "Thông thường",
-      "journal": "Chembiochem",
-      "date": "2026 Dec 28"
-    },
-    {
-      "id": "43177726",
-      "title": "Interdisciplinary Cognitive Functional Therapy (CFT+): Development of an Integrated Physiotherapy and Psychology Intervention for Complex Spinal Pain.",
-      "priority": "Thông thường",
-      "journal": "Pain Pract",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43173536",
-      "title": "Two decades of sepsis guidelines: Evolution of recommendation strength and evidence certainty in the surviving sepsis campaign.",
-      "priority": "Thông thường",
-      "journal": "J Crit Care",
-      "date": "2027 Feb"
     }
   ]
 }
