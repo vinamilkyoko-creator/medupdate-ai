@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-15T10:43:19.354817+00:00",
+  "updated": "2026-12-15T12:29:05.925170+00:00",
   "articles": [
+    {
+      "id": "43189769",
+      "title": "Practical guideline for public health adaptation to extreme weather events under climate change.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Innovation (Camb)",
+      "date": "2026 Dec 7",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43188382",
+      "title": "Management of Dental Biofilm-Induced Gingivitis: The EFP S3-Level Clinical Practice Guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Clin Periodontol",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43188221",
+      "title": "Guideline-informed AI chat access and perceived mental effort in a simulated home-visit nursing task: a randomized controlled trial.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMC Nurs",
+      "date": "2026 Sep 25",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43188122",
+      "title": "Guideline adherence of antibiotic prescriptions for urinary tract infections in a pediatric emergency department: a retrospective cohort study.",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "BMC Pediatr",
+      "date": "2026 Sep 23",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43187717",
+      "title": "Delivery room stabilization practices for infants with d-transposition of the great arteries before and after implementation of a standardized clinical practice guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Perinatol",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43187150",
       "title": "[Guideline on high-quality diet and lifestyle for weight loss in overweight and obese adults].",
@@ -4305,5 +4370,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
