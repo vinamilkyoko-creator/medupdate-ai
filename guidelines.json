@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-15T16:07:23.318665+00:00",
+  "updated": "2026-12-15T17:32:33.478034+00:00",
   "articles": [
+    {
+      "id": "43190654",
+      "title": "Clinical, ethical, and practical considerations for the genetic evaluation of living kidney donors: A points to consider statement of the American College of Medical Genetics and Genomics (ACMG).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Genet Med",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43190515",
+      "title": "Clinical Practice Guideline for the Surgical Management of Ulcerative Colitis: Corrigendum.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Dis Colon Rectum",
+      "date": "2026 Dec 15",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43190389",
+      "title": "Explosive Weapons Trauma Care Collective Blast Injury Clinical Practice Guideline: Extremity Crush and Compartment Syndrome.",
+      "topics": [
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "World J Surg",
+      "date": "2026 Dec 15",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43189769",
       "title": "Practical guideline for public health adaptation to extreme weather events under climate change.",
@@ -824,8 +864,7 @@
       "date": "2026 Nov 20",
       "types": [
         "Journal Article",
-        "Practice Guideline",
-        "Guideline"
+        "Practice Guideline"
       ]
     },
     {
@@ -872,13 +911,13 @@
     },
     {
       "id": "43162234",
-      "title": "[Prolongation of working the older employees - the role of occupational medicine].",
+      "title": "[Extending the working lives of older workers - the role of occupational health services].",
       "topics": [
         "Other / Khác"
       ],
       "priority": "Khác",
       "journal": "Med Pr",
-      "date": "2026 Dec 10",
+      "date": "2026 Dec 15",
       "types": [
         "English Abstract",
         "Guideline",
@@ -4370,5 +4409,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
