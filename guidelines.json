@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-15T02:44:12.150732+00:00",
+  "updated": "2026-12-15T04:36:35.111145+00:00",
   "articles": [
+    {
+      "id": "43187150",
+      "title": "[Guideline on high-quality diet and lifestyle for weight loss in overweight and obese adults].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Wei Sheng Yan Jiu",
+      "date": "2026 Nov",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43186484",
+      "title": "French expert consensus statement on diagnosis and management of lung disease in alpha-1 antitrypsin deficiency: 2026 update.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Respir Med Res",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43186360",
+      "title": "Recommendations of the SP2A (French paediatric society of pneumology and allergology) for the management of asthma (excluding asthma attacks) in children aged 6 to 12 years-short text.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arch Pediatr",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43186339",
+      "title": "Mise à jour technique n° 473 : Dispositifs actuels pour la prise en charge de l'hémorragie du post-partum.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Obstet Gynaecol Can",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43186338",
+      "title": "Technical Update No. 473: Contemporary Devices for the Management of Postpartum Hemorrhage.",
+      "topics": [
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Obstet Gynaecol Can",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43186068",
       "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
@@ -4235,5 +4305,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
