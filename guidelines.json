@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-16T03:40:11.774914+00:00",
+  "updated": "2026-12-16T04:42:56.184888+00:00",
   "articles": [
+    {
+      "id": "43193262",
+      "title": "Appraisal of Clinical Practice Guideline: clinical practice guideline for physical therapist management of total knee arthroplasty: revision 2026.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Physiother",
+      "date": "2026 Dec 15",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43193234",
+      "title": "[French National Council of Universities in Oncology and Radiation Oncology: Updated evaluation criteria for 2026].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Bull Cancer",
+      "date": "2026 Dec 15",
+      "types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43193198",
+      "title": "Guideline adherence for paediatric pneumonia management in Rwanda: a multicentre retrospective study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMJ Paediatr Open",
+      "date": "2026 Dec 15",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43192560",
+      "title": "[Practical problems in the management of Helicobacter pylori-infection beyond the guideline].",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Z Gastroenterol",
+      "date": "2026 Dec",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43192559",
+      "title": "[S1 Guideline of the German Society of Neurogastroenterology and Motility (DGNM): Nutritional Management of Disorders of Gut-Brain Interaction (DGBI) - A Symptom-Oriented, Evidence-Based Approach to Clinical Practice].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Z Gastroenterol",
+      "date": "2026 Dec",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
     {
       "id": "43191224",
       "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery (ESTES).",
@@ -4462,5 +4532,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
