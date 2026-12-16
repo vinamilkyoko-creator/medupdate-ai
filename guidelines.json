@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-16T09:50:44.000486+00:00",
+  "updated": "2026-12-16T10:48:15.685566+00:00",
   "articles": [
+    {
+      "id": "43194623",
+      "title": "German National Guideline for Treating Chronic Respiratory Failure with Noninvasive Ventilation.",
+      "topics": [
+        "ARDS / Ventilation"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Respiration",
+      "date": "2026 Nov 5",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43194401",
+      "title": "[Guideline for the clinical application of intravenous lipid emulsions in neonates (2027)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Er Ke Za Zhi",
+      "date": "2026 Dec 16",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43193727",
+      "title": "Real-world outcomes of children with first relapsed acute lymphoblastic leukemia treated according to the ALL-IC REL 2016 guideline in Türkiye.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ann Hematol",
+      "date": "2026 Sep 25",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43193262",
       "title": "Appraisal of Clinical Practice Guideline: clinical practice guideline for physical therapist management of total knee arthroplasty: revision 2026.",
@@ -4532,5 +4571,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
