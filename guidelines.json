@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T22:06:24.433962+00:00",
+  "updated": "2026-12-17T22:38:04.561414+00:00",
   "articles": [
+    {
+      "id": "43204140",
+      "title": "Effectiveness of a Clinical Practice Guideline for the Care of Patients With Severe Traumatic Brain Injury at Surat Thani Hospital.",
+      "topics": [
+        "Neurocritical",
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Prof Case Manag",
+      "date": "2026 Dec 15",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43203052",
       "title": "Guideline on the Clinical Use of Ultrasound-Enhancing Agents in Cardiology Applications - 2026.",
@@ -661,7 +675,8 @@
       "journal": "Nurs Crit Care",
       "date": "2027 Jan",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Comparative Study"
       ]
     },
     {
@@ -687,7 +702,8 @@
       "journal": "J Hematol Oncol",
       "date": "2026 Dec 13",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -4830,5 +4846,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
