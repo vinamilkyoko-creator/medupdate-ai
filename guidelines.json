@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-17T16:12:35.614438+00:00",
+  "updated": "2026-12-17T17:13:56.114598+00:00",
   "articles": [
+    {
+      "id": "43203052",
+      "title": "Guideline on the Clinical Use of Ultrasound-Enhancing Agents in Cardiology Applications - 2026.",
+      "topics": [
+        "POCUS"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Arq Bras Cardiol",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43202984",
+      "title": "Falling short: inadequate target attainment in guideline-based therapy of nontuberculous mycobacterial disease.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Antimicrob Agents Chemother",
+      "date": "2026 Dec 17",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43202389",
+      "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment of Dyspnea, Patient-Ventilator Interactions, Waveforms, and Alarms.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Respir Care",
+      "date": "2026 Dec 17",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43202381",
+      "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association.",
+      "topics": [
+        "Neurocritical",
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Stroke",
+      "date": "2026 Dec 17",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43202214",
+      "title": "Retrospective validation of an automated decision engine for guideline-directed medical therapy in heart failure: a post-hoc analysis of a real-world heart failure population.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Eur Heart J Digit Health",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43202013",
+      "title": "Reconciling Mechanistic Heterogeneity with Guideline Divergence in Neuropathic Pain Management: An Explanatory Narrative Review.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Pain Res",
+      "date": "2026",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43200961",
+      "title": "Guideline concordance and expert-rated potential harm of large language model responses to ovarian stimulation recommendations: a comparative study of four platforms.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Front Med (Lausanne)",
+      "date": "2026",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43200564",
       "title": "EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management.",
@@ -4736,5 +4830,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 7
 }
