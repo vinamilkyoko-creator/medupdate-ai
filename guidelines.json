@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-17T10:41:58.502727+00:00",
+  "updated": "2026-12-17T11:36:47.748345+00:00",
   "articles": [
+    {
+      "id": "43200564",
+      "title": "EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "World J Surg",
+      "date": "2026 Dec 16",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43200551",
+      "title": "Diabetic Panvascular Disease: Pathological Mechanisms, Guideline-Directed Pharmacotherapy, and Emerging Drug Targets.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Diabetes",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43199910",
+      "title": "Anticoagulation for venous thromboembolism in adults with advanced kidney disease: UK Kidney Association clinical practice guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMC Nephrol",
+      "date": "2026 Sep 25",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
     {
       "id": "43199235",
       "title": "[Expert consensus statement on gene therapy for spinal muscular atrophy (2026 edition)].",
@@ -4695,5 +4736,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
