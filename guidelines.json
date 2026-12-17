@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-17T03:38:51.762839+00:00",
+  "updated": "2026-12-17T04:43:21.826770+00:00",
   "articles": [
+    {
+      "id": "43199235",
+      "title": "[Expert consensus statement on gene therapy for spinal muscular atrophy (2026 edition)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "date": "2026 Dec 22",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43199234",
+      "title": "[Guideline for the diagnosis and treatment of calcium pyrophosphate deposition disease (2026 edition)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "date": "2026 Dec 22",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43199233",
+      "title": "[Guideline for emergency management of traumatic brain injury in severe cold and low-temperature environments (2026 edition)].",
+      "topics": [
+        "Neurocritical",
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "date": "2026 Dec 22",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43199219",
+      "title": "[Interpretation of the 2026 CHEST guideline for adult bronchiectasis and implications for clinical practice in China].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "date": "2026 Dec 15",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43199205",
+      "title": "[2026 Chinese guideline for the diagnosis and treatment of gout].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Nei Ke Za Zhi",
+      "date": "2026 Dec 1",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43199204",
+      "title": "[Chinese expert guideline for the diagnosis and treatment of antineutrophil cytoplasmic antibody-associated vasculitis (2026)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Nei Ke Za Zhi",
+      "date": "2026 Dec 1",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43199006",
+      "title": "Correspondence on the ERS/EULAR 2025 CTD-ILD Guideline: queries from an Indian perspective.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ann Rheum Dis",
+      "date": "2026 Dec",
+      "types": [
+        "Letter"
+      ]
+    },
     {
       "id": "43197210",
       "title": "Multisociety Guideline Requires Availability of New Enhanced Radiation Protection Devices in Interventional Fluoroscopy Facilities to Improve Occupational Protection.",
@@ -1752,7 +1850,7 @@
       ],
       "priority": "Cấp cứu – Hồi sức",
       "journal": "An Pediatr (Engl Ed)",
-      "date": "2026 Dec 4",
+      "date": "2026 Dec",
       "types": [
         "Journal Article"
       ]
@@ -4597,5 +4695,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 7
 }
