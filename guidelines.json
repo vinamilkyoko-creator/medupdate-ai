@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-17T00:00:27.368102+00:00",
+  "updated": "2026-12-17T00:54:16.288079+00:00",
   "articles": [
+    {
+      "id": "43197210",
+      "title": "Multisociety Guideline Requires Availability of New Enhanced Radiation Protection Devices in Interventional Fluoroscopy Facilities to Improve Occupational Protection.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "AJR Am J Roentgenol",
+      "date": "2026 Dec 16",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43197149",
+      "title": "Delphi Consensus Statement: Management of Common Invasive Fungal Infections in Adult Solid Organ Transplant Recipients in India.",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Mycopathologia",
+      "date": "2026 Dec 16",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43194623",
       "title": "German National Guideline for Treating Chronic Respiratory Failure with Noninvasive Ventilation.",
@@ -831,9 +857,8 @@
       "journal": "Aust N Z J Obstet Gynaecol",
       "date": "2026 Dec",
       "types": [
-        "Journal Article",
         "Consensus Statement",
-        "Review"
+        "Journal Article"
       ]
     },
     {
@@ -1264,7 +1289,8 @@
       "date": "2026 Sep 18",
       "types": [
         "Journal Article",
-        "Multicenter Study"
+        "Multicenter Study",
+        "Observational Study"
       ]
     },
     {
@@ -4571,5 +4597,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
