@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:14:58.524423+00:00",
+  "updated": "2026-12-17T22:06:20.981447+00:00",
   "articles": [
     {
       "id": "43193262",
@@ -1710,13 +1710,6 @@
       "date": "2026"
     },
     {
-      "id": "43201950",
-      "title": "Biomimetic Platelets Derived From the Nanoscale Carboxylated Graphene Oxide Skeleton Enhanced Platelet-Mediated Hemostasis in Hemorrhagic Mice.",
-      "priority": "Thông thường",
-      "journal": "Bioinorg Chem Appl",
-      "date": "2026"
-    },
-    {
       "id": "43201921",
       "title": "Pseudomonas aeruginosa endophthalmitis secondary to pulmonary infection: A case report.",
       "priority": "Thông thường",
@@ -2429,6 +2422,13 @@
       "priority": "Thông thường",
       "journal": "Vet Radiol Ultrasound",
       "date": "2027 Jan"
+    },
+    {
+      "id": "20301438",
+      "title": "Pompe Disease.",
+      "priority": "Thông thường",
+      "journal": "",
+      "date": "1993"
     }
   ]
 }
