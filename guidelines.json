@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-18T16:10:52.003017+00:00",
+  "updated": "2026-12-18T17:08:32.814751+00:00",
   "articles": [
+    {
+      "id": "43209828",
+      "title": "Predicting high nodal burden in patients with early breast cancer meeting ASCO guideline criteria for omission of sentinel lymph node biopsy: nationwide real-world cohort study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BJS Open",
+      "date": "2026 Nov 3",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43209135",
+      "title": "Evidence-based in name alone? The National Health and Medical Research Council's approval of the Australian attention-deficit/hyperactivity disorder guideline fell well short of its own published standards.",
+      "topics": [
+        "ARDS / Ventilation"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Aust N Z J Psychiatry",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43209006",
+      "title": "British Association of Dermatologists and British Society for Rheumatology living guideline for managing people with Behçets 2026.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Br J Dermatol",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43208847",
+      "title": "Preanalytical Practices in Blood Gas Testing: A Survey of Guideline Compliance and Confidence in Hemoglobin Measurements for Clinical Decision-Making.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Appl Lab Med",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43208622",
       "title": "Arabic Translation and Multinational Expert Review of the Global Consensus Statement on Simulation-Based Practice in Healthcare.",
@@ -11,7 +63,8 @@
       "journal": "Saudi Med J",
       "date": "2026 Dec",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Consensus Statement"
       ]
     },
     {
@@ -422,7 +475,8 @@
       "journal": "Respiration",
       "date": "2026 Nov 5",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -506,7 +560,8 @@
       "journal": "BMJ Paediatr Open",
       "date": "2026 Dec 15",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study"
       ]
     },
     {
@@ -5017,5 +5072,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
