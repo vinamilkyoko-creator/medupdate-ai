@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-18T23:04:42.644666+00:00",
+  "updated": "2026-12-18T23:29:55.727308+00:00",
   "articles": [
+    {
+      "id": "43210651",
+      "title": "Diagnosis and management of acute coronary syndromes in Africa: An expert consensus statement.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Cardiovasc J Afr",
+      "date": "2026 Nov 20",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43209828",
       "title": "Predicting high nodal burden in patients with early breast cancer meeting ASCO guideline criteria for omission of sentinel lymph node biopsy: nationwide real-world cohort study.",
@@ -473,6 +486,20 @@
         "ARDS / Ventilation"
       ],
       "priority": "Cấp cứu – Hồi sức",
+      "journal": "Respiration",
+      "date": "2026 Nov 5",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43194622",
+      "title": "Management of Adult Bronchiectasis: Consensus-Based Guidelines of the German Respiratory Society.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
       "journal": "Respiration",
       "date": "2026 Nov 5",
       "types": [
@@ -5076,5 +5103,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
