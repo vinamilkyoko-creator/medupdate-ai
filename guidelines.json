@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:42:16.770304+00:00",
+  "updated": "2026-12-18T11:37:10.054654+00:00",
   "articles": [
     {
       "id": "43208622",
@@ -10,6 +10,19 @@
       "priority": "Khác",
       "journal": "Saudi Med J",
       "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43207327",
+      "title": "A system-theoretic process analysis on gastroenterology-guided sedation in endoscopy suites: Exploring a novel hazard analysis method to gain insights into introducing the PG09(G) guideline on procedural sedation into clinical practice.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Anaesth Intensive Care",
+      "date": "2026 Dec 17",
       "types": [
         "Journal Article"
       ]
@@ -5004,5 +5017,5 @@
       ]
     }
   ],
-  "new_count": 3
+  "new_count": 1
 }
