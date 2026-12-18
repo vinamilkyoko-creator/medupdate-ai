@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:35:15.639171+00:00",
+  "updated": "2026-12-18T23:04:38.909479+00:00",
   "articles": [
     {
       "id": "43206047",
@@ -1085,13 +1085,6 @@
       "priority": "Quan trọng",
       "journal": "Saudi Med J",
       "date": "2026 Dec"
-    },
-    {
-      "id": "43195814",
-      "title": "Intravenous Lidocaine Infusion Vs. Ultrasound-Guided Transversus Abdominis Plane Block for Postoperative Analgesia in Laparoscopic Total Hysterectomy: A Randomized, Double-Blind, Double-Dummy Non-Inferiority Trial.",
-      "priority": "Quan trọng",
-      "journal": "Drug Des Devel Ther",
-      "date": "2026"
     },
     {
       "id": "43195527",
@@ -2758,6 +2751,13 @@
       "priority": "Thông thường",
       "journal": "Gut Microbes",
       "date": "2026 Dec 31"
+    },
+    {
+      "id": "43195814",
+      "title": "Intravenous Lidocaine Infusion Vs. Ultrasound-Guided Transversus Abdominis Plane Block for Postoperative Analgesia in Laparoscopic Total Hysterectomy: A Randomized, Double-Blind, Double-Dummy Non-Inferiority Trial.",
+      "priority": "Thông thường",
+      "journal": "Drug Des Devel Ther",
+      "date": "2026"
     }
   ]
 }

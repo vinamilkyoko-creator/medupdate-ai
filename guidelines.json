@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:35:18.790311+00:00",
+  "updated": "2026-12-18T23:04:42.644666+00:00",
   "articles": [
     {
       "id": "43209828",
@@ -334,6 +334,7 @@
       "date": "2026 Sep 25",
       "types": [
         "Journal Article",
+        "Practice Guideline",
         "Review"
       ]
     },
@@ -2229,7 +2230,10 @@
       "journal": "An Pediatr (Engl Ed)",
       "date": "2026 Dec",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Consensus Statement",
+        "Practice Guideline",
+        "Review"
       ]
     },
     {
