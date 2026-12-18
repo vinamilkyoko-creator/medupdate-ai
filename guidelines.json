@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-18T09:44:56.533008+00:00",
+  "updated": "2026-12-18T10:42:16.770304+00:00",
   "articles": [
+    {
+      "id": "43208622",
+      "title": "Arabic Translation and Multinational Expert Review of the Global Consensus Statement on Simulation-Based Practice in Healthcare.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Saudi Med J",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43207223",
+      "title": "Evaluation and treatment of necrotising enterocolitis in infants with CHD: a paediatric acute care cardiology collaborative clinical practice guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Cardiol Young",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43207182",
+      "title": "Prelisting Anesthesia Evaluation in Liver Transplantation: Multidisciplinary by Guideline, Variable by Center.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Transplantation",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43206177",
       "title": "Response to Commentary on \"Testicular torsion management among Turkish urologists: Practice variation, case volume, and guideline adherence\".",
@@ -241,8 +281,9 @@
       "journal": "Zhonghua Yi Xue Za Zhi",
       "date": "2026 Dec 22",
       "types": [
-        "English Abstract",
-        "Journal Article"
+        "Consensus Statement",
+        "Journal Article",
+        "English Abstract"
       ]
     },
     {
@@ -255,8 +296,9 @@
       "journal": "Zhonghua Yi Xue Za Zhi",
       "date": "2026 Dec 22",
       "types": [
+        "Journal Article",
         "English Abstract",
-        "Journal Article"
+        "Practice Guideline"
       ]
     },
     {
@@ -312,8 +354,9 @@
       "journal": "Zhonghua Nei Ke Za Zhi",
       "date": "2026 Dec 1",
       "types": [
+        "Journal Article",
         "English Abstract",
-        "Journal Article"
+        "Practice Guideline"
       ]
     },
     {
@@ -4961,5 +5004,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
