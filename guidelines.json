@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-18T03:43:32.338592+00:00",
+  "updated": "2026-12-18T04:45:07.982650+00:00",
   "articles": [
+    {
+      "id": "43206177",
+      "title": "Response to Commentary on \"Testicular torsion management among Turkish urologists: Practice variation, case volume, and guideline adherence\".",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Pediatr Urol",
+      "date": "2026 Dec 3",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43206047",
+      "title": "Authors' Perspective on the International Society for Heart and Lung Transplantation Consensus Statement on Recommendations for Processing Explanted Native and Allograft Hearts.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Heart Lung Transplant",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43206014",
+      "title": "Tranexamic Acid Timing in Major Trauma: Between Hypothesis Generation and Guideline Revision.",
+      "topics": [
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Ann Emerg Med",
+      "date": "2027 Jan",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43205787",
+      "title": "Expert opinion-based recommendations promoted by GTIPO-SEDAR to optimize the therapeutic management of severe nosocomial peritonitis caused by multidrug-resistant Gram-negative bacteria.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Rev Esp Anestesiol Reanim (Engl Ed)",
+      "date": "2026 Dec 17",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43205441",
+      "title": "British Association of Dermatologists and British Society for Rheumatology living guideline for managing people with Behçets 2026.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Rheumatology (Oxford)",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43204969",
+      "title": "Managing menopause in the context of liver health: An expert consensus statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Maturitas",
+      "date": "2026 Dec 1",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43204140",
       "title": "Effectiveness of a Clinical Practice Guideline for the Care of Patients With Severe Traumatic Brain Injury at Surat Thani Hospital.",
@@ -271,7 +352,8 @@
       "journal": "Mycopathologia",
       "date": "2026 Dec 16",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Consensus Statement"
       ]
     },
     {
@@ -310,7 +392,23 @@
       "journal": "Ann Hematol",
       "date": "2026 Sep 25",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study"
+      ]
+    },
+    {
+      "id": "43193329",
+      "title": "[Surgical operation guidelines for high-conformity prostheses based on patient-specific instrumentation].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhongguo Xiu Fu Chong Jian Wai Ke Za Zhi",
+      "date": "2026 Dec 15",
+      "types": [
+        "Journal Article",
+        "English Abstract",
+        "Practice Guideline"
       ]
     },
     {
@@ -379,8 +477,9 @@
       "journal": "Z Gastroenterol",
       "date": "2026 Dec",
       "types": [
-        "English Abstract",
-        "Journal Article"
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
       ]
     },
     {
@@ -420,6 +519,7 @@
       "date": "2026 Dec 14",
       "types": [
         "Journal Article",
+        "Practice Guideline",
         "Review"
       ]
     },
@@ -864,6 +964,20 @@
       "types": [
         "Journal Article",
         "Review"
+      ]
+    },
+    {
+      "id": "43173017",
+      "title": "REVISITING THE IMPORTANCE OF HOST VOUCHERING FOR EVOLUTIONARY, ECOLOGICAL, AND EPIDEMIOLOGICAL STUDIES OF ANIMAL PARASITES.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Parasitol",
+      "date": "2026 Sep 25",
+      "types": [
+        "Guideline",
+        "Journal Article"
       ]
     },
     {
@@ -1355,9 +1469,10 @@
       "journal": "Med Pr",
       "date": "2026 Dec 15",
       "types": [
+        "Journal Article",
+        "Review",
         "English Abstract",
-        "Guideline",
-        "Journal Article"
+        "Guideline"
       ]
     },
     {
@@ -1493,7 +1608,7 @@
       ],
       "priority": "Khác",
       "journal": "J Heart Lung Transplant",
-      "date": "2026 Nov 4",
+      "date": "2027 Jan",
       "types": [
         "Journal Article",
         "Practice Guideline"
@@ -1644,7 +1759,7 @@
       ],
       "priority": "Khác",
       "journal": "Reumatol Clin (Engl Ed)",
-      "date": "2026 Dec 7",
+      "date": "2026 Dec",
       "types": [
         "Journal Article",
         "Practice Guideline"
@@ -4846,5 +4961,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 8
 }
