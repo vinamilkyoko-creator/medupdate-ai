@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-19T03:38:47.357304+00:00",
+  "updated": "2026-12-19T04:38:47.854542+00:00",
   "articles": [
+    {
+      "id": "43212213",
+      "title": "Commentary to \"Testicular torsion management among Turkish urologists: Practice variation, case volume, and guideline adherence\".",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Pediatr Urol",
+      "date": "2026 Dec 3",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43212185",
+      "title": "From Incidence to Consequence: What the 2026 STS Postoperative Atrial Fibrillation Guideline Asks of the Perioperative Team.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Cardiothorac Vasc Anesth",
+      "date": "2026 Nov 26",
+      "types": [
+        "Editorial"
+      ]
+    },
+    {
+      "id": "43212155",
+      "title": "Getting the Timing Right: Age, Life Expectancy, and Risk in Prostate Cancer Screening.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur Urol Focus",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43211465",
+      "title": "Cost analysis of real-world practice patterns following the 2015 American Thyroid Association clinical practice guideline update for treatment of low-risk differentiated thyroid cancer.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Am J Surg",
+      "date": "2026 Dec 12",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43211428",
+      "title": "Birthing centre size and service configuration across Europe: A multinational survey of EBCOG member countries.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Obstet Gynecol Reprod Biol",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43210651",
       "title": "Diagnosis and management of acute coronary syndromes in Africa: An expert consensus statement.",
@@ -392,8 +459,9 @@
       "journal": "Zhonghua Yi Xue Za Zhi",
       "date": "2026 Dec 22",
       "types": [
+        "Journal Article",
         "English Abstract",
-        "Journal Article"
+        "Practice Guideline"
       ]
     },
     {
@@ -974,7 +1042,7 @@
     },
     {
       "id": "43180028",
-      "title": "The ICH S7A(R1) strategic blueprint: A vision for the modernization, development and implementation of the future ICH safety pharmacology guideline.",
+      "title": "The ICH S7A(R1) Strategic Blueprint: A vision for the modernization, development and implementation of the future ICH safety pharmacology guideline.",
       "topics": [
         "Other / Khác"
       ],
@@ -5103,5 +5171,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
