@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-19T10:09:34.910627+00:00",
+  "updated": "2026-12-19T11:00:00.019562+00:00",
   "articles": [
+    {
+      "id": "43213304",
+      "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Eur Heart J Cardiovasc Pharmacother",
+      "date": "2026 Dec 17",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43212213",
       "title": "Commentary to \"Testicular torsion management among Turkish urologists: Practice variation, case volume, and guideline adherence\".",
@@ -1818,6 +1831,7 @@
       "date": "2027 Jan",
       "types": [
         "Journal Article",
+        "Consensus Statement",
         "Practice Guideline"
       ]
     },
@@ -1969,7 +1983,8 @@
       "date": "2026 Dec",
       "types": [
         "Journal Article",
-        "Practice Guideline"
+        "Practice Guideline",
+        "Consensus Statement"
       ]
     },
     {
@@ -5171,5 +5186,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
