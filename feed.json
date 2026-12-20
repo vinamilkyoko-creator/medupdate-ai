@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:33:49.104483+00:00",
+  "updated": "2026-12-20T06:05:12.078057+00:00",
   "articles": [
     {
       "id": "43212155",
@@ -16,8 +16,22 @@
       "date": "2026 Dec 14"
     },
     {
+      "id": "43211185",
+      "title": "Health Care Professionals' Experiences of Using AI Scribes: Systematic Review of Qualitative Research.",
+      "priority": "Quan trọng",
+      "journal": "J Med Internet Res",
+      "date": "2026 Dec 18"
+    },
+    {
       "id": "43210621",
       "title": "Comparison of the efficacy and safety of remimazolam and propofol for gastrointestinal endoscopy in adult patients: A meta-analysis of randomized controlled trials.",
+      "priority": "Quan trọng",
+      "journal": "Medicine (Baltimore)",
+      "date": "2026 Dec 18"
+    },
+    {
+      "id": "43210619",
+      "title": "Adjuvant therapy with Jiedu Yiqi Huoxue decoction in sepsis: A systematic review and meta-analysis.",
       "priority": "Quan trọng",
       "journal": "Medicine (Baltimore)",
       "date": "2026 Dec 18"
@@ -28,6 +42,13 @@
       "priority": "Quan trọng",
       "journal": "Medicine (Baltimore)",
       "date": "2026 Dec 18"
+    },
+    {
+      "id": "43210518",
+      "title": "The Effect of Ratio-Flex Versus Pre-Fixed Critical Care Pharmacist Staffing Approaches on Patient, Clinician, and Institution Outcomes: Rationale, Study Design, and Methods for a Multiarm, Cluster-Randomized, Pragmatic, Cross-Over Trial.",
+      "priority": "Quan trọng",
+      "journal": "Crit Care Explor",
+      "date": "2026 Dec 1"
     },
     {
       "id": "43212628",
@@ -105,6 +126,13 @@
       "priority": "Quan trọng",
       "journal": "Target Oncol",
       "date": "2026 Dec 19"
+    },
+    {
+      "id": "43212235",
+      "title": "Effects of a Turning-Focused Rehabilitation Program on Prefrontal Cortex Activity During a Walking and Turning Task in People With Parkinson's Disease: An Exploratory Analysis.",
+      "priority": "Quan trọng",
+      "journal": "Eur J Neurosci",
+      "date": "2026 Dec"
     },
     {
       "id": "43211108",
@@ -1276,6 +1304,13 @@
       "date": "2026 Dec 18"
     },
     {
+      "id": "43212039",
+      "title": "Association of provider treatment recommendations with caregiver use of oral rehydration salts to treat childhood diarrhoea in India and Nigeria.",
+      "priority": "Thông thường",
+      "journal": "BMJ Glob Health",
+      "date": "2026 Dec 18"
+    },
+    {
       "id": "43212032",
       "title": "Radiographic Acromial Morphology Predicts Full-Thickness Rotator Cuff Tears: Development of an Integrated Morphometric Risk Stratification System.",
       "priority": "Thông thường",
@@ -1633,13 +1668,6 @@
       "date": "2026 Dec 18"
     },
     {
-      "id": "43211185",
-      "title": "Health Care Professionals' Experiences of Using AI Scribes: Systematic Review of Qualitative Research.",
-      "priority": "Thông thường",
-      "journal": "J Med Internet Res",
-      "date": "2026 Dec 18"
-    },
-    {
       "id": "43211153",
       "title": "Association of Primary Care Utilization and Lung Cancer Screening Eligibility With an Emergency Department Diagnosis of Lung Cancer Within an Integrated Health System.",
       "priority": "Thông thường",
@@ -1906,13 +1934,6 @@
       "date": "2026 Dec 18"
     },
     {
-      "id": "43210619",
-      "title": "Adjuvant therapy with Jiedu Yiqi Huoxue decoction in sepsis: A systematic review and meta-analysis.",
-      "priority": "Thông thường",
-      "journal": "Medicine (Baltimore)",
-      "date": "2026 Dec 18"
-    },
-    {
       "id": "43210610",
       "title": "Influence factors of renal recovery after acute kidney injury in patients with Stanford type A aortic dissection: A retrospective cohort study.",
       "priority": "Thông thường",
@@ -2023,13 +2044,6 @@
       "priority": "Thông thường",
       "journal": "Disaster Med Public Health Prep",
       "date": "2026 Dec 18"
-    },
-    {
-      "id": "43210518",
-      "title": "The Effect of Ratio-Flex Versus Pre-Fixed Critical Care Pharmacist Staffing Approaches on Patient, Clinician, and Institution Outcomes: Rationale, Study Design, and Methods for a Multiarm, Cluster-Randomized, Pragmatic, Cross-Over Trial.",
-      "priority": "Thông thường",
-      "journal": "Crit Care Explor",
-      "date": "2026 Dec 1"
     },
     {
       "id": "43210406",
@@ -2148,13 +2162,6 @@
       "title": "Natural Products for Pathogen Disarmament: Antivirulence Compounds from Streptomyces.",
       "priority": "Thông thường",
       "journal": "J Appl Microbiol",
-      "date": "2026 Dec 18"
-    },
-    {
-      "id": "43210089",
-      "title": "Impact of Hematocrit on Tacrolimus Exposure Interpretation in Lung Transplantation: A Case Suggesting Masked Overexposure Grand Round/A Case Study.",
-      "priority": "Thông thường",
-      "journal": "Ther Drug Monit",
       "date": "2026 Dec 18"
     },
     {
