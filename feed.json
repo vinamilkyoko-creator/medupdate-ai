@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:23:17.424584+00:00",
+  "updated": "2026-12-20T17:27:44.631257+00:00",
   "articles": [
     {
       "id": "43212155",
@@ -21,6 +21,27 @@
       "priority": "Quan trọng",
       "journal": "Sports Med Open",
       "date": "2026 Dec 19"
+    },
+    {
+      "id": "43217613",
+      "title": "Diagnostic Accuracy of Fecal Calprotectin for the Detection of Pouchitis after Ileal Pouch-Anal Anastomosis: A Systematic Review of Diagnostic Accuracy Studies.",
+      "priority": "Quan trọng",
+      "journal": "J Gastrointestin Liver Dis",
+      "date": "2026 Dec 18"
+    },
+    {
+      "id": "43217612",
+      "title": "N-Acetylcysteine in Non-acetaminophen-induced Acute Liver Failure: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+      "priority": "Quan trọng",
+      "journal": "J Gastrointestin Liver Dis",
+      "date": "2026 Dec 18"
+    },
+    {
+      "id": "43217611",
+      "title": "Tailored Culture / PCR-Guided Therapy vs Concomitant Quadruple for H. pylori: An Updated Bayesian Systematic Review and Meta-Analysis.",
+      "priority": "Quan trọng",
+      "journal": "J Gastrointestin Liver Dis",
+      "date": "2026 Dec 18"
     },
     {
       "id": "43217058",
@@ -709,13 +730,6 @@
       "date": "2026 Dec"
     },
     {
-      "id": "43209363",
-      "title": "The Level of Emotional Labor Among Nurses: A Systematic Review and Meta-Analysis.",
-      "priority": "Quan trọng",
-      "journal": "J Nurs Manag",
-      "date": "2026"
-    },
-    {
       "id": "43209274",
       "title": "Manipulation and mobilisation for people with neck pain compared with sham and no intervention.",
       "priority": "Quan trọng",
@@ -735,20 +749,6 @@
       "priority": "Quan trọng",
       "journal": "Cochrane Database Syst Rev",
       "date": "2026 Dec 18"
-    },
-    {
-      "id": "43209066",
-      "title": "Investigating the Association of Positive End-expiratory Pressure (PEEP) with Postoperative Bleeding in Emergency Off-pump Coronary Artery Bypass Grafting (CABG): A Randomized Controlled Trial.",
-      "priority": "Quan trọng",
-      "journal": "Curr Cardiol Rev",
-      "date": "2026"
-    },
-    {
-      "id": "43209060",
-      "title": "Meta-analysis of the Diagnostic Accuracy of SVEAT, HEART, and TIMI Scores in Predicting Major Adverse Cardiac Events.",
-      "priority": "Quan trọng",
-      "journal": "Curr Cardiol Rev",
-      "date": "2026"
     },
     {
       "id": "43209051",
@@ -1400,6 +1400,27 @@
       "priority": "Quan trọng",
       "journal": "Blood Cancer J",
       "date": "2026 Sep 29"
+    },
+    {
+      "id": "43217698",
+      "title": "Clinical Risk Score for Predicting Adverse Outcomes in Patients Hospitalized with Puumala Virus Infection, Austria, 2003-2024.",
+      "priority": "Thông thường",
+      "journal": "Emerg Infect Dis",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43217682",
+      "title": "Spinal cord injury primes tertiary dentinogenesis via circulating Activin A in mice.",
+      "priority": "Thông thường",
+      "journal": "J Bone Miner Res",
+      "date": "2026 Dec 19"
+    },
+    {
+      "id": "43217670",
+      "title": "Development and Assessment of Diagnostic Accuracy of a Telemedicine-Based Delirium Assessment Tool (The TELE-CAM).",
+      "priority": "Thông thường",
+      "journal": "J Am Geriatr Soc",
+      "date": "2026 Dec 20"
     },
     {
       "id": "43217566",
@@ -2120,27 +2141,6 @@
       "title": "Child-friendly monitoring: innovations in intestinal ultrasound for pediatric inflammatory bowel disease.",
       "priority": "Thông thường",
       "journal": "Expert Rev Gastroenterol Hepatol",
-      "date": "2026 Dec 19"
-    },
-    {
-      "id": "43215966",
-      "title": "Perceived posttraumatic growth predicts psychological functioning following subsequent adversity in college students.",
-      "priority": "Thông thường",
-      "journal": "Anxiety Stress Coping",
-      "date": "2026 Dec 19"
-    },
-    {
-      "id": "43215930",
-      "title": "Intrathecal Fentanyl During Exercise: A Crucial Clue to the Exercise Hyperpnea Ultrasecret?",
-      "priority": "Thông thường",
-      "journal": "J Appl Physiol (1985)",
-      "date": "2026 Dec 19"
-    },
-    {
-      "id": "43215811",
-      "title": "Solar Regulating and Ultra-High Thermal Insulating Composite Film for Thermochromic Smart Windows.",
-      "priority": "Thông thường",
-      "journal": "Small",
       "date": "2026 Dec 19"
     },
     {
