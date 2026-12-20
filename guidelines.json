@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-20T06:05:15.865175+00:00",
+  "updated": "2026-12-20T06:51:21.515522+00:00",
   "articles": [
+    {
+      "id": "43216298",
+      "title": "The JRS guideline for the management of pulmonary hypertension with lung disease 2025.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Respir Investig",
+      "date": "2026 Dec 19",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43216220",
+      "title": "Generative Artificial Intelligence in Clinical Practice Guideline Appraisal: Large Language Model Performance Versus Human AGREE II Ratings.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Evid Based Med",
+      "date": "2026 Dec 18",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43214642",
+      "title": "Minimum Reporting Guideline for NanoSIMS Research.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "ACS Meas Sci Au",
+      "date": "2026 Dec 16",
+      "types": [
+        "Editorial"
+      ]
+    },
+    {
+      "id": "43214381",
+      "title": "Actionable guidance for the secondary use of real-world hospital data with a focus on health technology assessment: a Delphi consensus statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "EClinicalMedicine",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43214069",
+      "title": "Geographical Variation in Prescribing of UK Guideline-Recommended Pharmacological Therapies for Alcohol Relapse Prevention by Specialist Alcohol Treatment Services in England. A Retrospective Cohort Study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Subst Use",
+      "date": "2026 Jan-Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43213304",
       "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis.",
@@ -5187,5 +5253,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
