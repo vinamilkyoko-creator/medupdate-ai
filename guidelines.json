@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-20T10:34:59.953904+00:00",
+  "updated": "2026-12-20T11:01:25.627364+00:00",
   "articles": [
+    {
+      "id": "43217449",
+      "title": "World Allergy Organization (WAO) Diagnosis and Rationale for Action against Cow's Milk Allergy (DRACMA) guideline update - VI - clinical manifestations of cow's milk allergy.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "World Allergy Organ J",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43217414",
+      "title": "Rapid inpatient guideline-directed medical therapy implementation for heart failure with reduced ejection fraction in a public safety-net hospital (RGDMT-HF study).",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Am Heart J Plus",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43217359",
+      "title": "Evidence-Based Guideline on Blood Donor Recruitment in Sub-Saharan Africa.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Clin Public Health Guidel",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43217260",
+      "title": "A guideline-adherent hierarchical multi-agent system for precision management of coronary artery disease: A retrospective proof-of-concept evaluation.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Digit Health",
+      "date": "2026 Jan-Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43217086",
+      "title": "Guideline concordance and safety assessment of generative AI in palliative care.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Digit Health",
+      "date": "2026 Jan-Dec",
+      "types": [
+        "Letter"
+      ]
+    },
     {
       "id": "43216298",
       "title": "The JRS guideline for the management of pulmonary hypertension with lung disease 2025.",
@@ -5253,5 +5318,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
