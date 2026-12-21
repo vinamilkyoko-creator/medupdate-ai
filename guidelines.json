@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-21T22:38:38.668095+00:00",
+  "updated": "2026-12-21T23:33:45.978994+00:00",
   "articles": [
+    {
+      "id": "43222537",
+      "title": "Adherence Gap: Most Guideline-Eligible Patients Do Not Receive Barrett's Esophagus Screening.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Clin Transl Gastroenterol",
+      "date": "2026 Dec 21",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43221822",
       "title": "Beyond Guideline Concordance: Six Conditions for Decisional Validity in Psychiatry.",
@@ -260,6 +273,21 @@
       "date": "2026 Dec 17",
       "types": [
         "Journal Article"
+      ]
+    },
+    {
+      "id": "43212639",
+      "title": "2025 Recommendations of the Brazilian society of Rheumatology for the non-pharmacological treatment of knee osteoarthritis.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Adv Rheumatol",
+      "date": "2026 Sep 25",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
       ]
     },
     {
@@ -5451,5 +5479,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
