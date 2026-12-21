@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-21T16:45:48.045981+00:00",
+  "updated": "2026-12-21T17:40:12.636953+00:00",
   "articles": [
+    {
+      "id": "43221822",
+      "title": "Beyond Guideline Concordance: Six Conditions for Decisional Validity in Psychiatry.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Eval Clin Pract",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43220033",
+      "title": "Reply: Visually directed hysteroscopic biopsy in the evaluation of abnormal uterine bleeding and postmenopausal bleeding: a Joint Society Practice Guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Facts Views Vis Obgyn",
+      "date": "2026 Dec 21",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43219704",
       "title": "Impact of a Clinical Guideline on the Misdiagnosis and Overtreatment of Asymptomatic Bacteriuria in Pregnant Emergency Department Patients: A Retrospective Observational Study.",
@@ -712,6 +738,21 @@
       "types": [
         "English Abstract",
         "Journal Article"
+      ]
+    },
+    {
+      "id": "43199208",
+      "title": "[Management standards and quality control index for the clinical application of ablation techniques in the treatment of liver cancer (2026 edition)].",
+      "topics": [
+        "ARDS / Ventilation"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Zhonghua Nei Ke Za Zhi",
+      "date": "2026 Dec 1",
+      "types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -5409,5 +5450,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
