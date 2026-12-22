@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-22T09:49:22.472382+00:00",
+  "updated": "2026-12-22T10:46:44.218523+00:00",
   "articles": [
+    {
+      "id": "43225796",
+      "title": "Consensus statement/guidelines for management of adults with congenital heart disease in India and other low-resource settings.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ann Pediatr Cardiol",
+      "date": "2026 Nov-Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43223604",
       "title": "Canadian guidelines for post-COVID-19 condition: primary prevention.",
@@ -5508,5 +5521,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
