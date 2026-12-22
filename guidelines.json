@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-22T03:48:10.682044+00:00",
+  "updated": "2026-12-22T04:49:47.337461+00:00",
   "articles": [
+    {
+      "id": "43223604",
+      "title": "Canadian guidelines for post-COVID-19 condition: primary prevention.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "CMAJ",
+      "date": "2026 Dec 20",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43222562",
+      "title": "The first Slovenian guidelines for managing moderate-to-severe plaque psoriasis in adult patients.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Acta Dermatovenerol Alp Pannonica Adriat",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43222537",
       "title": "Adherence Gap: Most Guideline-Eligible Patients Do Not Receive Barrett's Esophagus Screening.",
@@ -102,7 +130,8 @@
       "journal": "BMC Pediatr",
       "date": "2026 Sep 30",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Case Reports"
       ]
     },
     {
@@ -5479,5 +5508,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
