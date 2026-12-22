@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-22T15:45:51.269258+00:00",
+  "updated": "2026-12-22T16:47:24.443853+00:00",
   "articles": [
+    {
+      "id": "43226380",
+      "title": "Gold Standard Science (Executive Order 14303) and Interventional Pain Management: A Comprehensive Review with Directions for Guideline Development and Advocacy.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Pain Physician",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43226041",
+      "title": "Anticoagulation in the paediatric acute care cardiology setting: a paediatric acute care cardiology collaborative clinical practice guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Cardiol Young",
+      "date": "2026 Dec 22",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
     {
       "id": "43225796",
       "title": "Consensus statement/guidelines for management of adults with congenital heart disease in India and other low-resource settings.",
@@ -5521,5 +5549,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
