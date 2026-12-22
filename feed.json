@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-21T23:33:42.413471+00:00",
+  "updated": "2026-12-22T00:05:21.597297+00:00",
   "articles": [
-    {
-      "id": "43212639",
-      "title": "2025 Recommendations of the Brazilian society of Rheumatology for the non-pharmacological treatment of knee osteoarthritis.",
-      "priority": "Cao",
-      "journal": "Adv Rheumatol",
-      "date": "2026 Sep 25"
-    },
     {
       "id": "43219167",
       "title": "Global Evidence on Health Care Professionals' Knowledge, Attitudes, and Practices Regarding Antibiotic Use and Antimicrobial Resistance: An Umbrella Review.",
@@ -597,167 +590,6 @@
       "date": "2026"
     },
     {
-      "id": "43213322",
-      "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
-      "priority": "Quan trọng",
-      "journal": "Endocrinol Diabetes Metab",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43212731",
-      "title": "Awake Interscalene Block Associated With Altered Perioperative Biomarker Responses and Lower Wound-Related Symptom Burden After Open Rotator Cuff Repair.",
-      "priority": "Quan trọng",
-      "journal": "Med Sci Monit",
-      "date": "2026 Dec 19"
-    },
-    {
-      "id": "43212630",
-      "title": "Antisynthetase syndrome during pregnancy: a case of intrauterine fetal demise, successful subsequent pregnancy, and systematic review of maternal-fetal outcomes.",
-      "priority": "Quan trọng",
-      "journal": "J Med Case Rep",
-      "date": "2026 Sep 30"
-    },
-    {
-      "id": "43212628",
-      "title": "Mediterranean diet and exercise in the prevention and management of sarcopenic obesity: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "BMC Nutr",
-      "date": "2026 Sep 29"
-    },
-    {
-      "id": "43212593",
-      "title": "Effects of different types of exercise in patients with stroke: a network meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Sports Sci Med Rehabil",
-      "date": "2026 Oct 20"
-    },
-    {
-      "id": "43212549",
-      "title": "Barriers and facilitators of oral, breast, and cervical cancer screening in India: a systematic review.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Sep 14"
-    },
-    {
-      "id": "43212538",
-      "title": "Healthcare experiences of LGBTQ+ young people: a qualitative evidence synthesis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Sep 30"
-    },
-    {
-      "id": "43212532",
-      "title": "Effects of Tabata training on physical fitness and mental health-related outcomes in children and adolescents: a systematic review and multilevel meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Aug 22"
-    },
-    {
-      "id": "43212522",
-      "title": "Clean cooking and cook stove interventions in Africa: a scoping review of exposure contrasts and future steps.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Sep 11"
-    },
-    {
-      "id": "43212517",
-      "title": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial.",
-      "priority": "Quan trọng",
-      "journal": "BMC Oral Health",
-      "date": "2026 Dec 14"
-    },
-    {
-      "id": "43212508",
-      "title": "Summer has a price tag: parents' perceptions of summer holidays and free programming reveal benefits that reach beyond children.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Sep 30"
-    },
-    {
-      "id": "43212506",
-      "title": "Evaluation of the effects of education with Jigsaw Technique on diabetic foot risk assessment knowledge and self-efficacy among nursing students: a randomised controlled trial.",
-      "priority": "Quan trọng",
-      "journal": "BMC Med Educ",
-      "date": "2026 Sep 30"
-    },
-    {
-      "id": "43212505",
-      "title": "Physical exercise dose and bullying perpetration among middle school students: intervention effects and the mediating role of self-control.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Sep 16"
-    },
-    {
-      "id": "43212500",
-      "title": "Impact of environmental determinants on malaria incidence: a systematic review.",
-      "priority": "Quan trọng",
-      "journal": "BMC Public Health",
-      "date": "2026 Sep 30"
-    },
-    {
-      "id": "43212496",
-      "title": "Peripherally inserted central catheter versus umbilical venous catheter for central venous access in neonates on the first day of life: a systematic review and meta-analysis of central line-associated bloodstream infections and clinical outcomes.",
-      "priority": "Quan trọng",
-      "journal": "BMC Pediatr",
-      "date": "2026 Sep 28"
-    },
-    {
-      "id": "43212492",
-      "title": "Nitrogen dioxide exposure and lung cancer risk in non-European countries: a systematic review and meta-analysis of the decades 2014-2024.",
-      "priority": "Quan trọng",
-      "journal": "BMC Cancer",
-      "date": "2026 Oct 21"
-    },
-    {
-      "id": "43212487",
-      "title": "Delivery room skin-to-skin contact for preterm neonates: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Pediatr",
-      "date": "2026 Sep 29"
-    },
-    {
-      "id": "43212475",
-      "title": "Artificial intelligence in predicting lymphovascular invasion in colorectal cancer imaging: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "BMC Med Imaging",
-      "date": "2026 Sep 30"
-    },
-    {
-      "id": "43212474",
-      "title": "More calculation, limited gain: systemic immune-inflammation index versus simpler blood count-derived indices for predicting acute pancreatitis severity and short-term mortality (a systematic review and meta-analysis).",
-      "priority": "Quan trọng",
-      "journal": "BMC Gastroenterol",
-      "date": "2026 Sep 30"
-    },
-    {
-      "id": "43212456",
-      "title": "Early detection of sepsis in emergency department and prehospital settings using artificial intelligence: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "BMC Infect Dis",
-      "date": "2026 Dec 17"
-    },
-    {
-      "id": "43212388",
-      "title": "Redefining Second-Line Treatment Strategy in the Immunotherapy Era for Pre-treated Patients with Metastatic Renal Cell Carcinoma: A Systematic Review.",
-      "priority": "Quan trọng",
-      "journal": "Target Oncol",
-      "date": "2026 Dec 19"
-    },
-    {
-      "id": "43212326",
-      "title": "Impact of low-pressure vs. standard-pressure pneumoperitoneum in robotic radical prostatectomy on postoperative renal function: a randomised clinical trial.",
-      "priority": "Quan trọng",
-      "journal": "J Robot Surg",
-      "date": "2026 Dec 19"
-    },
-    {
-      "id": "43212317",
-      "title": "Exposure to Environmental Heavy Metals and Eco Health Risks in Liberia and Sierra Leone: a Systematic Review.",
-      "priority": "Quan trọng",
-      "journal": "Biol Trace Elem Res",
-      "date": "2026 Dec 18"
-    },
-    {
       "id": "43222672",
       "title": "Reducing Over-the-Counter Antibiotic Dispensing in Chinese Community Pharmacies: Protocol for a Randomized Controlled Trial.",
       "priority": "Thông thường",
@@ -1094,11 +926,25 @@
       "date": "2026 Dec 21"
     },
     {
+      "id": "43222054",
+      "title": "Building a Better Computerized Adaptive Test for Suicide Risk Screening and Measurement Through Iterative User Input: Usability Study.",
+      "priority": "Thông thường",
+      "journal": "JMIR Form Res",
+      "date": "2026 Dec 21"
+    },
+    {
       "id": "43222040",
       "title": "[Preventing Fractures - A Review of Osteoporosis].",
       "priority": "Thông thường",
       "journal": "Laeknabladid",
       "date": "2027 Jan"
+    },
+    {
+      "id": "43222014",
+      "title": "Glycan display loci in alpha-gal syndrome: ABO B antigen and FUT2 nonsecretor status.",
+      "priority": "Thông thường",
+      "journal": "J Allergy Clin Immunol",
+      "date": "2026 Dec 21"
     },
     {
       "id": "43222002",
@@ -2135,20 +1981,6 @@
       "priority": "Thông thường",
       "journal": "J Am Coll Emerg Physicians Open",
       "date": "2027 Feb"
-    },
-    {
-      "id": "43213385",
-      "title": "Conceptualisations of the roles and competencies of ambulance drivers in emergency medical services: A scoping review.",
-      "priority": "Thông thường",
-      "journal": "Paramedicine",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43212758",
-      "title": "Long-acting cabotegravir for PrEP in practice: feasibility and acceptability of the implementation process from healthcare providers in the PILLAR study.",
-      "priority": "Thông thường",
-      "journal": "HIV Res Clin Pract",
-      "date": "2027 Dec 31"
     }
   ]
 }
