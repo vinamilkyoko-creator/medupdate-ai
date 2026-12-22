@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:12:09.203309+00:00",
+  "updated": "2026-12-22T23:06:20.611407+00:00",
   "articles": [
     {
       "id": "43223604",
@@ -35,27 +35,6 @@
       "priority": "Quan trọng",
       "journal": "J Am Coll Clin Pharm",
       "date": "2027 Jan"
-    },
-    {
-      "id": "43226554",
-      "title": "Abstract Supplement: Technology and Dementia Preconference.",
-      "priority": "Quan trọng",
-      "journal": "Alzheimers Dement",
-      "date": "2026 Dec"
-    },
-    {
-      "id": "43226520",
-      "title": "Abstract Supplement: Technology and Dementia Preconference.",
-      "priority": "Quan trọng",
-      "journal": "Alzheimers Dement",
-      "date": "2026 Dec"
-    },
-    {
-      "id": "43226494",
-      "title": "Abstract Supplement: Technology and Dementia Preconference.",
-      "priority": "Quan trọng",
-      "journal": "Alzheimers Dement",
-      "date": "2026 Dec"
     },
     {
       "id": "43226485",
@@ -2765,6 +2744,27 @@
       "priority": "Thông thường",
       "journal": "J Am Coll Emerg Physicians Open",
       "date": "2027 Feb"
+    },
+    {
+      "id": "43226554",
+      "title": "",
+      "priority": "Thông thường",
+      "journal": "",
+      "date": ""
+    },
+    {
+      "id": "43226520",
+      "title": "",
+      "priority": "Thông thường",
+      "journal": "",
+      "date": ""
+    },
+    {
+      "id": "43226494",
+      "title": "",
+      "priority": "Thông thường",
+      "journal": "",
+      "date": ""
     }
   ]
 }
