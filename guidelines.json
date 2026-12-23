@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-23T03:49:07.021879+00:00",
+  "updated": "2026-12-23T04:51:13.131189+00:00",
   "articles": [
+    {
+      "id": "43228259",
+      "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Chest",
+      "date": "2026 Dec 22",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43228121",
+      "title": "Letter to the Editor: Diet, Dietary Guideline Adherence, and Clinical Determinants of Diet in Kidney Transplant Recipients: Results of the Active Care After Transplantation Study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Ren Nutr",
+      "date": "2026 Dec 22",
+      "types": [
+        "Letter"
+      ]
+    },
     {
       "id": "43226380",
       "title": "Gold Standard Science (Executive Order 14303) and Interventional Pain Management: A Comprehensive Review with Directions for Guideline Development and Advocacy.",
@@ -1913,7 +1940,7 @@
       ],
       "priority": "Khác",
       "journal": "ESMO Open",
-      "date": "2026 Dec 10",
+      "date": "2026 Dec",
       "types": [
         "Journal Article",
         "Practice Guideline"
@@ -5549,5 +5576,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
