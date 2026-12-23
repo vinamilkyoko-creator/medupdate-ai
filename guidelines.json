@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-23T15:46:19.730431+00:00",
+  "updated": "2026-12-23T16:47:23.669937+00:00",
   "articles": [
+    {
+      "id": "43231259",
+      "title": "Endoscopic treatment for the management of complications post bariatric surgery: European Society of Gastrointestinal Endoscopy (ESGE) and American Society of Gastrointestinal Endoscopy (ASGE) Position Statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Gastrointest Endosc",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43231060",
+      "title": "Consensus statement on electronic medical record usage and cardiopulmonary bypass.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Extra Corpor Technol",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Consensus Statement"
+      ]
+    },
+    {
+      "id": "43230887",
+      "title": "Guideline Quick View: Implementation of ERAS.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "AORN J",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43230881",
+      "title": "Guideline First Look: Laser Safety.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "AORN J",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43229891",
       "title": "Guideline Adaptation of Self-Management Support Recommendations for Adults With Tuberculosis-Human Immunodeficiency Virus in Ghana.",
@@ -5630,5 +5684,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
