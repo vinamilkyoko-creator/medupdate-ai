@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-23T09:49:33.081644+00:00",
+  "updated": "2026-12-23T10:47:23.603414+00:00",
   "articles": [
+    {
+      "id": "43229891",
+      "title": "Guideline Adaptation of Self-Management Support Recommendations for Adults With Tuberculosis-Human Immunodeficiency Virus in Ghana.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Clin Public Health Guidel",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43229786",
+      "title": "Guidelines for the Medical Management of Undescended Testes.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Int J Urol",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ]
+    },
+    {
+      "id": "43228892",
+      "title": "Author Correction: Cardiovascular risk, evaluation and management in patients with hypertriglyceridaemia: a Consensus Statement from the International Atherosclerosis Society.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Nat Rev Cardiol",
+      "date": "2026 Dec 22",
+      "types": [
+        "Published Erratum"
+      ]
+    },
+    {
+      "id": "43228762",
+      "title": "General practitioners' barriers to implementing COPD guideline‑based care for their patients: the Greek COPD COCARE study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "NPJ Prim Care Respir Med",
+      "date": "2026 Dec 22",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43228259",
       "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
@@ -5576,5 +5630,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
