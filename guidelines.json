@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-23T22:15:22.806658+00:00",
+  "updated": "2026-12-23T23:11:56.707394+00:00",
   "articles": [
+    {
+      "id": "43233291",
+      "title": "Expression of Concern: 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Circulation",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article",
+        "Expression of Concern"
+      ]
+    },
+    {
+      "id": "43231302",
+      "title": "Correction to: Real-World Use of Guideline-Directed Therapy for Heart Failure: Insights From the Danish Heart Failure Registry.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "ESC Heart Fail",
+      "date": "2026 Nov 6",
+      "types": [
+        "Published Erratum"
+      ]
+    },
     {
       "id": "43231259",
       "title": "Endoscopic treatment for the management of complications post bariatric surgery: European Society of Gastrointestinal Endoscopy (ESGE) and American Society of Gastrointestinal Endoscopy (ASGE) Position Statement.",
@@ -1202,15 +1229,16 @@
     },
     {
       "id": "43191224",
-      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery (ESTES).",
+      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
       "topics": [
         "Trauma"
       ],
       "priority": "Cấp cứu – Hồi sức",
       "journal": "J Trauma Acute Care Surg",
-      "date": "2026 Dec 15",
+      "date": "2027 Jan 1",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -5684,5 +5712,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
