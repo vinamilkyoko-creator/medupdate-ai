@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-24T15:46:35.243041+00:00",
+  "updated": "2026-12-24T16:45:19.530371+00:00",
   "articles": [
+    {
+      "id": "43239215",
+      "title": "Development and Pilot-Validation of a Structured Medication Review Guideline to Improve Medication Safety in Home Care in Switzerland.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Pharmacy (Basel)",
+      "date": "2026 Dec 14",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43238918",
+      "title": "Expression of Concern: 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Am Coll Cardiol",
+      "date": "2026 Dec 23",
+      "types": [
+        "Published Erratum"
+      ]
+    },
+    {
+      "id": "43238869",
+      "title": "Clinical Spectrum and Management of Hypertensive Crisis in the Emergency Department: Evaluation of Routine Clinical Practice and Guideline Adherence.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Pers Med",
+      "date": "2026 Dec 9",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43238634",
+      "title": "Development of a Practical Guideline to Support Participation of People with Advanced Dementia and/or Neuropsychiatric Symptoms in Research Activities Using a Mixed Participatory Study Design.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Geriatrics (Basel)",
+      "date": "2026 Dec 16",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43237110",
       "title": "Reporting Guideline for clinical Neural InTerface Interventional & ObservatioNal research (ReGNITION).",
@@ -5807,5 +5859,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
