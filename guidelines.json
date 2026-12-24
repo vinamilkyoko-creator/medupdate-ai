@@ -1,6 +1,75 @@
 {
-  "updated": "2026-12-24T03:49:06.615704+00:00",
+  "updated": "2026-12-24T04:51:34.056404+00:00",
   "articles": [
+    {
+      "id": "43234658",
+      "title": "Appraisal of Clinical Practice Guideline: 2026 Guideline for adult stroke rehabilitation and recovery: a guideline from the American Heart Association and American Stroke Association.",
+      "topics": [
+        "Neurocritical"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Physiother",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43234471",
+      "title": "Recommendations for cardiac screening and management of cardiovascular conditions in adult professional football players: a FIFA consensus statement.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Br J Sports Med",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article",
+        "Consensus Statement"
+      ]
+    },
+    {
+      "id": "43234159",
+      "title": "Expert Consensus on Multigene Panel Testing for Thrombophilia in Venous Thromboembolism: Communication from the SSC of the ISTH.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Thromb Haemost",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43234095",
+      "title": "Pelvic Ultrasound and Chronic Pelvic and Perineal Pain: A Modified Delphi Consensus Statement.",
+      "topics": [
+        "POCUS"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Gynecol Obstet Hum Reprod",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43233923",
+      "title": "Population-based germline genetic testing identifies actionable hereditary cancer risk beyond guideline criteria.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "ESMO Open",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43233291",
       "title": "Expression of Concern: 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
@@ -5712,5 +5781,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
