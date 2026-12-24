@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-24T09:50:29.917593+00:00",
+  "updated": "2026-12-24T10:51:24.170842+00:00",
   "articles": [
+    {
+      "id": "43237110",
+      "title": "Reporting Guideline for clinical Neural InTerface Interventional & ObservatioNal research (ReGNITION).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Neural Eng",
+      "date": "2026 Dec 23",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43235760",
+      "title": "Moving the needle towards evidence-based guideline development in resource-constrained settings part II. How to determine if a guideline is required.",
+      "topics": [
+        "ARDS / Ventilation"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Trop Pediatr",
+      "date": "2026 Oct 9",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43234658",
       "title": "Appraisal of Clinical Practice Guideline: 2026 Guideline for adult stroke rehabilitation and recovery: a guideline from the American Heart Association and American Stroke Association.",
@@ -5781,5 +5807,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
