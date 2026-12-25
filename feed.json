@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:39:44.765219+00:00",
+  "updated": "2026-12-25T16:41:02.610723+00:00",
   "articles": [
     {
       "id": "43241045",
@@ -84,6 +84,20 @@
       "priority": "Quan trọng",
       "journal": "J Nurs Scholarsh",
       "date": "2027 Jan"
+    },
+    {
+      "id": "43241484",
+      "title": "Managing hepatitis B virus in people with HIV on long-acting injectable antiretroviral therapy.",
+      "priority": "Quan trọng",
+      "journal": "Curr Opin Infect Dis",
+      "date": "2027 Feb 1"
+    },
+    {
+      "id": "43241472",
+      "title": "Acute beta-caryophyllene supplementation improves static apnea duration in elite divers: a double-blind crossover trial.",
+      "priority": "Quan trọng",
+      "journal": "J Int Soc Sports Nutr",
+      "date": "2026 Dec 30"
     },
     {
       "id": "43241276",
@@ -1164,13 +1178,6 @@
       "date": "2026"
     },
     {
-      "id": "43229928",
-      "title": "Seating and Positioning Wheelchair Equipment for the Prevention and Management of Neuromuscular Scoliosis in Pediatric Spinal Cord Injury: A Systematic Review of Quantitative Evidence and Scoping Review of Qualitative Research.",
-      "priority": "Quan trọng",
-      "journal": "Top Spinal Cord Inj Rehabil",
-      "date": "2026"
-    },
-    {
       "id": "43229762",
       "title": "A systematic review and meta-analysis on neuropsychiatric adverse events with leukotriene receptor antagonists in children: An EAACI task force report.",
       "priority": "Quan trọng",
@@ -1183,13 +1190,6 @@
       "priority": "Quan trọng",
       "journal": "Clin Transl Sci",
       "date": "2027 Jan"
-    },
-    {
-      "id": "43229654",
-      "title": "Effects of Traditional Resistance Training and Low-Load Blood Flow Restriction Training on Serum Asprosin and TNF-α in Men With Type 2 Diabetes: A Randomized Controlled Trial.",
-      "priority": "Quan trọng",
-      "journal": "J Diabetes Res",
-      "date": "2026"
     },
     {
       "id": "43229617",
@@ -1400,6 +1400,48 @@
       "priority": "Quan trọng",
       "journal": "NPJ Prim Care Respir Med",
       "date": "2026 Dec 22"
+    },
+    {
+      "id": "43241525",
+      "title": "Multiband network reorganization, gamma hypersynchronization, and cortical state collapse in secondary terminal cardiac arrest.",
+      "priority": "Thông thường",
+      "journal": "Neuroreport",
+      "date": "2027 Feb 3"
+    },
+    {
+      "id": "43241523",
+      "title": "Elevated miR-744-5p predicts favorable outcomes after mechanical thrombectomy in ischemic stroke and alleviates cerebral ischemia-reperfusion injury via HIF1A-mediated inflammatory modulation.",
+      "priority": "Thông thường",
+      "journal": "Neuroreport",
+      "date": "2027 Feb 3"
+    },
+    {
+      "id": "43241513",
+      "title": "Unplanned Interruptions to Enteral Nutrition in Hospitalized Adults: A Systematic Review of Causes, Nutrition Delivery, and Clinical Outcomes.",
+      "priority": "Thông thường",
+      "journal": "Anesth Analg",
+      "date": "2026 Dec 25"
+    },
+    {
+      "id": "43241485",
+      "title": "Emerging paradigms in syphilis management: from current treatment recommendations to alternative therapies for adults.",
+      "priority": "Thông thường",
+      "journal": "Curr Opin Infect Dis",
+      "date": "2027 Feb 1"
+    },
+    {
+      "id": "43241473",
+      "title": "Cannabis-associated ST-segment elevation myocardial infarction in a 20-year-old without significant coronary atherosclerosis: a case report.",
+      "priority": "Thông thường",
+      "journal": "Future Cardiol",
+      "date": "2026 Dec 25"
+    },
+    {
+      "id": "43241470",
+      "title": "Case report: primary percutaneous coronary intervention for ST-segment elevation myocardial infarction following tenecteplase thrombolysis in acute ischemic stroke.",
+      "priority": "Thông thường",
+      "journal": "Future Cardiol",
+      "date": "2026 Dec 25"
     },
     {
       "id": "43241357",
@@ -2085,48 +2127,6 @@
       "title": "\"I've Got to Accept This\": A Qualitative Study of Patients Transitioning Home With a New Ostomy.",
       "priority": "Thông thường",
       "journal": "J Surg Res",
-      "date": "2026 Dec 24"
-    },
-    {
-      "id": "43240312",
-      "title": "Open versus Minimally Invasive Peritoneal Dialysis Catheter Insertion in Children-An NSQIP-Pediatric Analysis.",
-      "priority": "Thông thường",
-      "journal": "J Surg Res",
-      "date": "2026 Dec 24"
-    },
-    {
-      "id": "43240310",
-      "title": "Preoperative White Blood Cell Count as a Predictor of Complicated Acute Appendicitis.",
-      "priority": "Thông thường",
-      "journal": "J Surg Res",
-      "date": "2026 Dec 24"
-    },
-    {
-      "id": "43240309",
-      "title": "Association of Anatomical Zone With Endovascular Therapy in Traumatic Lower Extremity Arterial Injuries: A Meta-Analysis.",
-      "priority": "Thông thường",
-      "journal": "J Surg Res",
-      "date": "2026 Dec 24"
-    },
-    {
-      "id": "43240308",
-      "title": "Lung-Protective Ventilation in Traumatic Brain Injury: A Systematic Review.",
-      "priority": "Thông thường",
-      "journal": "J Surg Res",
-      "date": "2026 Dec 24"
-    },
-    {
-      "id": "43240230",
-      "title": "A congenital forearm anomaly from the abbots' crypt in the Church of the Assumption of the Virgin Mary and St. Charles the Great, Prague (17th-18th century).",
-      "priority": "Thông thường",
-      "journal": "Int J Paleopathol",
-      "date": "2026 Dec 24"
-    },
-    {
-      "id": "43240218",
-      "title": "Fluid overload in the pediatric intensive care unit: A retrospective clinical analysis from a nursing perspective.",
-      "priority": "Thông thường",
-      "journal": "J Pediatr Nurs",
       "date": "2026 Dec 24"
     },
     {
