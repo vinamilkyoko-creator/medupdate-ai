@@ -1,6 +1,75 @@
 {
-  "updated": "2026-12-25T03:49:54.243632+00:00",
+  "updated": "2026-12-25T04:53:19.876411+00:00",
   "articles": [
+    {
+      "id": "43241045",
+      "title": "Mitigating the Effects of Climate Change on Health and Healthcare: The Role of the Emergency Nurse.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Emerg Nurs",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43241039",
+      "title": "Safe Discharge From the Emergency Department.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Emerg Nurs",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43240986",
+      "title": "Guideline concordance and pain explanations in commercial physiotherapy continuing education in Austria: a cross-sectional study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMJ Open",
+      "date": "2026 Dec 24",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43240927",
+      "title": "Correction to: ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 2: IBD scores and general principles and technical aspects.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Crohns Colitis",
+      "date": "2026 Dec 4",
+      "types": [
+        "Published Erratum"
+      ]
+    },
+    {
+      "id": "43240895",
+      "title": "Diagnosis, assessment, and therapeutic approach to autism spectrum disorder: recommendation from the Brazilian Child Neurology Society (SBNi) and Brazilian Academy of Neurology (ABN).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arq Neuropsiquiatr",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Consensus Statement"
+      ]
+    },
     {
       "id": "43239215",
       "title": "Development and Pilot-Validation of a Structured Medication Review Guideline to Improve Medication Safety in Home Care in Switzerland.",
@@ -5860,5 +5929,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 5
 }
