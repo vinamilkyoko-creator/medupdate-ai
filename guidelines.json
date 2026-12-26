@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-26T16:02:03.029612+00:00",
+  "updated": "2026-12-26T16:33:58.481226+00:00",
   "articles": [
+    {
+      "id": "43242647",
+      "title": "Designing and Enhancing Home Environments for Aging Well With Vision Loss: A Guide for Older Adults and Care Partners.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arch Phys Med Rehabil",
+      "date": "2026 Dec 25",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43242495",
+      "title": "The ultimate guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Eur Acad Dermatol Venereol",
+      "date": "2027 Jan",
+      "types": [
+        "Editorial"
+      ]
+    },
     {
       "id": "43241045",
       "title": "Mitigating the Effects of Climate Change on Health and Healthcare: The Role of the Emergency Nurse.",
@@ -5929,5 +5956,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 2
 }
