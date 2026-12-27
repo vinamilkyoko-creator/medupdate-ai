@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-27T03:48:06.308139+00:00",
+  "updated": "2026-12-27T04:47:42.302547+00:00",
   "articles": [
+    {
+      "id": "43243304",
+      "title": "Guideline concordance of large language models in critical care: a multirater evaluation of retrieval-augmented generation versus standard generative artificial intelligence.",
+      "topics": [
+        "Critical care"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "BMJ Open",
+      "date": "2026 Dec 26",
+      "types": [
+        "Journal Article",
+        "Comparative Study"
+      ]
+    },
+    {
+      "id": "43243149",
+      "title": "Artificial Intelligence in Clinical Guideline Development: Opportunities, Limitations, and Requirements for Trustworthy Recommendations in Allergy.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Allergy Clin Immunol Pract",
+      "date": "2026 Dec 26",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43242878",
+      "title": "Operative Hysteroscopy: Review of the literature and clinical practice guidelines of the Royal College of french-speaking Belgian Obstetricians and Gynecologists (CRGOLF.be).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Obstet Gynecol Reprod Biol",
+      "date": "2026 Dec 16",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43242877",
+      "title": "Position statement on menopausal hormone therapy (MHT) by the Italian Society of Gynecology of the Third Age (SIGiTE), the Italian Society of Menopause (SIM) and the Italian Society of Gynecology and Obstetrics (SIGO).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Obstet Gynecol Reprod Biol",
+      "date": "2026 Dec 13",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43242647",
       "title": "Designing and Enhancing Home Environments for Aging Well With Vision Loss: A Guide for Older Adults and Care Partners.",
@@ -5956,5 +6012,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
