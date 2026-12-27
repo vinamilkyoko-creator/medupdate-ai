@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:36:18.550800+00:00",
+  "updated": "2026-12-27T23:06:16.130843+00:00",
   "articles": [
     {
       "id": "43242878",
@@ -35,6 +35,13 @@
       "priority": "Quan trọng",
       "journal": "Clin Transl Sci",
       "date": "2027 Jan"
+    },
+    {
+      "id": "43243623",
+      "title": "The effectiveness of art therapy on depression in Parkinson's disease.",
+      "priority": "Quan trọng",
+      "journal": "Psychiatr Danub",
+      "date": "2026 Nov"
     },
     {
       "id": "43243330",
@@ -133,6 +140,27 @@
       "priority": "Quan trọng",
       "journal": "J Int Soc Sports Nutr",
       "date": "2026 Dec 30"
+    },
+    {
+      "id": "43243647",
+      "title": "Comparison of Azithromycin Regimens in Preterm Prelabor Rupture of Membranes (PPROM).",
+      "priority": "Thông thường",
+      "journal": "Pharmacotherapy",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43243644",
+      "title": "Association Between Self-Reported Use of Complementary Medicines and Major Adverse Cardiovascular Events in Healthy Older Adults.",
+      "priority": "Thông thường",
+      "journal": "Pharmacotherapy",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43243613",
+      "title": "[Artificial intelligence in X-ray-based fracture diagnosis].",
+      "priority": "Thông thường",
+      "journal": "Orv Hetil",
+      "date": "2026 Dec 27"
     },
     {
       "id": "43243607",
@@ -1497,27 +1525,6 @@
       "title": "Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study.",
       "priority": "Thông thường",
       "journal": "Environ Sci Technol",
-      "date": "2026 Dec 25"
-    },
-    {
-      "id": "43241343",
-      "title": "Low-profile guiding sheath in emergency abdominal transarterial embolization: technical applications and procedural strategies.",
-      "priority": "Thông thường",
-      "journal": "Diagn Interv Radiol",
-      "date": "2026 Dec 25"
-    },
-    {
-      "id": "43241313",
-      "title": "[Development of an efficient gene insertion tool for Bacillus subtilis based on CRISPR-associated transposase systems].",
-      "priority": "Thông thường",
-      "journal": "Sheng Wu Gong Cheng Xue Bao",
-      "date": "2026 Dec 25"
-    },
-    {
-      "id": "43241292",
-      "title": "Effect of an Introductory Video on Participant Research Comprehension in a Pediatric Emergency Department Survey Study.",
-      "priority": "Thông thường",
-      "journal": "Pediatr Emerg Care",
       "date": "2026 Dec 25"
     }
   ]
