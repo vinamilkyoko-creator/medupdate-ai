@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-28T21:37:30.023204+00:00",
+  "updated": "2026-12-28T22:41:35.019565+00:00",
   "articles": [
+    {
+      "id": "43249628",
+      "title": "ESCMID/ESOT guidelines on vaccination of adult solid organ transplant recipients.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Transpl Int",
+      "date": "2026",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ]
+    },
+    {
+      "id": "43248796",
+      "title": "Developing a Guideline to Enhance the Reporting of Concept Analysis in Nursing Research: A Study Protocol.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Cureus",
+      "date": "2026 Nov",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43246404",
+      "title": "Standardized or Individualized Parenteral Nutrition? Safety, Clinical Outcomes, and Guideline Recommendations.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Pharm Technol",
+      "date": "2026 Dec 24",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43245694",
+      "title": "Chronic kidney disease without a risk category: an inconsistency between the 2025 ESC/EAS dyslipidaemia update and the 2026 ESC guideline on cardiovascular disease and chronic kidney disease.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Clin Kidney J",
+      "date": "2026 Dec",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43245645",
+      "title": "From Guideline to Protocol: Translating India's New Traumatic Brain Injury Guideline to the Bedside.",
+      "topics": [
+        "Neurocritical",
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Indian J Crit Care Med",
+      "date": "2026 Sep",
+      "types": [
+        "Editorial"
+      ]
+    },
+    {
+      "id": "43245250",
+      "title": "Formulary Coverage and Access to Guideline-Recommended Supportive Oncology Medications in Medicare Part D.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "JAMA Netw Open",
+      "date": "2026 Dec 1",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43245103",
       "title": "Left atrial hypertension and postcapillary pulmonary hypertension in infants, children, and young adults with congenital and acquired heart diseases. 2026 consensus statement from the European Pediatric Pulmonary Vascular Disease Network (EPPVDN), endorsed by AEPC, EACTS, ESPR, ISHLT, PASCAR, PCS and PICS.",
@@ -302,6 +383,21 @@
       ]
     },
     {
+      "id": "43237590",
+      "title": "[Guía de práctica clínica para la prevención y el manejo de la hemorragia posparto en el Seguro Social del Perú (EsSalud)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Rev Colomb Obstet Ginecol",
+      "date": "2026 Oct 1",
+      "types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
       "id": "43237110",
       "title": "Reporting Guideline for clinical Neural InTerface Interventional & ObservatioNal research (ReGNITION).",
       "topics": [
@@ -600,6 +696,21 @@
       ]
     },
     {
+      "id": "43224659",
+      "title": "Clinical practice guidelines for managing psychosocial difficulties in adults with moderate-to-severe traumatic brain injury: considerations for rural and remote Australians.",
+      "topics": [
+        "Neurocritical",
+        "Trauma"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Brain Impair",
+      "date": "2027 Mar 25",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
       "id": "43223604",
       "title": "Canadian guidelines for post-COVID-19 condition: primary prevention.",
       "topics": [
@@ -638,6 +749,22 @@
       "date": "2026 Dec 21",
       "types": [
         "Journal Article"
+      ]
+    },
+    {
+      "id": "43222238",
+      "title": "[Accreditation of the complete blood count: new good-practice recommendations from a French national community-hospital consensus (GFHC-LABAC-CHH-SSA). Part 1: preanalytical phase].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Ann Biol Clin (Paris)",
+      "date": "2026 Dec 28",
+      "types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Consensus Statement",
+        "English Abstract"
       ]
     },
     {
@@ -1739,9 +1866,10 @@
       ],
       "priority": "Khác",
       "journal": "J Clin Periodontol",
-      "date": "2026 Dec 14",
+      "date": "2026 Dec",
       "types": [
-        "Journal Article"
+        "Journal Article",
+        "Practice Guideline"
       ]
     },
     {
@@ -6109,5 +6237,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 9
 }
