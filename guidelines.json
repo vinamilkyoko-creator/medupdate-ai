@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-28T09:56:40.361485+00:00",
+  "updated": "2026-12-28T10:51:21.745018+00:00",
   "articles": [
+    {
+      "id": "43244248",
+      "title": "[Expert guidance on the clinical application of serum HBV RNA (2026 version)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Gan Zang Bing Za Zhi",
+      "date": "2026 Dec 20",
+      "types": [
+        "Journal Article",
+        "English Abstract",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43244228",
+      "title": "Recognition and Treatment of Primary Aldosteronism in the Updated Guideline Era.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Eur J Endocrinol",
+      "date": "2026 Dec 28",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43244107",
+      "title": "Updated Malaysian Association of Clinical Biochemists Chronic Kidney Disease (MACB CKD) Task Force Recommendations: Incorporating cystatin C into kidney function assessment.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Malays J Pathol",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43243773",
       "title": "Endocrine Diagnostics in Pediatric Obesity: A Global Clinical Practice Guideline.",
@@ -6026,5 +6068,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
