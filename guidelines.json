@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T03:55:26.271549+00:00",
+  "updated": "2026-12-28T05:05:01.899490+00:00",
   "articles": [
+    {
+      "id": "43243773",
+      "title": "Endocrine Diagnostics in Pediatric Obesity: A Global Clinical Practice Guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Obes Rev",
+      "date": "2026 Dec 27",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
     {
       "id": "43243304",
       "title": "Guideline concordance of large language models in critical care: a multirater evaluation of retrieval-augmented generation versus standard generative artificial intelligence.",
@@ -6012,5 +6026,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
