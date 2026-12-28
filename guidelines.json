@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-28T15:48:22.947846+00:00",
+  "updated": "2026-12-28T16:49:44.596363+00:00",
   "articles": [
+    {
+      "id": "43245103",
+      "title": "Left atrial hypertension and postcapillary pulmonary hypertension in infants, children, and young adults with congenital and acquired heart diseases. 2026 consensus statement from the European Pediatric Pulmonary Vascular Disease Network (EPPVDN), endorsed by AEPC, EACTS, ESPR, ISHLT, PASCAR, PCS and PICS.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Heart Lung Transplant",
+      "date": "2026 Dec 22",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43244945",
+      "title": "Decline of Neurogenic Thoracic Outlet Surgery in Washington State Workers' Compensation: Effective Use of a Medical Treatment Guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Occup Environ Med",
+      "date": "2027 Jan 1",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43244760",
+      "title": "Physical Origin of Imprint Governs Reliability in Self-Rectifying Ferroelectric Tunnel Junctions: A Design Guideline for Selector-Free Memory.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "ACS Appl Mater Interfaces",
+      "date": "2026 Dec 28",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43244248",
       "title": "[Expert guidance on the clinical application of serum HBV RNA (2026 version)].",
@@ -874,7 +914,8 @@
       "types": [
         "Journal Article",
         "Practice Guideline",
-        "Review"
+        "Review",
+        "Systematic Review"
       ]
     },
     {
@@ -6068,5 +6109,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
