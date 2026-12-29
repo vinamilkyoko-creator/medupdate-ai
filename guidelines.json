@@ -1,6 +1,140 @@
 {
-  "updated": "2026-12-29T16:21:27.321922+00:00",
+  "updated": "2026-12-29T17:20:21.837111+00:00",
   "articles": [
+    {
+      "id": "43252883",
+      "title": "Correction to \"Japanese Clinical Practice Guideline for Diabetes 2019\".",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Diabetes Investig",
+      "date": "2026 Dec 29",
+      "types": [
+        "Published Erratum"
+      ]
+    },
+    {
+      "id": "43252877",
+      "title": "TAVR vs. surgery in low-risk and younger patients: guideline thresholds, valve durability, and lifetime management of aortic stenosis.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Curr Opin Cardiol",
+      "date": "2026 Dec 30",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43252496",
+      "title": "Thoughts on the new Continuing Professional Development guideline of the Royal College of Psychiatrists.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BJPsych Bull",
+      "date": "2026 Jun",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43252221",
+      "title": "Diagnosis, management, and treatment of type 1 diabetes mellitus in adults: position statement of the Society of Endocrinology and Metabolism of Türkiye.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Turk J Med Sci",
+      "date": "2026",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43251828",
+      "title": "2026 KLCA-NCC Korea practice guidelines for the management of hepatocellular carcinoma.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Liver Cancer",
+      "date": "2026 Dec 29",
+      "types": [
+        "Guideline",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43251324",
+      "title": "Implementation, Governance, and Value Beyond Efficacy and Safety: A Companion Review to the SEPC Clinical Practice Guideline on Transcranial Magnetic Stimulation and Transcranial Direct Current Stimulation in Psychiatry.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Psychiatry Clin Neurosci",
+      "date": "2026 Dec 28",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43251210",
+      "title": "Improving guideline-concordant antibiotic use in surgical management of uncomplicated incomplete abortion in rural Malawi: a quality improvement initiative.",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "BMJ Open Qual",
+      "date": "2026 Dec 28",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43251160",
+      "title": "Governance without usability: a mixed-methods work systems analysis of local clinical guideline development, safety and user testing.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "BMJ Qual Saf",
+      "date": "2026 Dec 28",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43250854",
+      "title": "Expert consensus on the psychosocial and emotional management of alopecia areata in adult and pediatric populations: practical recommendations from a Delphi study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Actas Dermosifiliogr",
+      "date": "2026 Dec 28",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43250671",
+      "title": "Guideline-Based Nursing Pathway for Early Recognition and Closed-Loop Management of Heparin-Induced Thrombocytopenia During Hemodialysis: Report of Four Cases.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Hemodial Int",
+      "date": "2026 Dec 28",
+      "types": [
+        "Case Reports",
+        "Journal Article"
+      ]
+    },
     {
       "id": "43249628",
       "title": "ESCMID/ESOT guidelines on vaccination of adult solid organ transplant recipients.",
@@ -467,7 +601,7 @@
     },
     {
       "id": "43234095",
-      "title": "Pelvic Ultrasound and Chronic Pelvic and Perineal Pain: A Modified Delphi Consensus Statement.",
+      "title": "Pelvic ultrasound and chronic pelvic and perineal pain: a modified Delphi consensus statement.",
       "topics": [
         "POCUS"
       ],
@@ -1079,9 +1213,10 @@
       ],
       "priority": "Khác",
       "journal": "Eur Urol Focus",
-      "date": "2026 Dec 18",
+      "date": "2026 Dec",
       "types": [
         "Journal Article",
+        "Review",
         "Practice Guideline"
       ]
     },
@@ -6237,5 +6372,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 10
 }
