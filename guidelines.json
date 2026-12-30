@@ -1,6 +1,75 @@
 {
-  "updated": "2026-12-30T03:51:15.733235+00:00",
+  "updated": "2026-12-30T04:53:53.480493+00:00",
   "articles": [
+    {
+      "id": "43254680",
+      "title": "Germline genetic testing in patients with pituitary tumors - key insights from the 2026 Pituitary Society International Consensus Statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Endocrinol Diabetes Nutr (Engl Ed)",
+      "date": "2026 Dec 29",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43254102",
+      "title": "[Cervical cancer screening in immunocompromised women: Expert consensus from a Delphi method].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Gynecol Obstet Fertil Senol",
+      "date": "2026 Dec 29",
+      "types": [
+        "English Abstract",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43254014",
+      "title": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Int J Sports Physiol Perform",
+      "date": "2026 Dec 29",
+      "types": [
+        "Consensus Statement",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43254001",
+      "title": "Nutrition management guideline for urea cycle disorders: An evidence- and consensus-based approach.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Mol Genet Metab",
+      "date": "2026 Dec 27",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43253839",
+      "title": "The World Society of Emergency Surgery Guideline Adherence and Outcomes in Perforated Appendicitis: A Retrospective Cohort Study.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "J Surg Res",
+      "date": "2026 Dec 29",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43252883",
       "title": "Correction to \"Japanese Clinical Practice Guideline for Diabetes 2019\".",
@@ -569,6 +638,22 @@
       "types": [
         "Journal Article",
         "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43234637",
+      "title": "Update on atypical hemolytic uremic syndrome and kidney transplantation: Consensus document of the Catalan Society of Transplantation.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Nefrologia (Engl Ed)",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Consensus Statement",
+        "Practice Guideline",
+        "Review"
       ]
     },
     {
@@ -6371,5 +6456,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 6
 }
