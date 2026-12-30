@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-30T15:46:30.678308+00:00",
+  "updated": "2026-12-30T16:44:24.149854+00:00",
   "articles": [
+    {
+      "id": "43257538",
+      "title": "HRS scientific statement on the use of artificial intelligence in the journey of a patient with atrial fibrillation.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Heart Rhythm",
+      "date": "2027 Aug 1",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43256348",
+      "title": "A Registry-Guideline-Aware LLM Framework for Cancer Registry Abstraction Integrated into Clinical Workflows.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "AMIA Annu Symp Proc",
+      "date": "2026",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43256182",
+      "title": "Guideline-Oriented Management of Acute Aortic Syndrome: An Integrated Review From Rapid Imaging-Based Phenotyping to Open and Endovascular Repair Strategies.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Rev Cardiovasc Med",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
     {
       "id": "43255420",
       "title": "Multiple intracranial aneurysms: An international consensus statement.",
@@ -6541,5 +6582,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
