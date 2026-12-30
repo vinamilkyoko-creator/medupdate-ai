@@ -1,6 +1,91 @@
 {
-  "updated": "2026-12-30T10:44:54.346414+00:00",
+  "updated": "2026-12-30T11:40:10.940454+00:00",
   "articles": [
+    {
+      "id": "43255420",
+      "title": "Multiple intracranial aneurysms: An international consensus statement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Brain Spine",
+      "date": "2026",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43255390",
+      "title": "The new 2025 Joint EANS & EANO guideline on the degree of resection in glioma surgery: some solid evidence but also many open questions.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Brain Spine",
+      "date": "2026",
+      "types": [
+        "Editorial"
+      ]
+    },
+    {
+      "id": "43255278",
+      "title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Am J Gastroenterol",
+      "date": "2027 Jan 1",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43255060",
+      "title": "[Guideline for the quality management and control of hyperkalemia in patients undergoing hemodialysis (2026 edition)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "date": "2026 Dec 29",
+      "types": [
+        "English Abstract",
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43255022",
+      "title": "[Chinese guideline for the diagnosis and treatment of polycythemia vera (2026)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Xue Ye Xue Za Zhi",
+      "date": "2026 Oct 14",
+      "types": [
+        "Journal Article",
+        "English Abstract",
+        "Practice Guideline"
+      ]
+    },
+    {
+      "id": "43255021",
+      "title": "[Chinese guideline on the diagnosis and treatment of primary myelofibrosis (2026)].",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Zhonghua Xue Ye Xue Za Zhi",
+      "date": "2026 Oct 14",
+      "types": [
+        "Journal Article",
+        "English Abstract",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43254680",
       "title": "Germline genetic testing in patients with pituitary tumors - key insights from the 2026 Pituitary Society International Consensus Statement.",
@@ -6456,5 +6541,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 6
 }

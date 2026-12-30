@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T10:44:50.793009+00:00",
+  "updated": "2026-12-30T11:40:07.795098+00:00",
   "articles": [
+    {
+      "id": "43255278",
+      "title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity.",
+      "priority": "Cao",
+      "journal": "Am J Gastroenterol",
+      "date": "2027 Jan 1"
+    },
     {
       "id": "43254102",
       "title": "[Cervical cancer screening in immunocompromised women: Expert consensus from a Delphi method].",
@@ -70,6 +77,237 @@
       "priority": "Quan trọng",
       "journal": "In Vivo",
       "date": "2027 Jan-Feb"
+    },
+    {
+      "id": "43255763",
+      "title": "Nutrition- and lifestyle-based weight management in older adults with overweight or obesity: a systematic review with exploratory synthesis of body composition and physical function outcomes from randomized trials.",
+      "priority": "Quan trọng",
+      "journal": "Front Public Health",
+      "date": "2026"
+    },
+    {
+      "id": "43255744",
+      "title": "Additive effects of nutritional supplementation added to exercise training on body composition, muscle function, and exercise capacity in patients with COPD: a systematic review and meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Front Med (Lausanne)",
+      "date": "2026"
+    },
+    {
+      "id": "43255708",
+      "title": "Phenotypic ascertainment in Chinese Birt-Hogg-Dubé syndrome: sevenfold centre-level variation in reported cutaneous involvement and implications for FLCN-associated disease diagnosis.",
+      "priority": "Quan trọng",
+      "journal": "Front Genet",
+      "date": "2026"
+    },
+    {
+      "id": "43255690",
+      "title": "Rituximab for pediatric frequently relapsing or steroid-dependent nephrotic syndrome: systematic review and meta-analysis of efficacy and safety.",
+      "priority": "Quan trọng",
+      "journal": "Front Pediatr",
+      "date": "2026"
+    },
+    {
+      "id": "43255662",
+      "title": "The effect of intermittent fasting on circulating levels of leptin and ghrelin in overweight/obese individuals: a systematic review.",
+      "priority": "Quan trọng",
+      "journal": "Front Nutr",
+      "date": "2026"
+    },
+    {
+      "id": "43255656",
+      "title": "External-focus attentional cueing for gymnastics skill execution: a systematic scoping review.",
+      "priority": "Quan trọng",
+      "journal": "Front Psychol",
+      "date": "2026"
+    },
+    {
+      "id": "43255632",
+      "title": "Summary of best evidence for dementia prevention in older adults with mild cognitive impairment.",
+      "priority": "Quan trọng",
+      "journal": "Front Public Health",
+      "date": "2026"
+    },
+    {
+      "id": "43255624",
+      "title": "Load control in comparisons of hypoxic and normoxic exercise training: a systematic review and meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Front Sports Act Living",
+      "date": "2026"
+    },
+    {
+      "id": "43255618",
+      "title": "Narrative discourse in autism spectrum disorder: a systematic review.",
+      "priority": "Quan trọng",
+      "journal": "Front Psychol",
+      "date": "2026"
+    },
+    {
+      "id": "43255585",
+      "title": "Patient-specific physical 3D-printed models for preoperative planning of complex traumatic fractures in adults: a systematic review and meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Front Surg",
+      "date": "2026"
+    },
+    {
+      "id": "43255565",
+      "title": "AI-enabled warfare and international humanitarian law: from responsibility gaps to compliance assurance.",
+      "priority": "Quan trọng",
+      "journal": "Front Artif Intell",
+      "date": "2026"
+    },
+    {
+      "id": "43255555",
+      "title": "Behavioral interventions for alcohol, tobacco, cannabis, and co-use among university students: a systematic review of effectiveness.",
+      "priority": "Quan trọng",
+      "journal": "Front Public Health",
+      "date": "2026"
+    },
+    {
+      "id": "43255554",
+      "title": "Efficacy and safety of triple therapy with RAS inhibitors, SGLT2 inhibitors, and finerenone in chronic kidney disease and type 2 diabetes mellitus: a systematic review and meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Front Endocrinol (Lausanne)",
+      "date": "2026"
+    },
+    {
+      "id": "43255552",
+      "title": "Efficacy, safety, and immunogenicity of semaglutide tablets in Indian adults with type 2 diabetes mellitus: a randomized, double-blind, active-controlled, phase 3 non-inferiority study.",
+      "priority": "Quan trọng",
+      "journal": "Front Endocrinol (Lausanne)",
+      "date": "2026"
+    },
+    {
+      "id": "43255537",
+      "title": "Differential patterns of brain reorganization: two axes of connectome reweighting explain post-stroke motor recovery.",
+      "priority": "Quan trọng",
+      "journal": "Front Neurol",
+      "date": "2026"
+    },
+    {
+      "id": "43255512",
+      "title": "Probiotic supplementation in very low birth weight infants modulates systemic and mucosal immune responses: a randomized controlled trial.",
+      "priority": "Quan trọng",
+      "journal": "Front Immunol",
+      "date": "2026"
+    },
+    {
+      "id": "43255511",
+      "title": "Cerebral blood flow alterations in type 2 diabetes mellitus: a systematic review and meta-analysis of perfusion MRI studies with an exploratory synthesis of neurovascular coupling.",
+      "priority": "Quan trọng",
+      "journal": "Front Endocrinol (Lausanne)",
+      "date": "2026"
+    },
+    {
+      "id": "43255510",
+      "title": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Front Oncol",
+      "date": "2026"
+    },
+    {
+      "id": "43255489",
+      "title": "Improvement of symptomatic endometriosis through acupuncture and its combined therapies: a systematic review and meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Front Endocrinol (Lausanne)",
+      "date": "2026"
+    },
+    {
+      "id": "43255475",
+      "title": "Platinum-resistant recurrent ovarian cancer, current best practices and new targets: a systematic review of phase III trials.",
+      "priority": "Quan trọng",
+      "journal": "Front Oncol",
+      "date": "2026"
+    },
+    {
+      "id": "43255474",
+      "title": "The utility of artificial intelligence in analysis of digitised pre-operative tissue in suspected pancreatic and bile duct cancer: a scoping review.",
+      "priority": "Quan trọng",
+      "journal": "Front Med (Lausanne)",
+      "date": "2026"
+    },
+    {
+      "id": "43255460",
+      "title": "Advancing pediatric infection diagnosis: a systematic review of host-response biomarkers for bacterial-viral discrimination.",
+      "priority": "Quan trọng",
+      "journal": "Front Cell Infect Microbiol",
+      "date": "2026"
+    },
+    {
+      "id": "43255459",
+      "title": "Modulation of quadriceps-to-soleus heteronymous facilitation by femoral nerve electrical stimulation in healthy adults.",
+      "priority": "Quan trọng",
+      "journal": "Front Neurol",
+      "date": "2026"
+    },
+    {
+      "id": "43255416",
+      "title": "Daily consumption of egg-yolk choline improves speech perception in healthy adults aged 60-79 years: a 24-week randomized, double-blind, placebo-controlled trial.",
+      "priority": "Quan trọng",
+      "journal": "Front Neurol",
+      "date": "2026"
+    },
+    {
+      "id": "43255281",
+      "title": "The Acute Effects of Knee- Versus Hip-Based Static Stretching Maneuvers on Distal Hamstring Tendon Mechanics.",
+      "priority": "Quan trọng",
+      "journal": "Eur J Sport Sci",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255247",
+      "title": "Impact of Probiotic Supplementation on Gut Microbiota, Physical Fitness and Upper Respiratory Tract Infections in Competitive Swimmers: A Randomized Trial.",
+      "priority": "Quan trọng",
+      "journal": "Eur J Sport Sci",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255241",
+      "title": "The Effect of a Continuous Care Model-Based Programme on Fatigue and Quality of Life in Patients With Parkinson's Disease: A Randomized Controlled Trial.",
+      "priority": "Quan trọng",
+      "journal": "Nurs Open",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255085",
+      "title": "Instagram-based education improves knowledge and reduces stigma towards vitiligo: Findings from a randomized controlled online experiment.",
+      "priority": "Quan trọng",
+      "journal": "Br J Health Psychol",
+      "date": "2027 Feb"
+    },
+    {
+      "id": "43255066",
+      "title": "[Efficacy and safety of buccal acupuncture for postoperative ocular pain in patients undergoing general anesthesia ophthalmic surgery in the post-anesthesia care unit].",
+      "priority": "Quan trọng",
+      "journal": "Zhonghua Yi Xue Za Zhi",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43254979",
+      "title": "The Effects of Exercise on Glucose Homeostasis and Circulating Tumor DNA in Colorectal Cancer: A Randomized Trial.",
+      "priority": "Quan trọng",
+      "journal": "Cancer Med",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43254977",
+      "title": "Cytomegalovirus-Associated Immune-Mediated Haemolytic Anaemia: A Systematic Review of Diagnostic Phenotypes, Clinical Characteristics, Treatment, and Outcomes.",
+      "priority": "Quan trọng",
+      "journal": "Rev Med Virol",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43254933",
+      "title": "Assessment Instruments in Schema Therapy: A Practical Systematic Overview.",
+      "priority": "Quan trọng",
+      "journal": "Clin Psychol Psychother",
+      "date": "2027 Jan-Feb"
+    },
+    {
+      "id": "43254729",
+      "title": "A First-In-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Elunetirom, a Brain-Targeting Thyromimetic.",
+      "priority": "Quan trọng",
+      "journal": "J Clin Pharmacol",
+      "date": "2027 Jan"
     },
     {
       "id": "43254531",
@@ -1038,244 +1276,6 @@
       "date": "2026"
     },
     {
-      "id": "43247123",
-      "title": "Clinical artificial intelligence research in Kazakhstan: a scoping review of applications, methods, and validation.",
-      "priority": "Quan trọng",
-      "journal": "Front Digit Health",
-      "date": "2026"
-    },
-    {
-      "id": "43247118",
-      "title": "Mapping the epidemiology, risk factors and cancer surveillance evidence for non-melanoma skin cancer in South Africa: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "Oncol Rev",
-      "date": "2026"
-    },
-    {
-      "id": "43247099",
-      "title": "Progesterone, progestins, and progesterone-receptor modulators in ocular diseases: a systematic review of preclinical and clinical evidence.",
-      "priority": "Quan trọng",
-      "journal": "Front Neurosci",
-      "date": "2026"
-    },
-    {
-      "id": "43247089",
-      "title": "Efficacy and safety of immune checkpoint inhibitor-based therapies for bone sarcomas: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Immunol",
-      "date": "2026"
-    },
-    {
-      "id": "43247080",
-      "title": "Optimal exercise modalities and doses for improving peak oxygen uptake in myocardial infarction patients: a network meta-analysis and dose-response relationship study.",
-      "priority": "Quan trọng",
-      "journal": "Front Cardiovasc Med",
-      "date": "2026"
-    },
-    {
-      "id": "43247070",
-      "title": "Yijinjing and Liuzijue for essential hypertension: a parallel systematic review and meta-analysis of randomized controlled trials.",
-      "priority": "Quan trọng",
-      "journal": "Front Med (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43247063",
-      "title": "Myocardial viability and scar as prognostic factors after coronary revascularisation in severe ischaemic cardiomyopathy: a systematic review.",
-      "priority": "Quan trọng",
-      "journal": "Front Cardiovasc Med",
-      "date": "2026"
-    },
-    {
-      "id": "43247057",
-      "title": "Essential utility disruptions in residential long-term care facilities: a scoping review of care continuity, resident safety, and health outcomes.",
-      "priority": "Quan trọng",
-      "journal": "Front Public Health",
-      "date": "2026"
-    },
-    {
-      "id": "43247042",
-      "title": "Research developments, emerging trends, and evidence gaps in psychological interventions for chronic pain: an umbrella review (2019-2025).",
-      "priority": "Quan trọng",
-      "journal": "Front Pain Res (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43247041",
-      "title": "Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a systematic review and preliminary meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Psychiatry",
-      "date": "2026"
-    },
-    {
-      "id": "43247026",
-      "title": "The pharmacological effects and mechanisms of action of Kaempferol-3-O-β-rutinoside in the treatment of cardiovascular-liver-metabolic syndemic: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "Front Pharmacol",
-      "date": "2026"
-    },
-    {
-      "id": "43247024",
-      "title": "Can continuous glucose monitors improve body weight or adiposity in adults with or at risk for type 2 diabetes? A systematic review and meta-analysis of randomized controlled trials.",
-      "priority": "Quan trọng",
-      "journal": "Front Med (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43247010",
-      "title": "Effects of palm and hand cooling on exercise performance, physiological strain, and recovery: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Physiol",
-      "date": "2026"
-    },
-    {
-      "id": "43247007",
-      "title": "Effects of dietary supplements on the gut microbiota in postmenopausal women with metabolic/bone disorders: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Microbiol",
-      "date": "2026"
-    },
-    {
-      "id": "43246989",
-      "title": "Comparative evaluation of clinical and microbiological outcomes of ozone therapy and antimicrobial photodynamic therapy as adjuncts to non-surgical periodontal therapy: a systematic review.",
-      "priority": "Quan trọng",
-      "journal": "Front Oral Health",
-      "date": "2026"
-    },
-    {
-      "id": "43246976",
-      "title": "Linking social cognition to quality of life in temporal lobe epilepsy: a systematic review.",
-      "priority": "Quan trọng",
-      "journal": "Front Neurol",
-      "date": "2026"
-    },
-    {
-      "id": "43246971",
-      "title": "Microbial metabolites and derivatives as novel anti-cancer agents against glioblastoma.",
-      "priority": "Quan trọng",
-      "journal": "Front Oncol",
-      "date": "2026"
-    },
-    {
-      "id": "43246920",
-      "title": "Efficacy, safety, and certainty of evidence of molecularly targeted therapy for advanced thyroid malignancies: an umbrella review.",
-      "priority": "Quan trọng",
-      "journal": "Front Endocrinol (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43246910",
-      "title": "Gut microbiota alpha-diversity in patients with osteoarthritis versus controls: a systematic review and meta-analysis of observational studies.",
-      "priority": "Quan trọng",
-      "journal": "Front Cell Infect Microbiol",
-      "date": "2026"
-    },
-    {
-      "id": "43246905",
-      "title": "Effectiveness of acupuncture and moxibustion in the treatment of diabetic peripheral neuropathy: a systematic review and Bayesian meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Endocrinol (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43246898",
-      "title": "Tick-borne pathogens of human health relevance in Romania: a One Health systematic review.",
-      "priority": "Quan trọng",
-      "journal": "Front Public Health",
-      "date": "2026"
-    },
-    {
-      "id": "43246896",
-      "title": "Transcending tumour cell autonomy: ecosystem remodelling and evolutionary dynamics in ADC resistance.",
-      "priority": "Quan trọng",
-      "journal": "Front Oncol",
-      "date": "2026"
-    },
-    {
-      "id": "43246893",
-      "title": "Scoping review of oral frailty-related assessment tools in patients with stroke.",
-      "priority": "Quan trọng",
-      "journal": "Front Neurol",
-      "date": "2026"
-    },
-    {
-      "id": "43246853",
-      "title": "Soy- and phytoestrogen-related oral interventions and prostate-specific antigen in men with prostate cancer: a controlled-trial systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Nutr",
-      "date": "2026"
-    },
-    {
-      "id": "43246844",
-      "title": "Clinical study on the negative fluorescence imaging effect of parathyroid glands with different concentrations of indocyanine green at the same volume injected locally into the gland during endoscopic unilateral thyroid cancer surgery.",
-      "priority": "Quan trọng",
-      "journal": "Front Endocrinol (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43246840",
-      "title": "Hand-drying with paper towels versus sterile reusable towels after surgical hand washing: a systematic review of hygienic efficacy and cost comparison.",
-      "priority": "Quan trọng",
-      "journal": "Front Public Health",
-      "date": "2026"
-    },
-    {
-      "id": "43246824",
-      "title": "Continuous glucose monitoring for diabetes management across the chronic kidney disease continuum: a scoping review.",
-      "priority": "Quan trọng",
-      "journal": "Front Endocrinol (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43246806",
-      "title": "Acupuncture-related interventions as adjuncts after perianal abscess surgery: a systematic review and meta-analysis of randomized controlled trials.",
-      "priority": "Quan trọng",
-      "journal": "Front Med (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43246752",
-      "title": "Exercise-based and multicomponent supportive care during breast cancer chemotherapy: a systematic review and exploratory network meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Oncol",
-      "date": "2026"
-    },
-    {
-      "id": "43246748",
-      "title": "Efficacy and safety of acupuncture for the prevention and treatment of chemotherapy-induced peripheral neuropathy in colorectal cancer: a systematic review and meta-analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Oncol",
-      "date": "2026"
-    },
-    {
-      "id": "43246744",
-      "title": "A scoping review of LGBTQIA+ research in Africa (2011-2025): mapping the evidence to improve health equity, interprofessional competencies, and affirmative practice.",
-      "priority": "Quan trọng",
-      "journal": "Front Med (Lausanne)",
-      "date": "2026"
-    },
-    {
-      "id": "43246740",
-      "title": "Bifrontal transcranial direct current stimulation for sleep disturbance in patients with zoster-associated pain: a single-center, randomized, sham-controlled trial.",
-      "priority": "Quan trọng",
-      "journal": "Front Neurol",
-      "date": "2026"
-    },
-    {
-      "id": "43246736",
-      "title": "Efficacy of acupuncture for mild cognitive impairment in Asian populations: a systematic review with meta-analysis and trial sequential analysis.",
-      "priority": "Quan trọng",
-      "journal": "Front Neurol",
-      "date": "2026"
-    },
-    {
-      "id": "43246725",
-      "title": "Mediterranean, DASH, and MIND dietary patterns and cognitive outcomes in adults: a systematic review of prospective cohort studies and randomized trials.",
-      "priority": "Quan trọng",
-      "journal": "Front Nutr",
-      "date": "2026"
-    },
-    {
       "id": "43245947",
       "title": "Prevalence of general self-efficacy level among nurses: a systematic review and meta- analysis.",
       "priority": "Quan trọng",
@@ -1399,6 +1399,97 @@
       "title": "Prevalence of Toxocara vitulorum in Cattle: A Global Systematic Review and Meta-Analysis.",
       "priority": "Quan trọng",
       "journal": "Vet Med Sci",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255795",
+      "title": "Patient-Specific Instrumentation-Assisted Distal Femoral Extension Osteotomy With Concomitant Patellar Tendon Advancement for Fixed Knee Flexion Contracture in a Child With Cerebral Palsy and Crouch Gait: A Case Report.",
+      "priority": "Thông thường",
+      "journal": "Clin Case Rep",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255783",
+      "title": "Concurrent Low Factor XI and Factor XII Activities in a Young Man With Lifelong Bleeding: A Case Report.",
+      "priority": "Thông thường",
+      "journal": "Clin Case Rep",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255780",
+      "title": "Fiberoptic Recurrent Laryngeal Nerve Identification via an Auxiliary i-gel With Concurrent Tracheal Intubation: Feasibility and Clinical Lessons.",
+      "priority": "Thông thường",
+      "journal": "J Med Cases",
+      "date": "2027"
+    },
+    {
+      "id": "43255768",
+      "title": "The Silent Kidney in Acute Stroke: Integrating Laboratory and Radiological Signals of Early Outcome-An Exploratory Cohort Study.",
+      "priority": "Thông thường",
+      "journal": "J Clin Med Res",
+      "date": "2027"
+    },
+    {
+      "id": "43255273",
+      "title": "Dementia Literacy and Associated Sociodemographic Factors Among Indonesian Foreign Caregivers in Taiwan: A Cross-Sectional Survey.",
+      "priority": "Thông thường",
+      "journal": "Nurs Open",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255245",
+      "title": "From Passive Response to Proactive Management: A Case Management Nurse-Led Nutritional Intervention Based on 4R Crisis Management Theory for Patients With Oesophageal Cancer Undergoing Radiotherapy: A Retrospective Historical-Control Cohort Study.",
+      "priority": "Thông thường",
+      "journal": "Nurs Open",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255143",
+      "title": "Construction and Mechanisms of Aerobic Denitrification Under Combined Stress From Antibiotics and Cu (II) at High Concentrations.",
+      "priority": "Thông thường",
+      "journal": "Water Environ Res",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43255091",
+      "title": "Co-Design of a Community-Based Stroke Rehabilitation and Recovery Programme for Indonesia.",
+      "priority": "Thông thường",
+      "journal": "Health Expect",
+      "date": "2027 Feb"
+    },
+    {
+      "id": "43254835",
+      "title": "Matrinium-Based Aromatic Acid Ionic Liquids: Synthesis, Physicochemical Properties, Biological Activities and a Comparison to Fatty Acid Analogues.",
+      "priority": "Thông thường",
+      "journal": "Chem Asian J",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43254824",
+      "title": "DEPP1-Mediated Autophagy Promotes ANGPTL4-Induced Keratinocyte Migration Under Hypoxia.",
+      "priority": "Thông thường",
+      "journal": "Exp Dermatol",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43254781",
+      "title": "Comparative In Vitro Profiling of Raw Milk-Derived Lactiplantibacillus plantarum Isolates Reveals Strain-Specific Probiotic-Related and Technological Traits.",
+      "priority": "Thông thường",
+      "journal": "J Food Sci",
+      "date": "2027 Jan"
+    },
+    {
+      "id": "43254752",
+      "title": "Prioritising Cultural Safety and Addressing Social Determinants of Health in Nursing Practice: Implications for Pacific Island Communities.",
+      "priority": "Thông thường",
+      "journal": "Int Nurs Rev",
+      "date": "2027 Mar"
+    },
+    {
+      "id": "43254723",
+      "title": "From Winery Waste to Clinical Value: A Narrative Review of Clinical Evidence Supporting the Health-Promoting Role of Grape Pomace.",
+      "priority": "Thông thường",
+      "journal": "J Food Sci",
       "date": "2027 Jan"
     },
     {
@@ -1589,13 +1680,6 @@
       "priority": "Thông thường",
       "journal": "Proc Natl Acad Sci U S A",
       "date": "2027 Jan 5"
-    },
-    {
-      "id": "43253298",
-      "title": "Injuries and Deaths Related to Pedal Bicycles, Electric Bicycles, and Electric Scooters - Washington, 2020-2025.",
-      "priority": "Thông thường",
-      "journal": "MMWR Morb Mortal Wkly Rep",
-      "date": "2026 Dec 31"
     },
     {
       "id": "43253251",
@@ -1953,13 +2037,6 @@
       "priority": "Thông thường",
       "journal": "J Eval Clin Pract",
       "date": "2027 Feb"
-    },
-    {
-      "id": "43249419",
-      "title": "Agreement of seven echocardiographic methods with thermodilution for cardiac output measurement across different hemodynamic conditions in anesthetized Beagle dogs.",
-      "priority": "Thông thường",
-      "journal": "Vet World",
-      "date": "2026 Dec 31"
     },
     {
       "id": "43249415",
@@ -2669,27 +2746,6 @@
       "date": "2027 Jan 1"
     },
     {
-      "id": "43244944",
-      "title": "Aircraft Noise Pollution and Health Outcomes among Residents Living Near Airports Paths: A Delhi Case Study (Vasant Kunj & Dwarka).",
-      "priority": "Thông thường",
-      "journal": "J Occup Environ Med",
-      "date": "2027 Jan 1"
-    },
-    {
-      "id": "43244943",
-      "title": "Health Policy Impact on South Bohemian Fire Rescue Service Activities During the COVID-19 Pandemic: Case Study.",
-      "priority": "Thông thường",
-      "journal": "J Occup Environ Med",
-      "date": "2027 Jan 1"
-    },
-    {
-      "id": "43244762",
-      "title": "Antibiotic Utilization in Hospitalized Children: A Single-Center Point Prevalence Survey.",
-      "priority": "Thông thường",
-      "journal": "Pediatr Int",
-      "date": "2027 Jan-Dec"
-    },
-    {
       "id": "43244715",
       "title": "The proximal radius: navigating common injuries up top.",
       "priority": "Thông thường",
@@ -2716,62 +2772,6 @@
       "priority": "Thông thường",
       "journal": "Rapid Commun Mass Spectrom",
       "date": "2027 Mar 15"
-    },
-    {
-      "id": "43244515",
-      "title": "Low-density lipoprotein cholesterol and atherosclerosis: past, present, and future-a narrative review.",
-      "priority": "Thông thường",
-      "journal": "J Yeungnam Med Sci",
-      "date": "2027"
-    },
-    {
-      "id": "43244484",
-      "title": "Food Insecurity and Immediate Food Needs Among Hospitalized Patients at a Pediatric Hospital.",
-      "priority": "Thông thường",
-      "journal": "J Spec Pediatr Nurs",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43244479",
-      "title": "Synthesis, Molecular Docking Study, Pharmacokinetics, Density Functional Theory Studies, and Evaluation of Antibacterial and Antioxidant Activities of Acetamido Thiazole Derivatives.",
-      "priority": "Thông thường",
-      "journal": "ChemistryOpen",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43244442",
-      "title": "Follow-Up and Service Engagement in First-Episode Psychosis: Insights From a Retrospective Cohort Study in India.",
-      "priority": "Thông thường",
-      "journal": "Early Interv Psychiatry",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43244270",
-      "title": "A Tri-Layer Gene-to-Compound Cascade Platform for Aminoglycoside Clearance in Streptomyces.",
-      "priority": "Thông thường",
-      "journal": "Biotechnol J",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43244267",
-      "title": "Biochemical and Histopathological Changes in Cattle With Heat-Intolerance Syndrome in Sudan.",
-      "priority": "Thông thường",
-      "journal": "Vet Med Sci",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43244156",
-      "title": "Arctigenin Rescues Alveolar Macrophages From LPS-Induced Pyroptosis in Association With Reduced YTHDF2-Mediated m(6)A-Dependent Stabilization of BACH1 mRNA.",
-      "priority": "Thông thường",
-      "journal": "Clin Exp Pharmacol Physiol",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43244138",
-      "title": "Spinal Cord or Dorsal-Root Ganglion Stimulator Explant Rate Among Cancer Patients With Cancer-Pain: Retrospective Study.",
-      "priority": "Thông thường",
-      "journal": "Pain Pract",
-      "date": "2027 Jan"
     }
   ]
 }
