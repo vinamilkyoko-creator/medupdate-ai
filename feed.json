@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:35:15.077749+00:00",
+  "updated": "2026-12-30T00:07:29.705541+00:00",
   "articles": [
     {
       "id": "43251828",
@@ -1262,6 +1262,20 @@
       "date": "2026"
     },
     {
+      "id": "43246546",
+      "title": "Effects of different music interventions on anxiety among university students: a systematic review and network meta-analysis.",
+      "priority": "Quan trọng",
+      "journal": "Front Public Health",
+      "date": "2026"
+    },
+    {
+      "id": "43246520",
+      "title": "Fragmented versus continuous or consolidated exercise in adults: a systematic review and meta-analysis of prescription attainment, retention, and experience.",
+      "priority": "Quan trọng",
+      "journal": "Front Psychol",
+      "date": "2026"
+    },
+    {
       "id": "43245947",
       "title": "Prevalence of general self-efficacy level among nurses: a systematic review and meta- analysis.",
       "priority": "Quan trọng",
@@ -1388,20 +1402,6 @@
       "date": "2027 Jan"
     },
     {
-      "id": "43244029",
-      "title": "Intracardiac Extension and Inferior Vena Cava Tumor Thrombus in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.",
-      "priority": "Quan trọng",
-      "journal": "Cancer Med",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243771",
-      "title": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study.",
-      "priority": "Quan trọng",
-      "journal": "Acta Anaesthesiol Scand",
-      "date": "2027 Feb"
-    },
-    {
       "id": "43253120",
       "title": "Immunotherapy for Sepsis: An Updated Review of Mechanisms, Targets, and Clinical Translation.",
       "priority": "Thông thường",
@@ -1486,6 +1486,20 @@
       "date": "2026 Dec 29"
     },
     {
+      "id": "43252915",
+      "title": "Improving Workplace Violence Reporting Through Embedded Electronic Health Record Documentation and Automation.",
+      "priority": "Thông thường",
+      "journal": "J Occup Environ Med",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252905",
+      "title": "KlaAtlas: A Cross-Species Resource for Positional and Functional Analysis of Lysine Lactylation.",
+      "priority": "Thông thường",
+      "journal": "J Proteome Res",
+      "date": "2026 Dec 29"
+    },
+    {
       "id": "43252852",
       "title": "Candida auris Bloodstream Infections: A Large Cohort Study of Clinical Characteristics, Antifungal Susceptibility and Mortality.",
       "priority": "Thông thường",
@@ -1500,11 +1514,102 @@
       "date": "2026 Jan 1"
     },
     {
+      "id": "43252823",
+      "title": "Evaluating artificial intelligence in ultrasonographic detection of developmental dysplasia of the hip: a systematic review and meta-analysis.",
+      "priority": "Thông thường",
+      "journal": "J Pediatr Orthop B",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252822",
+      "title": "Public Health Interventions to Prevent Modern Slavery Among Children and Adults: Scoping Review of Evidence From Higher-Income Countries.",
+      "priority": "Thông thường",
+      "journal": "Trauma Violence Abuse",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252800",
+      "title": "A Selective 5-HT7 Receptor Inverse Agonist Restores Cognitive Function and Produces MMP-9-Associated Efficacy in a Chronic Stress Model.",
+      "priority": "Thông thường",
+      "journal": "J Med Chem",
+      "date": "2026 Dec 29"
+    },
+    {
       "id": "43252799",
       "title": "A Comprehensive Multimodal Investigation Into the Primary and Secondary Structural Degradation of Cyclic O-Lipoglycopeptide Therapeutics Under Physical Stress.",
       "priority": "Thông thường",
       "journal": "J Pept Sci",
       "date": "2027 Feb"
+    },
+    {
+      "id": "43252794",
+      "title": "Isolated Central Nervous System Involvement in Adult-Onset Charcot-Marie-Tooth Disease CMTX1 Related to a GJB1 Variant.",
+      "priority": "Thông thường",
+      "journal": "Ann Clin Transl Neurol",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252791",
+      "title": "The Long and Winding Pore: Tuning Porosity in Templated Nanoporous Carbons.",
+      "priority": "Thông thường",
+      "journal": "J Phys Chem B",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252789",
+      "title": "Expansive and Inclusive Peer Support in Healthcare.",
+      "priority": "Thông thường",
+      "journal": "Qual Manag Health Care",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252757",
+      "title": "Deep Learning Approach to Predict Platinum-Associated Acute Kidney Injury and Acute Kidney Disease: Longitudinal Study to Monitor Nephrotoxicity.",
+      "priority": "Thông thường",
+      "journal": "Ther Drug Monit",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252728",
+      "title": "Co-Loaded Polyphenols Program the Nanoparticle Interface and Direct Selective Biofilm Killing.",
+      "priority": "Thông thường",
+      "journal": "Small",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252646",
+      "title": "Reactive Infectious Mucocutaneous Eruptions and Mycoplasma pneumoniae in the United States: An Epidemiologic Study.",
+      "priority": "Thông thường",
+      "journal": "Pediatr Dermatol",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252585",
+      "title": "Integrative molecular identification, antimicrobial profiling and GC-MS characterisation of whole-larval extracts from three medicinal blowflies.",
+      "priority": "Thông thường",
+      "journal": "Med Vet Entomol",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252558",
+      "title": "High intensity focused ultrasound system to reduce undesirable tissue heating.",
+      "priority": "Thông thường",
+      "journal": "Technol Health Care",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252541",
+      "title": "Scientific quality, reliability, and educational value of YouTube videos related to pathology reports: A cross-sectional digital health content analysis with machine learning.",
+      "priority": "Thông thường",
+      "journal": "Technol Health Care",
+      "date": "2026 Dec 29"
+    },
+    {
+      "id": "43252514",
+      "title": "Comment on 'Prognostic significance of nucleated red blood cells in trauma patients'.",
+      "priority": "Thông thường",
+      "journal": "Anaesth Intensive Care",
+      "date": "2026 Dec 29"
     },
     {
       "id": "43252488",
@@ -2667,111 +2772,6 @@
       "priority": "Thông thường",
       "journal": "Pain Pract",
       "date": "2027 Jan"
-    },
-    {
-      "id": "43244069",
-      "title": "Test Characteristics of a Smartphone Application for Palpebral Fissure Length Measurement in Fetal Alcohol Spectrum Disorders.",
-      "priority": "Thông thường",
-      "journal": "Alcohol Clin Exp Res (Hoboken)",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43244060",
-      "title": "Synthesis, Spectroscopic Characterization and In Silico Exploration of a Thiazolidin-4-One Scaffold as a Putative Binder of Clostridium difficile Alanine Racemase.",
-      "priority": "Thông thường",
-      "journal": "J Pept Sci",
-      "date": "2027 Feb"
-    },
-    {
-      "id": "43244055",
-      "title": "NSUN7 Alters the Expression of Interleukin-Related Genes, Interferon-Induced Genes, and MHC Class I Molecules in a Cancer Cell-Intrinsic Manner.",
-      "priority": "Thông thường",
-      "journal": "Cancer Med",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243988",
-      "title": "Antimicrobial Behavior of N-Lipidated, Aib-Containing, Short Analogs of LL-37.",
-      "priority": "Thông thường",
-      "journal": "J Pept Sci",
-      "date": "2027 Feb"
-    },
-    {
-      "id": "43243918",
-      "title": "[Radiation Dose Evaluation of Catheter-assisted Epidural Blood Patch for Cerebrospinal Fluid Leakage: Comparison of Fluoroscopic and Acquisition Protocol Modification and Equipment Upgrade].",
-      "priority": "Thông thường",
-      "journal": "Nihon Hoshasen Gijutsu Gakkai Zasshi",
-      "date": "2027"
-    },
-    {
-      "id": "43243881",
-      "title": "Patterns of Deprescribing After an Emergency Department Visit due to Gastrointestinal Bleeds Among Concomitant Users of Antithrombotics and Other Medications.",
-      "priority": "Thông thường",
-      "journal": "Pharmacoepidemiol Drug Saf",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243780",
-      "title": "Viral Metabolic Buffering: An Energetic Perspective on Microbial Resilience.",
-      "priority": "Thông thường",
-      "journal": "Environ Microbiol",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243777",
-      "title": "Research Progress on the Impact Mechanisms and Recovery Strategies of Typical Emerging Contaminants on the Anammox Process.",
-      "priority": "Thông thường",
-      "journal": "Environ Microbiol",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243647",
-      "title": "Comparison of Azithromycin Regimens in Preterm Prelabor Rupture of Membranes (PPROM).",
-      "priority": "Thông thường",
-      "journal": "Pharmacotherapy",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243644",
-      "title": "Association Between Self-Reported Use of Complementary Medicines and Major Adverse Cardiovascular Events in Healthy Older Adults.",
-      "priority": "Thông thường",
-      "journal": "Pharmacotherapy",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243607",
-      "title": "Black Phosphorus-Loaded Dynamic Covalent Bond-Based Hydrogel as a Drug Delivery Carrier for Liver Cancer Treatment.",
-      "priority": "Thông thường",
-      "journal": "ChemistryOpen",
-      "date": "2027 Jan"
-    },
-    {
-      "id": "43243511",
-      "title": "Presenting symptoms associated with timing of antibiotics in adults with sepsis.",
-      "priority": "Thông thường",
-      "journal": "Am J Nurs",
-      "date": "2027 Jan 1"
-    },
-    {
-      "id": "43243510",
-      "title": "Prone positioning is feasible and safe for people with ARDS and obesity.",
-      "priority": "Thông thường",
-      "journal": "Am J Nurs",
-      "date": "2027 Jan 1"
-    },
-    {
-      "id": "43243508",
-      "title": "Multidisciplinary intervention improves surgical antimicrobial prophylaxis.",
-      "priority": "Thông thường",
-      "journal": "Am J Nurs",
-      "date": "2027 Jan 1"
-    },
-    {
-      "id": "43243504",
-      "title": "Fostering EBP Throughout Hawaii's Nursing Community.",
-      "priority": "Thông thường",
-      "journal": "Am J Nurs",
-      "date": "2027 Jan 1"
     }
   ]
 }
