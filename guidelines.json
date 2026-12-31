@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-31T16:19:46.971499+00:00",
+  "updated": "2026-12-31T17:18:40.078852+00:00",
   "articles": [
+    {
+      "id": "43262188",
+      "title": "From Evidence to Practice: Integrating the 2026 Multi-Society Pulmonary Embolism Guideline and PE- RADS into Radiology Practice.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Radiol Cardiothorac Imaging",
+      "date": "2026 Dec 31",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43260708",
+      "title": "Real-world management of chronic kidney disease in Australian primary care: a population-based retrospective cohort study of prescribing patterns and gaps in guideline-recommended therapies.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Lancet Reg Health West Pac",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43260654",
+      "title": "Contemporary management of dyslipidaemia: Differences and convergences between the 2025 ESC/EAS focused update and the 2026 ACC/AHA guideline.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Int J Cardiol Cardiovasc Risk Prev",
+      "date": "2027 Mar",
+      "types": [
+        "Letter"
+      ]
+    },
+    {
+      "id": "43260303",
+      "title": "Comparative metabolic effects of a low-calorie high-protein diet and a standard guideline-based diet in adults with type 2 diabetes mellitus: a prospective non-randomised controlled study from eastern India.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Front Nutr",
+      "date": "2026",
+      "types": [
+        "Clinical Trial",
+        "Journal Article"
+      ]
+    },
     {
       "id": "43259526",
       "title": "Australian-New Zealand Guideline for Therapeutic Drug Monitoring during tuberculosis treatment, endorsed by Australasian Society for Infectious Diseases (ASID), Advanced Pharmacy Australia (AdPha), Australasian Clinical Tuberculosis Network (ACTnet) and Australian Society for Antimicrobials (ASA).",
@@ -6648,5 +6702,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 4
 }
