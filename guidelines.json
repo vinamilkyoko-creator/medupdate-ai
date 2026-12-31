@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-31T03:50:08.482210+00:00",
+  "updated": "2026-12-31T04:54:00.605084+00:00",
   "articles": [
+    {
+      "id": "43258873",
+      "title": "Aerobic Activity Below Guideline Levels and Symptom-Related Activity Limitation in US Adults With Arthritis: Two Population-Based Surveys.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Arch Phys Med Rehabil",
+      "date": "2026 Dec 30",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43257597",
       "title": "Defining Moderate Disease Severity in Hidradenitis Suppurativa for Clinical Practice: Consensus Statement From the Hidradenitis Suppurativa Foundation and the Hidradenitis Suppurativa Core Outcomes Set International Collaboration.",
@@ -6595,5 +6608,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
