@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-31T10:20:42.224400+00:00",
+  "updated": "2026-12-31T11:16:48.715920+00:00",
   "articles": [
+    {
+      "id": "43259526",
+      "title": "Australian-New Zealand Guideline for Therapeutic Drug Monitoring during tuberculosis treatment, endorsed by Australasian Society for Infectious Diseases (ASID), Advanced Pharmacy Australia (AdPha), Australasian Clinical Tuberculosis Network (ACTnet) and Australian Society for Antimicrobials (ASA).",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Intern Med J",
+      "date": "2026 Dec 31",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43259260",
+      "title": "Guideline of phenotype-driven individualized renal triple therapy for diabetic kidney disease (2026 Edition).",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Chin Med J (Engl)",
+      "date": "2026 Dec 31",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43259254",
+      "title": "Clinical Outcomes of Patients With Chronic Total Occlusions Left on Conservative Therapy After Guideline-Directed Patient Management.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Catheter Cardiovasc Interv",
+      "date": "2026 Dec 30",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43258873",
       "title": "Aerobic Activity Below Guideline Levels and Symptom-Related Activity Limitation in US Adults With Arthritis: Two Population-Based Surveys.",
@@ -6608,5 +6647,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 3
 }
