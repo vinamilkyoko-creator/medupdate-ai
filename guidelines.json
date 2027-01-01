@@ -1,6 +1,74 @@
 {
-  "updated": "2027-01-01T12:31:17.991667+00:00",
+  "updated": "2027-01-01T20:21:15.646086+00:00",
   "articles": [
+    {
+      "id": "43265277",
+      "title": "Evidence-based Clinical Practice Guideline: Nipple-areola Complex Reconstruction.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Plast Reconstr Surg Glob Open",
+      "date": "2027 Jan",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43264777",
+      "title": "Statin information on short-form video platforms: A cross-platform content analysis of guideline concordance and engagement.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Am J Prev Cardiol",
+      "date": "2027 Feb",
+      "types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "id": "43264773",
+      "title": "Does the new dietary guideline for Americans follow the dietary evidence? A narrative review.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "Am J Prev Cardiol",
+      "date": "2027 Feb",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43264674",
+      "title": "Applying the 2026 dyslipidemia guideline to women's cardiovascular prevention: a life-course commentary.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Am J Prev Cardiol",
+      "date": "2027 Mar",
+      "types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "id": "43264521",
+      "title": "Agentic Chart Review from Longitudinal Clinical Notes: a Lung Cancer Guideline Concordance Use Case.",
+      "topics": [
+        "Other / Khác"
+      ],
+      "priority": "Khác",
+      "journal": "AMIA Annu Symp Proc",
+      "date": "2026",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43263840",
       "title": "Guidelines for Testing & amp; Treatment of Hepatitis B Virus Infection in Pakistan (2026).",
@@ -6716,5 +6784,5 @@
       ]
     }
   ],
-  "new_count": 1
+  "new_count": 5
 }
