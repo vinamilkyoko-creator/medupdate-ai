@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T03:42:35.761604+00:00",
+  "updated": "2027-01-01T12:31:17.991667+00:00",
   "articles": [
+    {
+      "id": "43263840",
+      "title": "Guidelines for Testing & amp; Treatment of Hepatitis B Virus Infection in Pakistan (2026).",
+      "topics": [
+        "Infection"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "J Pak Med Assoc",
+      "date": "2026 Dec",
+      "types": [
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
     {
       "id": "43262188",
       "title": "From Evidence to Practice: Integrating the 2026 Multi-Society Pulmonary Embolism Guideline and PE- RADS into Radiology Practice.",
@@ -6702,5 +6716,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
