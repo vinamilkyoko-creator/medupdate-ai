@@ -1,6 +1,19 @@
 {
-  "updated": "2027-01-02T01:30:00.267953+00:00",
+  "updated": "2027-01-02T08:20:22.698358+00:00",
   "articles": [
+    {
+      "id": "43265668",
+      "title": "Analysis of baroreflex activation therapy in patients with heart failure with reduced ejection fraction on current era guideline-directed medical therapy.",
+      "topics": [
+        "Cardiovascular"
+      ],
+      "priority": "Cấp cứu – Hồi sức",
+      "journal": "Int J Cardiol",
+      "date": "2027 Jan 1",
+      "types": [
+        "Journal Article"
+      ]
+    },
     {
       "id": "43265277",
       "title": "Evidence-based Clinical Practice Guideline: Nipple-areola Complex Reconstruction.",
@@ -6784,5 +6797,5 @@
       ]
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
